@@ -31,3 +31,25 @@ Here is a [quick example NGINX configuration](https://gist.github.com/cboettig/8
 If you'd like to use packages from spark-packages.org, see https://gist.github.com/parente/c95fdaba5a9a066efaab for an example of how to specify the package identifier in the environment before creating a SparkContext.
 
 Ref: https://github.com/jupyter/docker-stacks/issues/43
+
+## Enable matplotlib animation
+
+Create a new Dockerfile with the following content to add `ffmpeg` and enable matplotlib animation.
+
+```dockerfile
+# pick your favorite stack
+FROM jupyter/scipy-notebook
+# need root to apt-get
+USER root
+RUN apt-get update && apt-get install -y ffmpeg
+# switch back to jovyan before completing
+USER jovyan
+```
+
+Then build a new image.
+
+```bash
+docker build --rm -t jupyter/ffmpeg-scipy-notebook .
+```
+
+Ref: https://github.com/jupyter/docker-stacks/issues/90
