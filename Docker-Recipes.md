@@ -66,13 +66,21 @@ Create a new Dockerfile like the one shown in this gist: https://gist.github.com
 
 ## Using `pip install` in a Child Docker image
 
-```docker
+Create a new Dockerfile like the one show below. 
+
+```dockerfile
 FROM jupyter/datascience-notebook
 
 # install in the default python3 environment
 RUN pip install 'ggplot==0.6.8'
 # install in the python2 environment also
 RUN bash -c "source activate python2 && pip install 'ggplot==0.6.8'"
+```
+
+Then build a new image.
+
+```bash
+docker build --rm -t jupyter/my-datascience-notebook .
 ```
 
 Ref: https://github.com/jupyter/docker-stacks/commit/79169618d571506304934a7b29039085e77db78c#commitcomment-15960081
