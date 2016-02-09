@@ -63,3 +63,16 @@ Ref: https://github.com/jupyter/docker-stacks/issues/78
 ## Add Incubating Dashboard, Declarative Widget, Content Management Extensions
 
 Create a new Dockerfile like the one shown in this gist: https://gist.github.com/parente/0d735d93cb81a582d635. Switch the base stack image to whichever you please (e.g., `FROM jupyter/datascience-notebook`, `FROM jupyter/pyspark-notebook`).
+
+## Using `pip install` in a Child Docker image
+
+```docker
+FROM jupyter/datascience-notebook
+
+# install in the default python3 environment
+RUN pip install 'ggplot==0.6.8'
+# install in the python2 environment also
+RUN bash -c "source activate python2 && pip install 'ggplot==0.6.8'"
+```
+
+Ref: https://github.com/jupyter/docker-stacks/commit/79169618d571506304934a7b29039085e77db78c#commitcomment-15960081
