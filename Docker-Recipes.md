@@ -66,7 +66,7 @@ Create a new Dockerfile like the one shown in this gist: https://gist.github.com
 
 ## Using `pip install` in a Child Docker image
 
-Create a new Dockerfile like the one show below. 
+Create a new Dockerfile like the one shown below. 
 
 ```dockerfile
 FROM jupyter/datascience-notebook
