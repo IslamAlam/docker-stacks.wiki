@@ -9,23 +9,23 @@ From the project [README](https://github.com/jupyter/docker-stacks#stacks-tags-v
 
 |Date         |Docker tag / Git SHA                                                        |Commit message|
 |-------------|----------------------------------------------------------------------------|--------------|
-|Feb. 13, 2016|[9f9907cf1df8](https://github.com/jupyter/docker-stacks/commit/9f9907cf1df8)||
-|Feb. 04, 2016|[8021f892543c](https://github.com/jupyter/docker-stacks/commit/8021f892543c)||
-|Feb. 03, 2016|[5027228b6a76](https://github.com/jupyter/docker-stacks/commit/5027228b6a76)||
-|Feb. 03, 2016|[55d5ca6be183](https://github.com/jupyter/docker-stacks/commit/55d5ca6be183)||
-|Jan. 25, 2016|[0017b56d93c9](https://github.com/jupyter/docker-stacks/commit/0017b56d93c9)||
-|Jan. 21, 2016|[761010eda90d](https://github.com/jupyter/docker-stacks/commit/761010eda90d)||
-|Jan. 14, 2016|[9cb6443840b2](https://github.com/jupyter/docker-stacks/commit/9cb6443840b2)||
-|Jan. 12, 2016|[e7c2515ad9b2](https://github.com/jupyter/docker-stacks/commit/e7c2515ad9b2)||
-|Jan. 08, 2016|[c922d1f83e0b](https://github.com/jupyter/docker-stacks/commit/c922d1f83e0b)||
-|Jan. 04, 2016|[2988869079e6](https://github.com/jupyter/docker-stacks/commit/2988869079e6)||
-|Jan. 02, 2016|[092fe70190dc](https://github.com/jupyter/docker-stacks/commit/092fe70190dc)||
-|Dec. 17, 2015|[2d125a7161b5](https://github.com/jupyter/docker-stacks/commit/2d125a7161b5)||
-|Dec. 09, 2015|[3afdf219f078](https://github.com/jupyter/docker-stacks/commit/3afdf219f078)||
-|Dec. 07, 2015|[cbf05e05fca9](https://github.com/jupyter/docker-stacks/commit/cbf05e05fca9)||
-|Dec. 04, 2015|[a5678f472c25](https://github.com/jupyter/docker-stacks/commit/a5678f472c25)||
-|Nov. 19, 2015|[dbb9c7b50531](https://github.com/jupyter/docker-stacks/commit/dbb9c7b50531)||
-|Oct. 24, 2015|[a388c4a66fd4](https://github.com/jupyter/docker-stacks/commit/a388c4a66fd4)||
-|Oct. 23, 2015|[1fb0494a3be9](https://github.com/jupyter/docker-stacks/commit/1fb0494a3be9)||
-|Oct. 22, 2015|[945db0f8fd41](https://github.com/jupyter/docker-stacks/commit/945db0f8fd41)||
-|Oct. 16, 2015|[9bd33dcc8688](https://github.com/jupyter/docker-stacks/commit/9bd33dcc8688)||
+|Feb. 13, 2016|[9f9907cf1df8](https://github.com/jupyter/docker-stacks/commit/9f9907cf1df8)|Merge pull request #122 from parente/update-py35-h5py  Bump python libs to match other images|
+|Feb. 04, 2016|[8021f892543c](https://github.com/jupyter/docker-stacks/commit/8021f892543c)|Merge pull request #117 from parente/fix-py4j-path  Fix py4j version and path|
+|Feb. 03, 2016|[5027228b6a76](https://github.com/jupyter/docker-stacks/commit/5027228b6a76)|Merge pull request #115 from parente/spark-1.6.0-toree  Bump to Spark 1.6.0 with Apache Toree|
+|Feb. 03, 2016|[55d5ca6be183](https://github.com/jupyter/docker-stacks/commit/55d5ca6be183)|Merge pull request #112 from parente/fix-python2-path  Set PYSPARK_PYTHON path in python2 kernelspec|
+|Jan. 25, 2016|[0017b56d93c9](https://github.com/jupyter/docker-stacks/commit/0017b56d93c9)|Merge pull request #107 from parente/bump-min-kern  Bump kernel gateway to 0.3.1|
+|Jan. 21, 2016|[761010eda90d](https://github.com/jupyter/docker-stacks/commit/761010eda90d)|Merge pull request #104 from parente/notebook-4.1  Notebook 4.1.x|
+|Jan. 14, 2016|[9cb6443840b2](https://github.com/jupyter/docker-stacks/commit/9cb6443840b2)|Merge pull request #102 from parente/more-minimal-kernel  Remove build deps from minimal-kernel image|
+|Jan. 12, 2016|[e7c2515ad9b2](https://github.com/jupyter/docker-stacks/commit/e7c2515ad9b2)|Include minimal-kernel stack in build process  (c) Copyright IBM Corp. 2016|
+|Jan. 08, 2016|[c922d1f83e0b](https://github.com/jupyter/docker-stacks/commit/c922d1f83e0b)|Merge pull request #101 from parente/fix-pdf  Add texlive-generic-recommended to fix PDF export|
+|Jan. 04, 2016|[2988869079e6](https://github.com/jupyter/docker-stacks/commit/2988869079e6)|Merge pull request #92 from parente/jovyan-by-default  Make jovyan the default user for the docker cmd|
+|Jan. 02, 2016|[092fe70190dc](https://github.com/jupyter/docker-stacks/commit/092fe70190dc)|Merge pull request #93 from parente/add-libxrender1  Install libxrender1 to appease matplotlib et al.|
+|Dec. 17, 2015|[2d125a7161b5](https://github.com/jupyter/docker-stacks/commit/2d125a7161b5)|Merge pull request #88 from parente/fix-r-zmq  Bump r-irkernel to 0.5 to fix zmq issue|
+|Dec. 09, 2015|[3afdf219f078](https://github.com/jupyter/docker-stacks/commit/3afdf219f078)|Merge pull request #77 from lbustelo/master  Updating to reflect changes in how Spark Kernel is build and packaged|
+|Dec. 07, 2015|[cbf05e05fca9](https://github.com/jupyter/docker-stacks/commit/cbf05e05fca9)|Merge pull request #74 from parente/add-rpy2  Add rpy2|
+|Dec. 04, 2015|[a5678f472c25](https://github.com/jupyter/docker-stacks/commit/a5678f472c25)|Merge pull request #72 from parente/fix-ds-bump  Fix datascience-notebook build after pandas bump|
+|Nov. 19, 2015|[dbb9c7b50531](https://github.com/jupyter/docker-stacks/commit/dbb9c7b50531)|Merge pull request #66 from parente/pin-spark-kernel  Build spark kernel from specific SHA|
+|Oct. 24, 2015|[a388c4a66fd4](https://github.com/jupyter/docker-stacks/commit/a388c4a66fd4)|Add temporary rzmq workaround to other R stacks  Required to rebuild now that a merge went in touching minimal|
+|Oct. 23, 2015|[1fb0494a3be9](https://github.com/jupyter/docker-stacks/commit/1fb0494a3be9)|Merge pull request #57 from parente/fix-r-deps-in-all-spark  Add system prereqs for R to all-spark-notebook|
+|Oct. 22, 2015|[945db0f8fd41](https://github.com/jupyter/docker-stacks/commit/945db0f8fd41)|Merge pull request #56 from parente/spark-1.5.1  Update to Spark 1.5.1|
+|Oct. 16, 2015|[9bd33dcc8688](https://github.com/jupyter/docker-stacks/commit/9bd33dcc8688)|Fix release-all build ordering  It was working, but it could end up using an old minimal notebook to rebuild other stacks before rebuilding minimal-notebook|
