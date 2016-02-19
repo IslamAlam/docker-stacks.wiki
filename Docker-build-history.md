@@ -9,7 +9,6 @@ From the project [README](https://github.com/jupyter/docker-stacks#stacks-tags-v
 
 |Date         |docker tag / git sha                                                        |
 |-------------|----------------------------------------------------------------------------|
-|Dec. 02, 2015|[newtag](https://github.com/jupyter/docker-stacks/commit/newtag)|
 |Feb. 13, 2016|[9f9907cf1df8](https://github.com/jupyter/docker-stacks/commit/9f9907cf1df8)|
 |Feb. 04, 2016|[8021f892543c](https://github.com/jupyter/docker-stacks/commit/8021f892543c)|
 |Feb. 03, 2016|[5027228b6a76](https://github.com/jupyter/docker-stacks/commit/5027228b6a76)|
