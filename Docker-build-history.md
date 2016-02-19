@@ -16,7 +16,7 @@ From the project [README](https://github.com/jupyter/docker-stacks#stacks-tags-v
 |Jan. 25, 2016|[0017b56d93c9](https://github.com/jupyter/docker-stacks/commit/0017b56d93c9)|Merge pull request #107 from parente/bump-min-kern  Bump kernel gateway to 0.3.1|
 |Jan. 21, 2016|[761010eda90d](https://github.com/jupyter/docker-stacks/commit/761010eda90d)|Merge pull request #104 from parente/notebook-4.1  Notebook 4.1.x|
 |Jan. 14, 2016|[9cb6443840b2](https://github.com/jupyter/docker-stacks/commit/9cb6443840b2)|Merge pull request #102 from parente/more-minimal-kernel  Remove build deps from minimal-kernel image|
-|Jan. 12, 2016|[e7c2515ad9b2](https://github.com/jupyter/docker-stacks/commit/e7c2515ad9b2)|Include minimal-kernel stack in build process  (c) Copyright IBM Corp. 2016|
+|Jan. 12, 2016|[e7c2515ad9b2](https://github.com/jupyter/docker-stacks/commit/e7c2515ad9b2)|Include minimal-kernel stack in build process|
 |Jan. 08, 2016|[c922d1f83e0b](https://github.com/jupyter/docker-stacks/commit/c922d1f83e0b)|Merge pull request #101 from parente/fix-pdf  Add texlive-generic-recommended to fix PDF export|
 |Jan. 04, 2016|[2988869079e6](https://github.com/jupyter/docker-stacks/commit/2988869079e6)|Merge pull request #92 from parente/jovyan-by-default  Make jovyan the default user for the docker cmd|
 |Jan. 02, 2016|[092fe70190dc](https://github.com/jupyter/docker-stacks/commit/092fe70190dc)|Merge pull request #93 from parente/add-libxrender1  Install libxrender1 to appease matplotlib et al.|
