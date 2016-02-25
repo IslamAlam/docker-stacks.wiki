@@ -16,7 +16,6 @@ RUN wget https://github.com/pdonorio/RISE/archive/master.tar.gz \
     && tar xvzf *.gz && cd master && python3 setup.py install
 ```
 
-
 ## Running behind a nginx proxy
 
 Sometimes it is useful to run the Jupyter instance behind a nginx proxy, for instance:
@@ -34,14 +33,14 @@ Ref: https://github.com/jupyter/docker-stacks/issues/43
 
 ## Enable matplotlib animation
 
-Create a new Dockerfile with the following content to add `ffmpeg` and enable matplotlib animation.
+Create a new Dockerfile with the following content to add `libav` and enable matplotlib animation.
 
 ```dockerfile
 # pick your favorite stack
 FROM jupyter/scipy-notebook
 # need root to apt-get
 USER root
-RUN apt-get update && apt-get install -y ffmpeg
+RUN apt-get update && apt-get install -y libav-tools
 # switch back to jovyan before completing
 USER jovyan
 ```
@@ -84,3 +83,20 @@ docker build --rm -t jupyter/my-datascience-notebook .
 ```
 
 Ref: https://github.com/jupyter/docker-stacks/commit/79169618d571506304934a7b29039085e77db78c#commitcomment-15960081
+
+## Use with JupyterHub's dockerspawner
+
+@quanghoc asked:
+
+> How does this [docker-stacks] work with dockerspawner?
+
+@minrk replied:
+
+> ... in most cases for use with DockerSpawner, given any image that already has a notebook stack set up, you would only need to add:
+
+> 1. install the jupyterhub-singleuser script (for the right Python)
+> 2. change the command to launch the single-user server
+
+> Swapping out the `FROM` line in the `jupyterhub/singleuser` Dockerfile should be enough for most cases.
+
+Ref: https://github.com/jupyter/docker-stacks/issues/124
