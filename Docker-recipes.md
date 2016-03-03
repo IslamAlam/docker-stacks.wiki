@@ -2,7 +2,7 @@ This page captures recipes for extending the base stacks included in this repo.
 
 ## Add RISE
 
-From @pdonorio in https://github.com/jupyter/docker-stacks/issues/43
+@pdonorio said:
 
 > There is a great repo called [RISE](https://github.com/damianavila/RISE) which allow via extension to create live slideshows of your notebooks, with no conversion, adding javascript Reveal.js.
 
@@ -15,6 +15,8 @@ From @pdonorio in https://github.com/jupyter/docker-stacks/issues/43
 RUN wget https://github.com/pdonorio/RISE/archive/master.tar.gz \
     && tar xvzf *.gz && cd master && python3 setup.py install
 ```
+
+Ref: https://github.com/jupyter/docker-stacks/issues/43
 
 ## Running behind a nginx proxy
 
@@ -33,23 +35,7 @@ Ref: https://github.com/jupyter/docker-stacks/issues/43
 
 ## Enable matplotlib animation
 
-Create a new Dockerfile with the following content to add `libav` and enable matplotlib animation.
-
-```dockerfile
-# pick your favorite stack
-FROM jupyter/scipy-notebook
-# need root to apt-get
-USER root
-RUN apt-get update && apt-get install -y libav-tools
-# switch back to jovyan before completing
-USER jovyan
-```
-
-Then build a new image.
-
-```bash
-docker build --rm -t jupyter/ffmpeg-scipy-notebook .
-```
+*Deprecated.* `libav-tools` is included in the datascience-notebook and scipy-notebook stacks as of build/commit [c9428336463c](https://github.com/jupyter/docker-stacks/commit/c9428336463c)
 
 Ref: https://github.com/jupyter/docker-stacks/issues/90
 
