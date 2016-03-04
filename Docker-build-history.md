@@ -9,6 +9,7 @@ From the project [README](https://github.com/jupyter/docker-stacks#stacks-tags-v
 
 |Date         |Docker tag / Git SHA                                                        |Commit message|
 |-------------|----------------------------------------------------------------------------|--------------|
+|Mar. 04, 2016|[c9428336463c](https://github.com/jupyter/docker-stacks/commit/c9428336463c)|Merge pull request #128 from parente/add-libav  Add libav-tools for matplotlib animation|
 |Feb. 26, 2016|[c9428336463c](https://github.com/jupyter/docker-stacks/commit/c9428336463c)|Merge pull request #128 from parente/add-libav  Add libav-tools for matplotlib animation|
 |Feb. 13, 2016|[9f9907cf1df8](https://github.com/jupyter/docker-stacks/commit/9f9907cf1df8)|Merge pull request #122 from parente/update-py35-h5py  Bump python libs to match other images|
 |Feb. 04, 2016|[8021f892543c](https://github.com/jupyter/docker-stacks/commit/8021f892543c)|Merge pull request #117 from parente/fix-py4j-path  Fix py4j version and path|
