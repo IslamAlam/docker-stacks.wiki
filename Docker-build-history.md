@@ -10,7 +10,6 @@ From the project [README](https://github.com/jupyter/docker-stacks#stacks-tags-v
 |Date         |Docker tag / Git SHA                                                        |Commit message|
 |-------------|----------------------------------------------------------------------------|--------------|
 |Mar. 08, 2016|[0abf8cdf0ad0](https://github.com/jupyter/docker-stacks/commit/0abf8cdf0ad0)|Merge pull request #148 from jakirkham/clean_apt_list  Clean apt-get list|
-|Mar. 08, 2016|[0abf8cdf0ad0](https://github.com/jupyter/docker-stacks/commit/0abf8cdf0ad0)|Merge pull request #148 from jakirkham/clean_apt_list  Clean apt-get list|
 |Mar. 07, 2016|[0cddf3ec4afa](https://github.com/jupyter/docker-stacks/commit/0cddf3ec4afa)|Merge pull request #134 from jakirkham/use_travis_ci  Use Travis CI|
 |Mar. 06, 2016|[58ce0411f202](https://github.com/jupyter/docker-stacks/commit/58ce0411f202)|Merge pull request #133 from jakirkham/clean_conda  Clean conda|
 |Mar. 04, 2016|[c9428336463c](https://github.com/jupyter/docker-stacks/commit/c9428336463c)|Merge pull request #128 from parente/add-libav  Add libav-tools for matplotlib animation|
