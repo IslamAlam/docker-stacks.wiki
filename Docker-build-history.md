@@ -9,6 +9,7 @@ From the project [README](https://github.com/jupyter/docker-stacks#stacks-tags-v
 
 |Date         |Docker tag / Git SHA                                                        |Commit message|
 |-------------|----------------------------------------------------------------------------|--------------|
+|Mar. 14, 2016|[2c7802b5583c](https://github.com/jupyter/docker-stacks/commit/2c7802b5583c)|Merge pull request #149 from jakirkham/r_channel_squash  Add and install from the r channel with conda|
 |Mar. 08, 2016|[457c3edf4b0a](https://github.com/jupyter/docker-stacks/commit/457c3edf4b0a)|Merge pull request #144 from lbustelo/master  Modified to install Apache Toree using pip|
 |Mar. 08, 2016|[0abf8cdf0ad0](https://github.com/jupyter/docker-stacks/commit/0abf8cdf0ad0)|Merge pull request #148 from jakirkham/clean_apt_list  Clean apt-get list|
 |Mar. 07, 2016|[0cddf3ec4afa](https://github.com/jupyter/docker-stacks/commit/0cddf3ec4afa)|Merge pull request #134 from jakirkham/use_travis_ci  Use Travis CI|
