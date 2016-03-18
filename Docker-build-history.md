@@ -9,6 +9,7 @@ From the project [README](https://github.com/jupyter/docker-stacks#stacks-tags-v
 
 |Date         |Docker tag / Git SHA                                                        |Commit message|
 |-------------|----------------------------------------------------------------------------|--------------|
+|Mar. 18, 2016|[8dfd60b729bf](https://github.com/jupyter/docker-stacks/commit/8dfd60b729bf)|Merge pull request #163 from parente/unify-pyspark-all-spark  Rebase all-spark-notebook on pyspark-notebook|
 |Mar. 18, 2016|[d9c84303423e](https://github.com/jupyter/docker-stacks/commit/d9c84303423e)|Merge pull request #158 from mcapuccini/all-spark-notebook/upgrade-mesos  Switch to Mesos Jessie repository, and upgrade to 0.25|
 |Mar. 14, 2016|[918deae45315](https://github.com/jupyter/docker-stacks/commit/918deae45315)|Merge pull request #155 from parente/rebase-datascience-notebook  Rebase datascience-notebook on scipy-notebook|
 |Mar. 14, 2016|[2c7802b5583c](https://github.com/jupyter/docker-stacks/commit/2c7802b5583c)|Merge pull request #149 from jakirkham/r_channel_squash  Add and install from the r channel with conda|
