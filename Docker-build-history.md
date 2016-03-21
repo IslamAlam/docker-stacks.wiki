@@ -9,6 +9,7 @@ From the project [README](https://github.com/jupyter/docker-stacks#stacks-tags-v
 
 |Date         |Docker tag / Git SHA                                                        |Commit message|
 |-------------|----------------------------------------------------------------------------|--------------|
+|Mar. 21, 2016|[258e25c03cba](https://github.com/jupyter/docker-stacks/commit/258e25c03cba)|Merge pull request #162 from minrk/singleuser  build JupyterHub singleuser images for each notebook stack|
 |Mar. 18, 2016|[8dfd60b729bf](https://github.com/jupyter/docker-stacks/commit/8dfd60b729bf)|Merge pull request #163 from parente/unify-pyspark-all-spark  Rebase all-spark-notebook on pyspark-notebook|
 |Mar. 18, 2016|[d9c84303423e](https://github.com/jupyter/docker-stacks/commit/d9c84303423e)|Merge pull request #158 from mcapuccini/all-spark-notebook/upgrade-mesos  Switch to Mesos Jessie repository, and upgrade to 0.25|
 |Mar. 14, 2016|[918deae45315](https://github.com/jupyter/docker-stacks/commit/918deae45315)|Merge pull request #155 from parente/rebase-datascience-notebook  Rebase datascience-notebook on scipy-notebook|
