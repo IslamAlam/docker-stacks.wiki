@@ -86,3 +86,17 @@ Ref: https://github.com/jupyter/docker-stacks/commit/79169618d571506304934a7b290
 > Swapping out the `FROM` line in the `jupyterhub/singleuser` Dockerfile should be enough for most cases.
 
 Ref: https://github.com/jupyter/docker-stacks/issues/124
+
+## Use xgboost
+
+You need to install conda's gcc for Python xgboost to work properly. Otherwise, you'll get an exception about libgomp.so.1 missing GOMP_4.0.
+
+```
+%%bash
+conda install -y gcc
+pip install xgboost
+
+import xgboost
+```
+
+Ref: https://github.com/jupyter/docker-stacks/issues/177
