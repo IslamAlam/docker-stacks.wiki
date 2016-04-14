@@ -9,6 +9,7 @@ From the project [README](https://github.com/jupyter/docker-stacks#stacks-tags-v
 
 |Date         |Docker tag / Git SHA                                                        |Commit message|
 |-------------|----------------------------------------------------------------------------|--------------|
+|Apr. 13, 2016|[2d878db5cbff](https://github.com/jupyter/docker-stacks/commit/0cb52a070a6b)|Merge pull request #185 from jtyberg/single-user  Add single-user scripts to minimal-notebook.|
 |Apr. 11, 2016|[0cb52a070a6b](https://github.com/jupyter/docker-stacks/commit/0cb52a070a6b)|Merge pull request #179 from parente/add-numexpr  Add numexpr to wherever pandas is|
 |Mar. 22, 2016|[9f4ed032bada](https://github.com/jupyter/docker-stacks/commit/9f4ed032bada)|Merge pull request #166 from mkolovic/add-hdf5-julia  Add hdf5 julia support to datascience stack|
 |Mar. 21, 2016|[258e25c03cba](https://github.com/jupyter/docker-stacks/commit/258e25c03cba)|Merge pull request #162 from minrk/singleuser  build JupyterHub singleuser images for each notebook stack|
