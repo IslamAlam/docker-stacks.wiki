@@ -72,7 +72,9 @@ Ref: https://github.com/jupyter/docker-stacks/commit/79169618d571506304934a7b290
 
 ## Use with JupyterHub's dockerspawner
 
-@quanghoc asked:
+@jtyberg contributed https://github.com/jupyter/docker-stacks/pull/185
+
+Originally, @quanghoc asked:
 
 > How does this [docker-stacks] work with dockerspawner?
 
