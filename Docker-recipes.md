@@ -124,3 +124,5 @@ hadoopConf.set("fs.s3.awsSecretAccessKey", mySecretKey)
 
 df = sqlContext.read.parquet("s3://myBucket/myKey")
 ```
+
+Ref: https://github.com/jupyter/docker-stacks/issues/127
