@@ -126,3 +126,21 @@ df = sqlContext.read.parquet("s3://myBucket/myKey")
 ```
 
 Ref: https://github.com/jupyter/docker-stacks/issues/127
+
+## Using Local Spark JARs
+
+```
+import os
+os.environ['PYSPARK_SUBMIT_ARGS'] = '--jars /home/jovyan/spark-streaming-kafka-assembly_2.10-1.6.1.jar pyspark-shell'
+import pyspark
+from pyspark.streaming.kafka import KafkaUtils
+from pyspark.streaming import StreamingContext
+sc = pyspark.SparkContext()
+ssc = StreamingContext(sc,1)
+broker = "<my_broker_ip>"
+directKafkaStream = KafkaUtils.createDirectStream(ssc, ["test1"], {"metadata.broker.list": broker})
+directKafkaStream.pprint()
+ssc.start()
+```
+
+Ref: https://github.com/jupyter/docker-stacks/issues/154
