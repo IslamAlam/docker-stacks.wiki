@@ -144,3 +144,11 @@ ssc.start()
 ```
 
 Ref: https://github.com/jupyter/docker-stacks/issues/154
+
+## Host volume mounts and notebook errors
+
+If you are mounting a host directory as `/home/jovyan/work` in your container and you receive permission errors or connection errors when you create a notebook, be sure that the `jovyan` user (UID=1000 by default) has read/write access to the directory on the host. Alternatively, specify the UID of the `jovyan` user on container using this option from the README.
+
+> * -e NB_UID=1000 - Specify the uid of the jovyan user. Useful to mount host volumes with specific file ownership. For this option to take effect, you must run the container with --user root. (The start-notebook.sh script will su jovyan after adjusting the user id.)
+
+Ref: https://github.com/jupyter/docker-stacks/issues/199
