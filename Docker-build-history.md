@@ -9,6 +9,7 @@ From the project [README](https://github.com/jupyter/docker-stacks#stacks-tags-v
 
 |Date         |Docker tag / Git SHA                                                        |Commit message|
 |-------------|----------------------------------------------------------------------------|--------------|
+|May. 16, 2016|[dc6ae8bd8209](https://github.com/jupyter/docker-stacks/commit/dc6ae8bd8209)|Merge pull request #208 from parente/bump-debian-cves  Update debian base image for CVEs|
 |May. 11, 2016|[401575ede910](https://github.com/jupyter/docker-stacks/commit/401575ede910)|Merge pull request #204 from lbustelo/UpgradeToree0.1.0.dev5  Bump Spark to 1.6.1, Toree to 0.1.0.dev7|
 |May. 05, 2016|[2bcf753a6695](https://github.com/jupyter/docker-stacks/commit/2bcf753a6695)|Merge pull request #192 from parente/notebook-4.2  [WIP] Upgrade to notebook 4.2, ipywidgets 5.0|
 |Apr. 13, 2016|[2d878db5cbff](https://github.com/jupyter/docker-stacks/commit/2d878db5cbff)|Merge pull request #185 from jtyberg/single-user  Add single-user scripts to minimal-notebook.|
