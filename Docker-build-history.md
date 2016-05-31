@@ -9,6 +9,7 @@ From the project [README](https://github.com/jupyter/docker-stacks#stacks-tags-v
 
 |Date         |Docker tag / Git SHA                                                        |Commit message|
 |-------------|----------------------------------------------------------------------------|--------------|
+|May. 31, 2016|[a249876881d3](https://github.com/jupyter/docker-stacks/commit/a249876881d3)|Merge pull request #217 from parente/various-tuneups  Various tuneups|
 |May. 27, 2016|[8015c88c4b11](https://github.com/jupyter/docker-stacks/commit/8015c88c4b11)|Fix missing execute bit  Time for a rebuild!|
 |May. 27, 2016|[f3028232e94a](https://github.com/jupyter/docker-stacks/commit/f3028232e94a)|Merge pull request #209 from parente/tiny-notebook Base notebook stack
 |May. 16, 2016|[dc6ae8bd8209](https://github.com/jupyter/docker-stacks/commit/dc6ae8bd8209)|Merge pull request #208 from parente/bump-debian-cves  Update debian base image for CVEs|
