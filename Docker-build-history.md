@@ -9,6 +9,7 @@ From the project [README](https://github.com/jupyter/docker-stacks#stacks-tags-v
 
 |Date         |Docker tag / Git SHA                                                        |Commit message|
 |-------------|----------------------------------------------------------------------------|--------------|
+|Jun. 29, 2016|[e736784a1a8f](https://github.com/jupyter/docker-stacks/commit/e736784a1a8f)|Merge pull request #226 from minrk/scipy-pyspark  inherit pyspark from scipy-notebook|
 |Jun. 28, 2016|[dd0b2ed864e0](https://github.com/jupyter/docker-stacks/commit/dd0b2ed864e0)|Merge pull request #227 from minrk/only-mv-julia  Only move julia kernelspec|
 |Jun. 28, 2016|[9f5bbec91d6a](https://github.com/jupyter/docker-stacks/commit/9f5bbec91d6a)|Merge pull request #223 from leosartaj/sympy  update sympy to 1.0|
 |May. 31, 2016|[a249876881d3](https://github.com/jupyter/docker-stacks/commit/a249876881d3)|Merge pull request #217 from parente/various-tuneups  Various tuneups|
