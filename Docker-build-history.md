@@ -9,6 +9,7 @@ From the project [README](https://github.com/jupyter/docker-stacks#stacks-tags-v
 
 |Date         |Docker tag / Git SHA                                                        |Commit message|
 |-------------|----------------------------------------------------------------------------|--------------|
+|Jul. 13, 2016|[2485724a08c9](https://github.com/jupyter/docker-stacks/commit/2485724a08c9)|Merge pull request #236 from parente/mpl-inline  Default matplotlib to inline backend|
 |Jul. 07, 2016|[9f67ac2ec481](https://github.com/jupyter/docker-stacks/commit/9f67ac2ec481)|Merge pull request #233 from poplav/bump_pandas_version  Update pandas version to 0.18*|
 |Jun. 29, 2016|[e736784a1a8f](https://github.com/jupyter/docker-stacks/commit/e736784a1a8f)|Merge pull request #226 from minrk/scipy-pyspark  inherit pyspark from scipy-notebook|
 |Jun. 28, 2016|[dd0b2ed864e0](https://github.com/jupyter/docker-stacks/commit/dd0b2ed864e0)|Merge pull request #227 from minrk/only-mv-julia  Only move julia kernelspec|
