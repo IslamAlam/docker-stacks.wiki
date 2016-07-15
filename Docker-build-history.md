@@ -9,6 +9,7 @@ From the project [README](https://github.com/jupyter/docker-stacks#stacks-tags-v
 
 |Date         |Docker tag / Git SHA                                                        |Commit message|
 |-------------|----------------------------------------------------------------------------|--------------|
+|Jul. 15, 2016|[97a5071c5775](https://github.com/jupyter/docker-stacks/commit/97a5071c5775)|Merge pull request #238 from poplav/bump_r_version  Update R version to 3.3* in r-notebook and datascience-notebook|
 |Jul. 13, 2016|[3aa2f70cb868](https://github.com/jupyter/docker-stacks/commit/3aa2f70cb868)|Merge pull request #237 from poplav/bump_r_version  Update R version to 3.3*|
 |Jul. 13, 2016|[2485724a08c9](https://github.com/jupyter/docker-stacks/commit/2485724a08c9)|Merge pull request #236 from parente/mpl-inline  Default matplotlib to inline backend|
 |Jul. 07, 2016|[9f67ac2ec481](https://github.com/jupyter/docker-stacks/commit/9f67ac2ec481)|Merge pull request #233 from poplav/bump_pandas_version  Update pandas version to 0.18*|
