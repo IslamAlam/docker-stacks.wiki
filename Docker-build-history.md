@@ -9,6 +9,7 @@ From the project [README](https://github.com/jupyter/docker-stacks#stacks-tags-v
 
 |Date         |Docker tag / Git SHA                                                        |Commit message|
 |-------------|----------------------------------------------------------------------------|--------------|
+|Jul. 28, 2016|[1d374670daaa](https://github.com/jupyter/docker-stacks/commit/1d374670daaa)|Merge pull request #249 from midnightradio/master  add sqlalchemy to conda install command|
 |Jul. 27, 2016|[07a7c4d6d447](https://github.com/jupyter/docker-stacks/commit/07a7c4d6d447)|Merge pull request #246 from parente/add-inkscape  Add inkscape to fix SVGs in PDFs|
 |Jul. 15, 2016|[97a5071c5775](https://github.com/jupyter/docker-stacks/commit/97a5071c5775)|Merge pull request #238 from poplav/bump_r_version  Update R version to 3.3* in r-notebook and datascience-notebook|
 |Jul. 13, 2016|[3aa2f70cb868](https://github.com/jupyter/docker-stacks/commit/3aa2f70cb868)|Merge pull request #237 from poplav/bump_r_version  Update R version to 3.3*|
