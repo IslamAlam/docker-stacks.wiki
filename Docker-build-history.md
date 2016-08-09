@@ -10,9 +10,6 @@ From the project [README](https://github.com/jupyter/docker-stacks#stacks-tags-v
 |Date         |Docker tag / Git SHA                                                        |Commit message|
 |-------------|----------------------------------------------------------------------------|--------------|
 |Aug. 09, 2016|[05ccd6db25ea](https://github.com/jupyter/docker-stacks/commit/05ccd6db25ea)|Merge pull request #253 from parente/miniconda-update  Update conda to 4.1.11 in base-notebook|
-|Aug. 09, 2016|[05ccd6db25ea](https://github.com/jupyter/docker-stacks/commit/05ccd6db25ea)|Merge pull request #253 from parente/miniconda-update  Update conda to 4.1.11 in base-notebook|
-|Aug. 09, 2016|[05ccd6db25ea](https://github.com/jupyter/docker-stacks/commit/05ccd6db25ea)|Merge pull request #253 from parente/miniconda-update  Update conda to 4.1.11 in base-notebook|
-|Aug. 09, 2016|[05ccd6db25ea](https://github.com/jupyter/docker-stacks/commit/05ccd6db25ea)|Merge pull request #253 from parente/miniconda-update  Update conda to 4.1.11 in base-notebook|
 |Jul. 28, 2016|[1d374670daaa](https://github.com/jupyter/docker-stacks/commit/1d374670daaa)|Merge pull request #249 from midnightradio/master  add sqlalchemy to conda install command|
 |Jul. 27, 2016|[07a7c4d6d447](https://github.com/jupyter/docker-stacks/commit/07a7c4d6d447)|Merge pull request #246 from parente/add-inkscape  Add inkscape to fix SVGs in PDFs|
 |Jul. 15, 2016|[97a5071c5775](https://github.com/jupyter/docker-stacks/commit/97a5071c5775)|Merge pull request #238 from poplav/bump_r_version  Update R version to 3.3* in r-notebook and datascience-notebook|
