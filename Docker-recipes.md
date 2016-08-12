@@ -152,3 +152,18 @@ If you are mounting a host directory as `/home/jovyan/work` in your container an
 > * -e NB_UID=1000 - Specify the uid of the jovyan user. Useful to mount host volumes with specific file ownership. For this option to take effect, you must run the container with --user root. (The start-notebook.sh script will su jovyan after adjusting the user id.)
 
 Ref: https://github.com/jupyter/docker-stacks/issues/199
+
+## Run Jupyter Lab
+
+You can build a child image that runs the latest Jupyter Lab release instead of the classic notebook.
+
+```
+# replace with your desired base stack
+FROM jupyter/scipy-notebook
+
+RUN pip install jupyterlab && \
+    jupyter serverextension enable --py jupyterlab
+CMD ["start.sh", "jupyter", "lab"]
+```
+
+Ref: https://github.com/jupyter/docker-stacks/pull/258
