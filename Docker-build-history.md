@@ -9,6 +9,7 @@ From the project [README](https://github.com/jupyter/docker-stacks#stacks-tags-v
 
 |Date         |Docker tag / Git SHA                                                        |Commit message|
 |-------------|----------------------------------------------------------------------------|--------------|
+|Aug. 12, 2016|[7001472997fa](https://github.com/jupyter/docker-stacks/commit/7001472997fa)|Merge pull request #259 from tylere/master  Upgrade hdf5 and h5py conda packages|
 |Aug. 10, 2016|[54838ed4acb1](https://github.com/jupyter/docker-stacks/commit/54838ed4acb1)|Merge pull request #257 from jakirkham/disable_conda_auto_update  Disable `conda` auto-update|
 |Aug. 09, 2016|[05ccd6db25ea](https://github.com/jupyter/docker-stacks/commit/05ccd6db25ea)|Merge pull request #253 from parente/miniconda-update  Update conda to 4.1.11 in base-notebook|
 |Jul. 28, 2016|[1d374670daaa](https://github.com/jupyter/docker-stacks/commit/1d374670daaa)|Merge pull request #249 from midnightradio/master  add sqlalchemy to conda install command|
