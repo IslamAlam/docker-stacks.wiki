@@ -9,6 +9,7 @@ From the project [README](https://github.com/jupyter/docker-stacks#stacks-tags-v
 
 |Date         |Docker tag / Git SHA                                                        |Commit message|
 |-------------|----------------------------------------------------------------------------|--------------|
+|Aug. 14, 2016|[8ee3ea7a590a](https://github.com/jupyter/docker-stacks/commit/8ee3ea7a590a)|Merge pull request #260 from jakirkham/update_tini  Update `tini` to `v0.10.0`|
 |Aug. 12, 2016|[69a5c1ab7ff7](https://github.com/jupyter/docker-stacks/commit/69a5c1ab7ff7)|Merge pull request #258 from parente/generic-start  Add a generic start.sh script to images|
 |Aug. 12, 2016|[7001472997fa](https://github.com/jupyter/docker-stacks/commit/7001472997fa)|Merge pull request #259 from tylere/master  Upgrade hdf5 and h5py conda packages|
 |Aug. 10, 2016|[54838ed4acb1](https://github.com/jupyter/docker-stacks/commit/54838ed4acb1)|Merge pull request #257 from jakirkham/disable_conda_auto_update  Disable `conda` auto-update|
