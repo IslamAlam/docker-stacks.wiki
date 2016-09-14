@@ -9,6 +9,7 @@ From the project [README](https://github.com/jupyter/docker-stacks#stacks-tags-v
 
 |Date         |Docker tag / Git SHA                                                        |Commit message|
 |-------------|----------------------------------------------------------------------------|--------------|
+|Sep. 14, 2016|[54552d36cf0a](https://github.com/jupyter/docker-stacks/commit/54552d36cf0a)|Merge pull request #278 from parente/fix-r-plotting-again  Workaround for R plotting regression|
 |Sep. 09, 2016|[749017d878d6](https://github.com/jupyter/docker-stacks/commit/749017d878d6)|Merge pull request #275 from okoethibm/master  avoid creation of intermediate shell in start-notebook.sh|
 |Aug. 26, 2016|[98f275e5347e](https://github.com/jupyter/docker-stacks/commit/98f275e5347e)|Merge pull request #266 from waitingkuo/tensorflow  Add jupyter/tensorflow-notebook image|
 |Aug. 14, 2016|[8ee3ea7a590a](https://github.com/jupyter/docker-stacks/commit/8ee3ea7a590a)|Merge pull request #260 from jakirkham/update_tini  Update `tini` to `v0.10.0`|
