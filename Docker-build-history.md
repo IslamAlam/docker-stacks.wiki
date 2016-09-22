@@ -9,6 +9,7 @@ From the project [README](https://github.com/jupyter/docker-stacks#stacks-tags-v
 
 |Date         |Docker tag / Git SHA                                                        |Commit message|
 |-------------|----------------------------------------------------------------------------|--------------|
+|Sep. 22, 2016|[d0b2d159cc6c](https://github.com/jupyter/docker-stacks/commit/d0b2d159cc6c)|Merge pull request #286 from parente/update-ipywidgets  Update ipywidgets to 5.2|
 |Sep. 14, 2016|[54552d36cf0a](https://github.com/jupyter/docker-stacks/commit/54552d36cf0a)|Merge pull request #278 from parente/fix-r-plotting-again  Workaround for R plotting regression|
 |Sep. 09, 2016|[749017d878d6](https://github.com/jupyter/docker-stacks/commit/749017d878d6)|Merge pull request #275 from okoethibm/master  avoid creation of intermediate shell in start-notebook.sh|
 |Aug. 26, 2016|[98f275e5347e](https://github.com/jupyter/docker-stacks/commit/98f275e5347e)|Merge pull request #266 from waitingkuo/tensorflow  Add jupyter/tensorflow-notebook image|
