@@ -9,6 +9,7 @@ From the project [README](https://github.com/jupyter/docker-stacks#stacks-tags-v
 
 |Date         |Docker tag / Git SHA                                                        |Commit message|
 |-------------|----------------------------------------------------------------------------|--------------|
+|Oct. 13, 2016|[23dbbebddc3d](https://github.com/jupyter/docker-stacks/commit/23dbbebddc3d)|Merge pull request #291 from ljishen/master  Update pandas to version 0.19*|
 |Oct. 12, 2016|[1c812e5e06ab](https://github.com/jupyter/docker-stacks/commit/1c812e5e06ab)|Merge pull request #294 from parente/fix-nbuid-regression  Fix #269, NB_UID regression|
 |Sep. 28, 2016|[28515ed64e5e](https://github.com/jupyter/docker-stacks/commit/28515ed64e5e)|Merge pull request #290 from minrk/cdn  use cdn for apt|
 |Sep. 22, 2016|[d0b2d159cc6c](https://github.com/jupyter/docker-stacks/commit/d0b2d159cc6c)|Merge pull request #286 from parente/update-ipywidgets  Update ipywidgets to 5.2|
