@@ -161,8 +161,7 @@ You can build a child image that runs the latest Jupyter Lab release instead of 
 # replace with your desired base stack
 FROM jupyter/scipy-notebook
 
-RUN pip install jupyterlab && \
-    jupyter serverextension enable --py jupyterlab
+RUN conda install jupyterlab
 CMD ["start.sh", "jupyter", "lab"]
 ```
 
