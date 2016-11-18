@@ -9,6 +9,7 @@ From the project [README](https://github.com/jupyter/docker-stacks#stacks-tags-v
 
 |Date         |Docker tag / Git SHA                                                        |Commit message|
 |-------------|----------------------------------------------------------------------------|--------------|
+|Nov. 18, 2016|[c411f52fcc93](https://github.com/jupyter/docker-stacks/commit/c411f52fcc93)|Merge pull request #302 from alanhdu/master  Update Julia version to 0.5|
 |Oct. 22, 2016|[6939ea1b1df3](https://github.com/jupyter/docker-stacks/commit/6939ea1b1df3)|Merge pull request #296 from parente/fix-mkl-openblas-mixing  Don't mix mkl and open_blas packages|
 |Oct. 13, 2016|[23dbbebddc3d](https://github.com/jupyter/docker-stacks/commit/23dbbebddc3d)|Merge pull request #291 from ljishen/master  Update pandas to version 0.19*|
 |Oct. 12, 2016|[1c812e5e06ab](https://github.com/jupyter/docker-stacks/commit/1c812e5e06ab)|Merge pull request #294 from parente/fix-nbuid-regression  Fix #269, NB_UID regression|
