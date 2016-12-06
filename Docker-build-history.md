@@ -9,6 +9,7 @@ From the project [README](https://github.com/jupyter/docker-stacks#stacks-tags-v
 
 |Date         |Docker tag / Git SHA                                                        |Commit message|
 |-------------|----------------------------------------------------------------------------|--------------|
+|Dec. 06, 2016|[18e5563b7486](https://github.com/jupyter/docker-stacks/commit/18e5563b7486)|Merge pull request #310 from minrk/hub-7  JupyterHub 0.7|
 |Nov. 30, 2016|[bde52ed89463](https://github.com/jupyter/docker-stacks/commit/bde52ed89463)|Merge pull request #307 from slarson/master  Add vincent, beautifulsoup, and xlrd to scipy-notebook|
 |Nov. 18, 2016|[c411f52fcc93](https://github.com/jupyter/docker-stacks/commit/c411f52fcc93)|Merge pull request #302 from alanhdu/master  Update Julia version to 0.5|
 |Oct. 22, 2016|[6939ea1b1df3](https://github.com/jupyter/docker-stacks/commit/6939ea1b1df3)|Merge pull request #296 from parente/fix-mkl-openblas-mixing  Don't mix mkl and open_blas packages|
