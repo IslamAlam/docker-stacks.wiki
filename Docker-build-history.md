@@ -9,6 +9,7 @@ From the project [README](https://github.com/jupyter/docker-stacks#stacks-tags-v
 
 |Date         |Docker tag / Git SHA                                                        |Commit message|
 |-------------|----------------------------------------------------------------------------|--------------|
+|Dec. 10, 2016|[2410ad57203a](https://github.com/jupyter/docker-stacks/commit/2410ad57203a)|Merge pull request #263 from parente/upgrade-spark-2.0  Upgrade Spark to 2.0.2|
 |Dec. 06, 2016|[18e5563b7486](https://github.com/jupyter/docker-stacks/commit/18e5563b7486)|Merge pull request #310 from minrk/hub-7  JupyterHub 0.7|
 |Nov. 30, 2016|[bde52ed89463](https://github.com/jupyter/docker-stacks/commit/bde52ed89463)|Merge pull request #307 from slarson/master  Add vincent, beautifulsoup, and xlrd to scipy-notebook|
 |Nov. 18, 2016|[c411f52fcc93](https://github.com/jupyter/docker-stacks/commit/c411f52fcc93)|Merge pull request #302 from alanhdu/master  Update Julia version to 0.5|
