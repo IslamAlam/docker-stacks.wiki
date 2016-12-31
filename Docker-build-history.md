@@ -9,6 +9,7 @@ From the project [README](https://github.com/jupyter/docker-stacks#stacks-tags-v
 
 |Date         |Docker tag / Git SHA                                                        |Commit message|
 |-------------|----------------------------------------------------------------------------|--------------|
+|Dec. 31, 2016|[b17be6205231](https://github.com/jupyter/docker-stacks/commit/b17be6205231)|Merge pull request #320 from parente/fix-315-toree-sys-prefix  Install Toree to conda env instead of user home|
 |Dec. 10, 2016|[6399d2faf16f](https://github.com/jupyter/docker-stacks/commit/6399d2faf16f)|Merge pull request #312 from skumagai/tf-0.11.0  TensorFlow 0.11.0|
 |Dec. 10, 2016|[2410ad57203a](https://github.com/jupyter/docker-stacks/commit/2410ad57203a)|Merge pull request #263 from parente/upgrade-spark-2.0  Upgrade Spark to 2.0.2|
 |Dec. 06, 2016|[18e5563b7486](https://github.com/jupyter/docker-stacks/commit/18e5563b7486)|Merge pull request #310 from minrk/hub-7  JupyterHub 0.7|
