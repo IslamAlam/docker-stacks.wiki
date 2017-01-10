@@ -9,6 +9,7 @@ From the project [README](https://github.com/jupyter/docker-stacks#stacks-tags-v
 
 |Date         |Docker tag / Git SHA                                                        |Commit message|
 |-------------|----------------------------------------------------------------------------|--------------|
+|Jan. 10, 2017|[0ceed123a40b](https://github.com/jupyter/docker-stacks/commit/0ceed123a40b)|Merge pull request #328 from mariusvniekerk/spylon-kernel  Pin spylon-kernel version|
 |Jan. 02, 2017|[6018daa19365](https://github.com/jupyter/docker-stacks/commit/6018daa19365)|Merge pull request #322 from parente/base-image-updates  debian, miniconda, notebook version, option updates|
 |Dec. 31, 2016|[b17be6205231](https://github.com/jupyter/docker-stacks/commit/b17be6205231)|Merge pull request #320 from parente/fix-315-toree-sys-prefix  Install Toree to conda env instead of user home|
 |Dec. 10, 2016|[6399d2faf16f](https://github.com/jupyter/docker-stacks/commit/6399d2faf16f)|Merge pull request #312 from skumagai/tf-0.11.0  TensorFlow 0.11.0|
