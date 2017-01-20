@@ -9,6 +9,7 @@ From the project [README](https://github.com/jupyter/docker-stacks#stacks-tags-v
 
 |Date         |Docker tag / Git SHA                                                        |Commit message|
 |-------------|----------------------------------------------------------------------------|--------------|
+|Jan. 20, 2017|[228ae7a44e0c](https://github.com/jupyter/docker-stacks/commit/228ae7a44e0c)|Merge pull request #329 from jvalhondo/patch-1  update scikit-learn to latest release (v0.18*)|
 |Jan. 12, 2017|[fa77fe99579b](https://github.com/jupyter/docker-stacks/commit/fa77fe99579b)|Merge pull request #324 from parente/r-3.3.2  Upgrade to r-base 3.3.2|
 |Jan. 10, 2017|[0ceed123a40b](https://github.com/jupyter/docker-stacks/commit/0ceed123a40b)|Merge pull request #328 from mariusvniekerk/spylon-kernel  Pin spylon-kernel version|
 |Jan. 02, 2017|[6018daa19365](https://github.com/jupyter/docker-stacks/commit/6018daa19365)|Merge pull request #322 from parente/base-image-updates  debian, miniconda, notebook version, option updates|
