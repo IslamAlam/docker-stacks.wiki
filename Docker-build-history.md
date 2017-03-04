@@ -9,6 +9,7 @@ From the project [README](https://github.com/jupyter/docker-stacks#stacks-tags-v
 
 |Date         |Docker tag / Git SHA                                                        |Commit message|
 |-------------|----------------------------------------------------------------------------|--------------|
+|Mar. 04, 2017|[72cca2a7f3ea](https://github.com/jupyter/docker-stacks/commit/72cca2a7f3ea)|Merge pull request #347 from jupyter/fix-342-newer-jessie  Fix #342: Update debian:jessie base image|
 |Feb. 20, 2017|[387f29b6ca83](https://github.com/jupyter/docker-stacks/commit/387f29b6ca83)|Merge pull request #344 from ramhiser/add-r-tidyverse  R's tidyverse added to r-notebook and datascience-notebook|
 |Jan. 20, 2017|[228ae7a44e0c](https://github.com/jupyter/docker-stacks/commit/228ae7a44e0c)|Merge pull request #329 from jvalhondo/patch-1  update scikit-learn to latest release (v0.18*)|
 |Jan. 12, 2017|[fa77fe99579b](https://github.com/jupyter/docker-stacks/commit/fa77fe99579b)|Merge pull request #324 from parente/r-3.3.2  Upgrade to r-base 3.3.2|
