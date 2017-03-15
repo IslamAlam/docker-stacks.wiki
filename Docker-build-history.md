@@ -9,6 +9,7 @@ From the project [README](https://github.com/jupyter/docker-stacks#stacks-tags-v
 
 |Date         |Docker tag / Git SHA                                                        |Commit message|
 |-------------|----------------------------------------------------------------------------|--------------|
+|Mar. 15, 2017|[6383877f1242](https://github.com/jupyter/docker-stacks/commit/6383877f1242)|Merge pull request #352 from rudolfkral/patch-1  Bump Py4J to 0.10.4|
 |Mar. 14, 2017|[07292b8ebdd5](https://github.com/jupyter/docker-stacks/commit/07292b8ebdd5)|Merge pull request #350 from basnijholt/master  Bump all the package versions|
 |Mar. 05, 2017|[72cca2a7f3ea](https://github.com/jupyter/docker-stacks/commit/72cca2a7f3ea)|Merge pull request #347 from jupyter/fix-342-newer-jessie  Fix #342: Update debian:jessie base image|
 |Mar. 04, 2017|[72cca2a7f3ea](https://github.com/jupyter/docker-stacks/commit/72cca2a7f3ea)|Merge pull request #347 from jupyter/fix-342-newer-jessie  Fix #342: Update debian:jessie base image|
