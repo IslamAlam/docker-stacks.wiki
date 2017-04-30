@@ -9,6 +9,7 @@ From the project [README](https://github.com/jupyter/docker-stacks#stacks-tags-v
 
 |Date         |Docker tag / Git SHA                                                        |Commit message|
 |-------------|----------------------------------------------------------------------------|--------------|
+|Apr. 30, 2017|[ef9ef707038d](https://github.com/jupyter/docker-stacks/commit/ef9ef707038d)|Merge pull request #373 from naveenkumarmarri/master  PR for issue #367|
 |Apr. 06, 2017|[eb70bcf1a292](https://github.com/jupyter/docker-stacks/commit/eb70bcf1a292)|Merge pull request #366 from parente/update-notebook-5.0  Bump to notebook 5.0, jupyterlab 0.18|
 |Mar. 17, 2017|[c33a7dc0eece](https://github.com/jupyter/docker-stacks/commit/c33a7dc0eece)|Merge pull request #355 from minrk/jupyterlab  add jupyterlab 0.17 to minimal-notebook|
 |Mar. 16, 2017|[9e056d61b7a5](https://github.com/jupyter/docker-stacks/commit/9e056d61b7a5)|Merge pull request #354 from dleehr/master  Adds texlive-xetex package|
