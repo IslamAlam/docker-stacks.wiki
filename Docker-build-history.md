@@ -9,6 +9,7 @@ From the project [README](https://github.com/jupyter/docker-stacks#stacks-tags-v
 
 |Date         |Docker tag / Git SHA                                                        |Commit message|
 |-------------|----------------------------------------------------------------------------|--------------|
+|May. 16, 2017|[bb222f49222e](https://github.com/jupyter/docker-stacks/commit/bb222f49222e)|Merge pull request #375 from minrk/system-wide  reduce files in home directory a bit|
 |May. 13, 2017|[cfddc5a3163f](https://github.com/jupyter/docker-stacks/commit/cfddc5a3163f)|Merge pull request #380 from jbn/master  Add fonts-liberation requirement, fix #372|
 |May. 01, 2017|[599db13f9123](https://github.com/jupyter/docker-stacks/commit/599db13f9123)|Merge pull request #374 from naveenkumarmarri/master  changes for accomomdating lmodern|
 |Apr. 30, 2017|[ef9ef707038d](https://github.com/jupyter/docker-stacks/commit/ef9ef707038d)|Merge pull request #373 from naveenkumarmarri/master  PR for issue #367|
