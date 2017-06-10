@@ -9,6 +9,7 @@ From the project [README](https://github.com/jupyter/docker-stacks#stacks-tags-v
 
 |Date         |Docker tag / Git SHA                                                        |Commit message|
 |-------------|----------------------------------------------------------------------------|--------------|
+|Jun. 10, 2017|[df7a34bebed0](https://github.com/jupyter/docker-stacks/commit/df7a34bebed0)|Merge pull request #397 from Stibbons/start_logs_pr  Add logs to start.sh|
 |May. 27, 2017|[11be019e4079](https://github.com/jupyter/docker-stacks/commit/11be019e4079)|Merge pull request #387 from stolho/master  Change GID of NB_USER to NB_GID if NB_GID is passed as a parameter|
 |May. 16, 2017|[bb222f49222e](https://github.com/jupyter/docker-stacks/commit/bb222f49222e)|Merge pull request #375 from minrk/system-wide  reduce files in home directory a bit|
 |May. 13, 2017|[cfddc5a3163f](https://github.com/jupyter/docker-stacks/commit/cfddc5a3163f)|Merge pull request #380 from jbn/master  Add fonts-liberation requirement, fix #372|
