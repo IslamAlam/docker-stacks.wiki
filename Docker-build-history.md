@@ -9,6 +9,7 @@ From the project [README](https://github.com/jupyter/docker-stacks#stacks-tags-v
 
 |Date         |Docker tag / Git SHA                                                        |Commit message|
 |-------------|----------------------------------------------------------------------------|--------------|
+|Jun. 29, 2017|[8e15d329f1e9](https://github.com/jupyter/docker-stacks/commit/8e15d329f1e9)|Merge pull request #407 from parente/miniconda-py36-spy  miniconda 4.3.x, python 3.6, spylon 0.4, sparklyr|
 |Jun. 25, 2017|[628fbcb24afd](https://github.com/jupyter/docker-stacks/commit/628fbcb24afd)|Merge pull request #404 from pando85/master  [Update] Spark updated to 2.1.1|
 |Jun. 21, 2017|[d7b570a16da5](https://github.com/jupyter/docker-stacks/commit/d7b570a16da5)|Merge pull request #403 from parente/fix-includedir  Revert "Fix sudoers.d inclusion on debian img (fix #394)"|
 |Jun. 10, 2017|[df7a34bebed0](https://github.com/jupyter/docker-stacks/commit/df7a34bebed0)|Merge pull request #397 from Stibbons/start_logs_pr  Add logs to start.sh|
