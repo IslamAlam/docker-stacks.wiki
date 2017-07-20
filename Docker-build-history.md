@@ -9,6 +9,7 @@ From the project [README](https://github.com/jupyter/docker-stacks#stacks-tags-v
 
 |Date         |Docker tag / Git SHA                                                        |Commit message|
 |-------------|----------------------------------------------------------------------------|--------------|
+|Jul. 20, 2017|[608d828c25a0](https://github.com/jupyter/docker-stacks/commit/608d828c25a0)|Merge pull request #417 from uodna/upgrade-spark-2.2.0  Upgrade Spark to 2.2.0|
 |Jul. 11, 2017|[c1b0cf6bf4d6](https://github.com/jupyter/docker-stacks/commit/c1b0cf6bf4d6)|Merge pull request #413 from parente/docker-cloud  Enable master branch build-tag-push on Docker Cloud|
 |Jul. 11, 2017|[c1b0cf6bf4d6](https://github.com/jupyter/docker-stacks/commit/c1b0cf6bf4d6)|Merge pull request #413 from parente/docker-cloud  Enable master branch build-tag-push on Docker Cloud|
 |Jun. 29, 2017|[8e15d329f1e9](https://github.com/jupyter/docker-stacks/commit/8e15d329f1e9)|Merge pull request #407 from parente/miniconda-py36-spy  miniconda 4.3.x, python 3.6, spylon 0.4, sparklyr|
