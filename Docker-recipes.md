@@ -157,6 +157,8 @@ Ref: https://github.com/jupyter/docker-stacks/issues/199
 
 JupyterLab is preinstalled as a notebook extension starting in tag [c33a7dc0eece](https://github.com/jupyter/docker-stacks/wiki/Docker-build-history).
 
+You can try jupyterlab using e.g. `docker run -it --rm -p 8888:8888 jupyter/datascience-notebook start.sh jupyter lab`
+
 ## Use jupyter/all-spark-notebooks with an existing Spark/YARN cluster
 
 Courtesy of @britishbadger:
