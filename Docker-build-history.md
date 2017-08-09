@@ -9,6 +9,7 @@ From the project [README](https://github.com/jupyter/docker-stacks#stacks-tags-v
 
 |Date         |Docker tag / Git SHA                                                        |Commit message|
 |-------------|----------------------------------------------------------------------------|--------------|
+|Aug. 09, 2017|[0c68990e9304](https://github.com/jupyter/docker-stacks/commit/0c68990e9304)|Merge pull request #425 from minrk/warn-ignored-config  warn about unused config|
 |Jul. 21, 2017|[b4dd11e16ae4](https://github.com/jupyter/docker-stacks/commit/b4dd11e16ae4)|Merge pull request #420 from minrk/fix-check-root  start.sh: fix check for if we are root|
 |Jul. 20, 2017|[608d828c25a0](https://github.com/jupyter/docker-stacks/commit/608d828c25a0)|Merge pull request #417 from uodna/upgrade-spark-2.2.0  Upgrade Spark to 2.2.0|
 |Jul. 11, 2017|[c1b0cf6bf4d6](https://github.com/jupyter/docker-stacks/commit/c1b0cf6bf4d6)|Merge pull request #413 from parente/docker-cloud  Enable master branch build-tag-push on Docker Cloud|
