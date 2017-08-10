@@ -9,6 +9,7 @@ From the project [README](https://github.com/jupyter/docker-stacks#stacks-tags-v
 
 |Date         |Docker tag / Git SHA                                                        |Commit message|
 |-------------|----------------------------------------------------------------------------|--------------|
+|Aug. 10, 2017|[82b978b3ceeb](https://github.com/jupyter/docker-stacks/commit/82b978b3ceeb)|Merge pull request #428 from minrk/ubu  proposal: base image on ubuntu:16.04 (LTS)|
 |Aug. 10, 2017|[0c68990e9304](https://github.com/jupyter/docker-stacks/commit/0c68990e9304)|Merge pull request #425 from minrk/warn-ignored-config  warn about unused config|
 |Aug. 09, 2017|[0c68990e9304](https://github.com/jupyter/docker-stacks/commit/0c68990e9304)|Merge pull request #425 from minrk/warn-ignored-config  warn about unused config|
 |Jul. 21, 2017|[b4dd11e16ae4](https://github.com/jupyter/docker-stacks/commit/b4dd11e16ae4)|Merge pull request #420 from minrk/fix-check-root  start.sh: fix check for if we are root|
