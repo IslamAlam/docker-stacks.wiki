@@ -9,6 +9,7 @@ From the project [README](https://github.com/jupyter/docker-stacks#stacks-tags-v
 
 |Date         |Docker tag / Git SHA                                                        |Commit message|
 |-------------|----------------------------------------------------------------------------|--------------|
+|Aug. 11, 2017|[5ded1de07260](https://github.com/jupyter/docker-stacks/commit/5ded1de07260)|Merge pull request #431 from minrk/docker-args  make jupyterhub env->cli args optional|
 |Aug. 11, 2017|[cc9feab481f7](https://github.com/jupyter/docker-stacks/commit/cc9feab481f7)|Merge pull request #433 from minrk/rm-py2  Remove Python 2|
 |Aug. 10, 2017|[82b978b3ceeb](https://github.com/jupyter/docker-stacks/commit/82b978b3ceeb)|Merge pull request #428 from minrk/ubu  proposal: base image on ubuntu:16.04 (LTS)|
 |Aug. 10, 2017|[0c68990e9304](https://github.com/jupyter/docker-stacks/commit/0c68990e9304)|Merge pull request #425 from minrk/warn-ignored-config  warn about unused config|
