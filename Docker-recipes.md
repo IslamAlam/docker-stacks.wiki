@@ -226,3 +226,16 @@ USER $NB_USER
 ```
 
 Ref: https://github.com/jupyter/docker-stacks/issues/369
+
+## Use containers with a specific version of JupyterHub
+
+The fix is to make sure that the same version of jupyterhub is installed in your image as the Hub itself.
+
+In general, this is enough:
+
+```
+FROM  jupyter/base-notebook:5ded1de07260
+RUN pip install jupyterhub==0.8.0b1
+```
+
+Ref: https://github.com/jupyter/docker-stacks/issues/423#issuecomment-322767742
