@@ -239,3 +239,29 @@ RUN pip install jupyterhub==0.8.0b1
 ```
 
 Ref: https://github.com/jupyter/docker-stacks/issues/423#issuecomment-322767742
+
+## Add Python 2.x to the container
+
+Python 2.x was removed from all images on August 10th, 2017, starting in tag `cc9feab481f7`. You can add a Python 2.x environment by defining your own Dockerfile inheriting from one of the images like so:
+
+```
+# Choose your desired base image
+FROM jupyter/scipy-notebook:latest
+
+# Create a Python 2.x environment using conda including at least the ipython kernel
+# and the kernda utility.
+RUN conda create --quiet --yes -p $CONDA_DIR/envs/python2 python=2.7 ipython kernda \
+    conda remove -n python2 --quiet --yes --force qt pyqt && \
+    conda clean -tipsy
+
+USER root
+
+# Create a global kernelspec in the image and modify it so that it properly activates
+# the python2 conda environment.
+RUN $CONDA_DIR/envs/python2/bin/python -m ipykernel install && \
+    kernda -o -y /usr/local/share/jupyter/kernels/python2/kernel.json
+
+USER $NB_USER
+```
+
+Ref: https://github.com/jupyter/docker-stacks/issues/440
