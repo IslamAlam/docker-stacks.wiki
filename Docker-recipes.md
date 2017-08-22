@@ -240,7 +240,7 @@ RUN pip install jupyterhub==0.8.0b1
 
 Ref: https://github.com/jupyter/docker-stacks/issues/423#issuecomment-322767742
 
-## Add Python 2.x to the container
+## Add a Python 2.x environment
 
 Python 2.x was removed from all images on August 10th, 2017, starting in tag `cc9feab481f7`. You can add a Python 2.x environment by defining your own Dockerfile inheriting from one of the images like so:
 
