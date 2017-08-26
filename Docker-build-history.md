@@ -9,6 +9,7 @@ From the project [README](https://github.com/jupyter/docker-stacks#stacks-tags-v
 
 |Date         |Docker tag / Git SHA                                                        |Commit message|
 |-------------|----------------------------------------------------------------------------|--------------|
+|Aug. 26, 2017|[93b880cb801c](https://github.com/jupyter/docker-stacks/commit/93b880cb801c)|Merge pull request #446 from parente/doc-ports-for-lab  [ci skip] Documentation improvements|
 |Aug. 18, 2017|[8f56e3c47fec](https://github.com/jupyter/docker-stacks/commit/8f56e3c47fec)|Merge pull request #441 from jupyter/py2-readme  [ci skip] Note in README about Python 2.x|
 |Aug. 16, 2017|[37af02395694](https://github.com/jupyter/docker-stacks/commit/37af02395694)|Merge pull request #438 from fouding/patch-2  fix condition-testing syntax bugs|
 |Aug. 11, 2017|[5ded1de07260](https://github.com/jupyter/docker-stacks/commit/5ded1de07260)|Merge pull request #431 from minrk/docker-args  make jupyterhub env->cli args optional|
