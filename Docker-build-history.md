@@ -9,6 +9,7 @@ From the project [README](https://github.com/jupyter/docker-stacks#stacks-tags-v
 
 |Date         |Docker tag / Git SHA                                                        |Commit message|
 |-------------|----------------------------------------------------------------------------|--------------|
+|Aug. 27, 2017|[c8797824e8c0](https://github.com/jupyter/docker-stacks/commit/c8797824e8c0)|Merge pull request #435 from minrk/permissions  use groups for managing write-access to files|
 |Aug. 26, 2017|[93b880cb801c](https://github.com/jupyter/docker-stacks/commit/93b880cb801c)|Merge pull request #446 from parente/doc-ports-for-lab  [ci skip] Documentation improvements|
 |Aug. 26, 2017|[93b880cb801c](https://github.com/jupyter/docker-stacks/commit/93b880cb801c)|Merge pull request #446 from parente/doc-ports-for-lab  [ci skip] Documentation improvements|
 |Aug. 18, 2017|[8f56e3c47fec](https://github.com/jupyter/docker-stacks/commit/8f56e3c47fec)|Merge pull request #441 from jupyter/py2-readme  [ci skip] Note in README about Python 2.x|
