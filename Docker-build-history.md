@@ -9,6 +9,7 @@ From the project [README](https://github.com/jupyter/docker-stacks#stacks-tags-v
 
 |Date         |Docker tag / Git SHA                                                        |Commit message|
 |-------------|----------------------------------------------------------------------------|--------------|
+|Sep. 05, 2017|[786611348de1](https://github.com/jupyter/docker-stacks/commit/786611348de1)|Merge pull request #456 from parente/add-keras-stack  Add keras|
 |Sep. 04, 2017|[16e6d72cbff3](https://github.com/jupyter/docker-stacks/commit/16e6d72cbff3)|Merge pull request #452 from parente/bump-ipywidgets  Update ipywidgets to 7.0.x|
 |Aug. 29, 2017|[cf6258237ff9](https://github.com/jupyter/docker-stacks/commit/cf6258237ff9)|Merge pull request #451 from parente/doc-fix-py2-ref  [ci skip] Remove py2 reference|
 |Aug. 27, 2017|[c8797824e8c0](https://github.com/jupyter/docker-stacks/commit/c8797824e8c0)|Merge pull request #435 from minrk/permissions  use groups for managing write-access to files|
