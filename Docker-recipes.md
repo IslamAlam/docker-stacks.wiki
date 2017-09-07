@@ -250,7 +250,7 @@ FROM jupyter/scipy-notebook:latest
 
 # Create a Python 2.x environment using conda including at least the ipython kernel
 # and the kernda utility.
-RUN conda create --quiet --yes -p $CONDA_DIR/envs/python2 python=2.7 ipython kernda \
+RUN conda create --quiet --yes -p $CONDA_DIR/envs/python2 python=2.7 ipython ipykernel kernda && \
     conda remove -n python2 --quiet --yes --force qt pyqt && \
     conda clean -tipsy
 
