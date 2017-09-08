@@ -9,6 +9,7 @@ From the project [README](https://github.com/jupyter/docker-stacks#stacks-tags-v
 
 |Date         |Docker tag / Git SHA                                                        |Commit message|
 |-------------|----------------------------------------------------------------------------|--------------|
+|Sep. 08, 2017|[7c45ec67c8e7](https://github.com/jupyter/docker-stacks/commit/7c45ec67c8e7)|Merge pull request #458 from minrk/fix-workdir  homedir fixes|
 |Sep. 06, 2017|[c64b1e33ae52](https://github.com/jupyter/docker-stacks/commit/c64b1e33ae52)|Merge pull request #457 from ontouchstart/ontouchstart  Fix inherit-diagram: debian@SHA -> ubuntu@SHA|
 |Sep. 05, 2017|[786611348de1](https://github.com/jupyter/docker-stacks/commit/786611348de1)|Merge pull request #456 from parente/add-keras-stack  Add keras|
 |Sep. 04, 2017|[16e6d72cbff3](https://github.com/jupyter/docker-stacks/commit/16e6d72cbff3)|Merge pull request #452 from parente/bump-ipywidgets  Update ipywidgets to 7.0.x|
