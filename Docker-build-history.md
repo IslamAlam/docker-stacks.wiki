@@ -9,6 +9,7 @@ From the project [README](https://github.com/jupyter/docker-stacks#stacks-tags-v
 
 |Date         |Docker tag / Git SHA                                                        |Commit message|
 |-------------|----------------------------------------------------------------------------|--------------|
+|Sep. 09, 2017|[3b04f14d3736](https://github.com/jupyter/docker-stacks/commit/3b04f14d3736)|Merge pull request #453 from naveenkumarmarri/master  Added support for facets visualization|
 |Sep. 08, 2017|[7c45ec67c8e7](https://github.com/jupyter/docker-stacks/commit/7c45ec67c8e7)|Merge pull request #458 from minrk/fix-workdir  homedir fixes|
 |Sep. 06, 2017|[c64b1e33ae52](https://github.com/jupyter/docker-stacks/commit/c64b1e33ae52)|Merge pull request #457 from ontouchstart/ontouchstart  Fix inherit-diagram: debian@SHA -> ubuntu@SHA|
 |Sep. 05, 2017|[786611348de1](https://github.com/jupyter/docker-stacks/commit/786611348de1)|Merge pull request #456 from parente/add-keras-stack  Add keras|
