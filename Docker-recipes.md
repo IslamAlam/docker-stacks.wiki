@@ -249,7 +249,8 @@ Python 2.x was removed from all images on August 10th, 2017, starting in tag `cc
 FROM jupyter/scipy-notebook:latest
 
 # Create a Python 2.x environment using conda including at least the ipython kernel
-# and the kernda utility.
+# and the kernda utility. Add any additional packages you want available for use
+# in a Python 2 notebook to the first line here (e.g., pandas, matplotlib, etc.)
 RUN conda create --quiet --yes -p $CONDA_DIR/envs/python2 python=2.7 ipython ipykernel kernda && \
     conda remove -n python2 --quiet --yes --force qt pyqt && \
     conda clean -tipsy
