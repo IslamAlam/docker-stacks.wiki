@@ -259,9 +259,11 @@ USER root
 # Create a global kernelspec in the image and modify it so that it properly activates
 # the python2 conda environment.
 RUN $CONDA_DIR/envs/python2/bin/python -m ipykernel install && \
-    kernda -o -y /usr/local/share/jupyter/kernels/python2/kernel.json
+    /bin/bash -c "source activate python2 && kernda -o -y /opt/conda/envs/python2/share/jupyter/kernels/python2/kernel.json"
 
 USER $NB_USER
 ```
+
+
 
 Ref: https://github.com/jupyter/docker-stacks/issues/440
