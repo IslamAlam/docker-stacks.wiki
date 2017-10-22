@@ -9,6 +9,7 @@ From the project [README](https://github.com/jupyter/docker-stacks#stacks-tags-v
 
 |Date         |Docker tag / Git SHA                                                        |Commit message|
 |-------------|----------------------------------------------------------------------------|--------------|
+|Oct. 22, 2017|[9e9dea89d68c](https://github.com/jupyter/docker-stacks/commit/9e9dea89d68c)|Merge pull request #482 from gnestor/notebook-5.2.0  Upgrade to notebook 5.2.0|
 |Sep. 29, 2017|[e1677043235c](https://github.com/jupyter/docker-stacks/commit/e1677043235c)|Merge pull request #473 from gnestor/master  Upgrade to notebook 5.1|
 |Sep. 10, 2017|[ae885c0a6226](https://github.com/jupyter/docker-stacks/commit/ae885c0a6226)|Merge pull request #462 from parente/fix-facets  Fix facets install|
 |Sep. 09, 2017|[3b04f14d3736](https://github.com/jupyter/docker-stacks/commit/3b04f14d3736)|Merge pull request #453 from naveenkumarmarri/master  Added support for facets visualization|
