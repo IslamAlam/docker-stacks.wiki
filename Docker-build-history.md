@@ -9,6 +9,7 @@ From the project [README](https://github.com/jupyter/docker-stacks#stacks-tags-v
 
 |Date         |Docker tag / Git SHA                                                        |Commit message|
 |-------------|----------------------------------------------------------------------------|--------------|
+|Oct. 23, 2017|[da2c5a4d00fa](https://github.com/jupyter/docker-stacks/commit/da2c5a4d00fa)|Merge pull request #485 from tylere/master  Update jupyterlab to 0.28|
 |Oct. 22, 2017|[9e9dea89d68c](https://github.com/jupyter/docker-stacks/commit/9e9dea89d68c)|Merge pull request #482 from gnestor/notebook-5.2.0  Upgrade to notebook 5.2.0|
 |Sep. 29, 2017|[e1677043235c](https://github.com/jupyter/docker-stacks/commit/e1677043235c)|Merge pull request #473 from gnestor/master  Upgrade to notebook 5.1|
 |Sep. 10, 2017|[ae885c0a6226](https://github.com/jupyter/docker-stacks/commit/ae885c0a6226)|Merge pull request #462 from parente/fix-facets  Fix facets install|
