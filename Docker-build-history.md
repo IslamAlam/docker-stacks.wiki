@@ -10,6 +10,7 @@ From the project [README](https://github.com/jupyter/docker-stacks#stacks-tags-v
 |Date         |Docker tag / Git SHA                                                        |Commit message|
 |-------------|----------------------------------------------------------------------------|--------------|
 |Nov. 14, 2017|[7fd175ec22c7](https://github.com/jupyter/docker-stacks/commit/7fd175ec22c7)|Merge pull request #499 from minrk/prepend-r-channel  prepend R channel|
+|Nov. 14, 2017|[7fd175ec22c7](https://github.com/jupyter/docker-stacks/commit/7fd175ec22c7)|Merge pull request #499 from minrk/prepend-r-channel  prepend R channel|
 |Nov. 13, 2017|[417e06bfc446](https://github.com/jupyter/docker-stacks/commit/417e06bfc446)|Merge pull request #496 from blacknred0/master  Patch R package install user issues|
 |Nov. 11, 2017|[279b14bbdda3](https://github.com/jupyter/docker-stacks/commit/279b14bbdda3)|Merge pull request #495 from minrk/bump-miniconda  bump miniconda version to 4.3.30|
 |Oct. 23, 2017|[da2c5a4d00fa](https://github.com/jupyter/docker-stacks/commit/da2c5a4d00fa)|Merge pull request #485 from tylere/master  Update jupyterlab to 0.28|
