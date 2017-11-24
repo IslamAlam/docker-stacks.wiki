@@ -9,6 +9,7 @@ From the project [README](https://github.com/jupyter/docker-stacks#stacks-tags-v
 
 |Date         |Docker tag / Git SHA                                                        |Commit message|
 |-------------|----------------------------------------------------------------------------|--------------|
+|Nov. 24, 2017|[033056e6d164](https://github.com/jupyter/docker-stacks/commit/033056e6d164)|Merge pull request #507 from tlinnet/master  Activate ipywidgets for JupyterLab. #505|
 |Nov. 18, 2017|[e89b2fe9974b](https://github.com/jupyter/docker-stacks/commit/e89b2fe9974b)|Merge pull request #503 from fasib/fix-r-missing-tzdata  (fix) Add tzdata as R pre-requisites. #502|
 |Nov. 14, 2017|[7fd175ec22c7](https://github.com/jupyter/docker-stacks/commit/7fd175ec22c7)|Merge pull request #499 from minrk/prepend-r-channel  prepend R channel|
 |Nov. 14, 2017|[7fd175ec22c7](https://github.com/jupyter/docker-stacks/commit/7fd175ec22c7)|Merge pull request #499 from minrk/prepend-r-channel  prepend R channel|
