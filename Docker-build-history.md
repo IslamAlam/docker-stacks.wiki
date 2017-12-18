@@ -9,6 +9,7 @@ From the project [README](https://github.com/jupyter/docker-stacks#stacks-tags-v
 
 |Date         |Docker tag / Git SHA                                                        |Commit message|
 |-------------|----------------------------------------------------------------------------|--------------|
+|Dec. 18, 2017|[e5c5a7d3e52d](https://github.com/jupyter/docker-stacks/commit/e5c5a7d3e52d)|Merge pull request #508 from parente/406-integration-tests  pytest integration tests|
 |Dec. 04, 2017|[c7fb6660d096](https://github.com/jupyter/docker-stacks/commit/c7fb6660d096)|Merge pull request #510 from ellisvalentiner/julia-0.6.0  julia 0.6.0|
 |Nov. 24, 2017|[033056e6d164](https://github.com/jupyter/docker-stacks/commit/033056e6d164)|Merge pull request #507 from tlinnet/master  Activate ipywidgets for JupyterLab. #505|
 |Nov. 18, 2017|[e89b2fe9974b](https://github.com/jupyter/docker-stacks/commit/e89b2fe9974b)|Merge pull request #503 from fasib/fix-r-missing-tzdata  (fix) Add tzdata as R pre-requisites. #502|
