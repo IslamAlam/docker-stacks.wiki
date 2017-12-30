@@ -9,6 +9,7 @@ From the project [README](https://github.com/jupyter/docker-stacks#stacks-tags-v
 
 |Date         |Docker tag / Git SHA                                                        |Commit message|
 |-------------|----------------------------------------------------------------------------|--------------|
+|Dec. 30, 2017|[2c80cf3537ca](https://github.com/jupyter/docker-stacks/commit/2c80cf3537ca)|Merge pull request #509 from tlinnet/master   Fix for granting SUDO to jovyan user and run bash commands.|
 |Dec. 26, 2017|[0b3ec811c968](https://github.com/jupyter/docker-stacks/commit/0b3ec811c968)|Merge pull request #520 from codles/patch-2  Update Julia version in README to match script|
 |Dec. 19, 2017|[db3ee82ad08a](https://github.com/jupyter/docker-stacks/commit/db3ee82ad08a)|Merge pull request #518 from ellisvalentiner/patch-1  Julia v0.6.2|
 |Dec. 18, 2017|[e5c5a7d3e52d](https://github.com/jupyter/docker-stacks/commit/e5c5a7d3e52d)|Merge pull request #508 from parente/406-integration-tests  pytest integration tests|
