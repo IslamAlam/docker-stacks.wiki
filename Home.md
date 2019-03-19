@@ -7,6 +7,7 @@ The remainder of this page is an auto-generated index of Docker image build date
 
 |Date|Image|Links|
 |-|-|-|
+|`2019-03-19T04:02:35Z`|`jupyter/tensorflow-notebook:0d96d93393f7`|[Git diff](https://github.com/jupyter/docker-stacks/commit/0d96d93393f7ea0b801e868141974084a7308d86)<br />[Dockerfile](https://github.com/jupyter/docker-stacks/blob/0d96d93393f7ea0b801e868141974084a7308d86/tensorflow-notebook/Dockerfile)<br />[Build manifest](./tensorflow-notebook-0d96d93393f7)|
 |`2019-03-19T03:46:06Z`|`jupyter/datascience-notebook:0d96d93393f7`|[Git diff](https://github.com/jupyter/docker-stacks/commit/0d96d93393f7ea0b801e868141974084a7308d86)<br />[Dockerfile](https://github.com/jupyter/docker-stacks/blob/0d96d93393f7ea0b801e868141974084a7308d86/datascience-notebook/Dockerfile)<br />[Build manifest](./datascience-notebook-0d96d93393f7)|
 |`2019-03-19T03:29:15Z`|`jupyter/pyspark-notebook:0d96d93393f7`|[Git diff](https://github.com/jupyter/docker-stacks/commit/0d96d93393f7ea0b801e868141974084a7308d86)<br />[Dockerfile](https://github.com/jupyter/docker-stacks/blob/0d96d93393f7ea0b801e868141974084a7308d86/pyspark-notebook/Dockerfile)<br />[Build manifest](./pyspark-notebook-0d96d93393f7)|
 |`2019-03-19T03:13:49Z`|`jupyter/r-notebook:0d96d93393f7`|[Git diff](https://github.com/jupyter/docker-stacks/commit/0d96d93393f7ea0b801e868141974084a7308d86)<br />[Dockerfile](https://github.com/jupyter/docker-stacks/blob/0d96d93393f7ea0b801e868141974084a7308d86/r-notebook/Dockerfile)<br />[Build manifest](./r-notebook-0d96d93393f7)|
