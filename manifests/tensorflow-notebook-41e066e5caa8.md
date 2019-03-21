@@ -1,5 +1,5 @@
-* Build datetime: 2019-03-21T03:11:08Z
-* DockerHub build code: bxdowbikdyfapqa4f5khp3b
+* Build datetime: 2019-03-21T05:01:05Z
+* DockerHub build code: bpssk5nalowwtktes6sxruz
 * Docker image: index.docker.io/jupyter/tensorflow-notebook:41e066e5caa8
 * Git commit SHA: [41e066e5caa8b1a675b1b1730b4685db12671719](https://github.com/jupyter/docker-stacks/commit/41e066e5caa8b1a675b1b1730b4685db12671719)
 * Git commit message:
