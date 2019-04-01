@@ -1,5 +1,5 @@
-* Build datetime: 2019-04-01T19:15:29Z
-* DockerHub build code: bx4cywwajywth58ycfyb7qd
+* Build datetime: 2019-04-01T20:50:27Z
+* DockerHub build code: bz2tsfmaxnube9hvmqpunws
 * Docker image: index.docker.io/jupyter/all-spark-notebook:65761486d5d3
 * Git commit SHA: [65761486d5d3875b6090e49e8a9a7fb208a50d75](https://github.com/jupyter/docker-stacks/commit/65761486d5d3875b6090e49e8a9a7fb208a50d75)
 * Git commit message:
