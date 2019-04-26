@@ -7,6 +7,7 @@ The remainder of this page is an auto-generated index of Docker image build date
 
 |Date|Image|Links|
 |-|-|-|
+|`2019-04-26T16:18:16Z`|`jupyter/datascience-notebook:ae5f7e104dd5`|[Git diff](https://github.com/jupyter/docker-stacks/commit/ae5f7e104dd57bb2e321f5f6729bc1793817d183)<br />[Dockerfile](https://github.com/jupyter/docker-stacks/blob/ae5f7e104dd57bb2e321f5f6729bc1793817d183/datascience-notebook/Dockerfile)<br />[Build manifest](./datascience-notebook-ae5f7e104dd5)|
 |`2019-04-26T16:00:13Z`|`jupyter/pyspark-notebook:ae5f7e104dd5`|[Git diff](https://github.com/jupyter/docker-stacks/commit/ae5f7e104dd57bb2e321f5f6729bc1793817d183)<br />[Dockerfile](https://github.com/jupyter/docker-stacks/blob/ae5f7e104dd57bb2e321f5f6729bc1793817d183/pyspark-notebook/Dockerfile)<br />[Build manifest](./pyspark-notebook-ae5f7e104dd5)|
 |`2019-04-26T15:43:36Z`|`jupyter/r-notebook:ae5f7e104dd5`|[Git diff](https://github.com/jupyter/docker-stacks/commit/ae5f7e104dd57bb2e321f5f6729bc1793817d183)<br />[Dockerfile](https://github.com/jupyter/docker-stacks/blob/ae5f7e104dd57bb2e321f5f6729bc1793817d183/r-notebook/Dockerfile)<br />[Build manifest](./r-notebook-ae5f7e104dd5)|
 |`2019-04-26T15:29:18Z`|`jupyter/scipy-notebook:ae5f7e104dd5`|[Git diff](https://github.com/jupyter/docker-stacks/commit/ae5f7e104dd57bb2e321f5f6729bc1793817d183)<br />[Dockerfile](https://github.com/jupyter/docker-stacks/blob/ae5f7e104dd57bb2e321f5f6729bc1793817d183/scipy-notebook/Dockerfile)<br />[Build manifest](./scipy-notebook-ae5f7e104dd5)|
