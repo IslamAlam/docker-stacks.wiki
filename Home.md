@@ -7,6 +7,7 @@ The remainder of this page is an auto-generated index of Docker image build date
 
 |Date|Image|Links|
 |-|-|-|
+|`2019-04-26T15:15:56Z`|`jupyter/minimal-notebook:ae5f7e104dd5`|[Git diff](https://github.com/jupyter/docker-stacks/commit/ae5f7e104dd57bb2e321f5f6729bc1793817d183)<br />[Dockerfile](https://github.com/jupyter/docker-stacks/blob/ae5f7e104dd57bb2e321f5f6729bc1793817d183/minimal-notebook/Dockerfile)<br />[Build manifest](./minimal-notebook-ae5f7e104dd5)|
 |`2019-04-26T15:05:12Z`|`jupyter/base-notebook:ae5f7e104dd5`|[Git diff](https://github.com/jupyter/docker-stacks/commit/ae5f7e104dd57bb2e321f5f6729bc1793817d183)<br />[Dockerfile](https://github.com/jupyter/docker-stacks/blob/ae5f7e104dd57bb2e321f5f6729bc1793817d183/base-notebook/Dockerfile)<br />[Build manifest](./base-notebook-ae5f7e104dd5)|
 |`2019-04-26T09:22:55Z`|`jupyter/all-spark-notebook:576f26fdf931`|[Git diff](https://github.com/jupyter/docker-stacks/commit/576f26fdf9317accc14f668a7f40ba2bd58ca929)<br />[Dockerfile](https://github.com/jupyter/docker-stacks/blob/576f26fdf9317accc14f668a7f40ba2bd58ca929/all-spark-notebook/Dockerfile)<br />[Build manifest](./all-spark-notebook-576f26fdf931)|
 |`2019-04-26T08:47:06Z`|`jupyter/tensorflow-notebook:576f26fdf931`|[Git diff](https://github.com/jupyter/docker-stacks/commit/576f26fdf9317accc14f668a7f40ba2bd58ca929)<br />[Dockerfile](https://github.com/jupyter/docker-stacks/blob/576f26fdf9317accc14f668a7f40ba2bd58ca929/tensorflow-notebook/Dockerfile)<br />[Build manifest](./tensorflow-notebook-576f26fdf931)|
