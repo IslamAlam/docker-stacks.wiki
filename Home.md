@@ -7,6 +7,7 @@ The remainder of this page is an auto-generated index of Docker image build date
 
 |Date|Image|Links|
 |-|-|-|
+|`2019-04-26T16:51:07Z`|`jupyter/all-spark-notebook:ae5f7e104dd5`|[Git diff](https://github.com/jupyter/docker-stacks/commit/ae5f7e104dd57bb2e321f5f6729bc1793817d183)<br />[Dockerfile](https://github.com/jupyter/docker-stacks/blob/ae5f7e104dd57bb2e321f5f6729bc1793817d183/all-spark-notebook/Dockerfile)<br />[Build manifest](./all-spark-notebook-ae5f7e104dd5)|
 |`2019-04-26T16:32:56Z`|`jupyter/tensorflow-notebook:ae5f7e104dd5`|[Git diff](https://github.com/jupyter/docker-stacks/commit/ae5f7e104dd57bb2e321f5f6729bc1793817d183)<br />[Dockerfile](https://github.com/jupyter/docker-stacks/blob/ae5f7e104dd57bb2e321f5f6729bc1793817d183/tensorflow-notebook/Dockerfile)<br />[Build manifest](./tensorflow-notebook-ae5f7e104dd5)|
 |`2019-04-26T16:18:16Z`|`jupyter/datascience-notebook:ae5f7e104dd5`|[Git diff](https://github.com/jupyter/docker-stacks/commit/ae5f7e104dd57bb2e321f5f6729bc1793817d183)<br />[Dockerfile](https://github.com/jupyter/docker-stacks/blob/ae5f7e104dd57bb2e321f5f6729bc1793817d183/datascience-notebook/Dockerfile)<br />[Build manifest](./datascience-notebook-ae5f7e104dd5)|
 |`2019-04-26T16:00:13Z`|`jupyter/pyspark-notebook:ae5f7e104dd5`|[Git diff](https://github.com/jupyter/docker-stacks/commit/ae5f7e104dd57bb2e321f5f6729bc1793817d183)<br />[Dockerfile](https://github.com/jupyter/docker-stacks/blob/ae5f7e104dd57bb2e321f5f6729bc1793817d183/pyspark-notebook/Dockerfile)<br />[Build manifest](./pyspark-notebook-ae5f7e104dd5)|
