@@ -7,6 +7,7 @@ The remainder of this page is an auto-generated index of Docker image build date
 
 |Date|Image|Links|
 |-|-|-|
+|`2019-05-05T17:43:25Z`|`jupyter/scipy-notebook:77a770f9f307`|[Git diff](https://github.com/jupyter/docker-stacks/commit/77a770f9f307d0dc67f5585051505cc956a93d6f)<br />[Dockerfile](https://github.com/jupyter/docker-stacks/blob/77a770f9f307d0dc67f5585051505cc956a93d6f/scipy-notebook/Dockerfile)<br />[Build manifest](./scipy-notebook-77a770f9f307)|
 |`2019-05-05T17:30:10Z`|`jupyter/base-notebook:12c9b8b26841`|[Git diff](https://github.com/jupyter/docker-stacks/commit/12c9b8b26841b463e4f6ad09ccc091eedfeee300)<br />[Dockerfile](https://github.com/jupyter/docker-stacks/blob/12c9b8b26841b463e4f6ad09ccc091eedfeee300/base-notebook/Dockerfile)<br />[Build manifest](./base-notebook-12c9b8b26841)|
 |`2019-05-05T17:25:06Z`|`jupyter/minimal-notebook:9f7046ab2e88`|[Git diff](https://github.com/jupyter/docker-stacks/commit/9f7046ab2e88f5ad22927586c52f15aab230cffe)<br />[Dockerfile](https://github.com/jupyter/docker-stacks/blob/9f7046ab2e88f5ad22927586c52f15aab230cffe/minimal-notebook/Dockerfile)<br />[Build manifest](./minimal-notebook-9f7046ab2e88)|
 |`2019-05-05T17:14:26Z`|`jupyter/base-notebook:9f7046ab2e88`|[Git diff](https://github.com/jupyter/docker-stacks/commit/9f7046ab2e88f5ad22927586c52f15aab230cffe)<br />[Dockerfile](https://github.com/jupyter/docker-stacks/blob/9f7046ab2e88f5ad22927586c52f15aab230cffe/base-notebook/Dockerfile)<br />[Build manifest](./base-notebook-9f7046ab2e88)|
