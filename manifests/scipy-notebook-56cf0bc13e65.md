@@ -1,5 +1,5 @@
-* Build datetime: 2019-05-05T21:34:06Z
-* DockerHub build code: bhaquhyk5ptfnsjg5k9na4y
+* Build datetime: 2019-05-05T23:28:44Z
+* DockerHub build code: bvfa5mbhmmgzjwj7foh4skf
 * Docker image: index.docker.io/jupyter/scipy-notebook:56cf0bc13e65
 * Git commit SHA: [56cf0bc13e65e3b593585dba24f3dbae1aa8d1da](https://github.com/jupyter/docker-stacks/commit/56cf0bc13e65e3b593585dba24f3dbae1aa8d1da)
 * Git commit message:
