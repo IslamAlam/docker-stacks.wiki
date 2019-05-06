@@ -1,5 +1,5 @@
-* Build datetime: 2019-05-06T04:42:12Z
-* DockerHub build code: bne36finwwphhspwjxcwybh
+* Build datetime: 2019-05-06T06:31:22Z
+* DockerHub build code: breqmaxrx9usslxdxt3xl5h
 * Docker image: index.docker.io/jupyter/datascience-notebook:c39518a3252f
 * Git commit SHA: [c39518a3252f6f79d208f9d9fea2efb028a3fa6d](https://github.com/jupyter/docker-stacks/commit/c39518a3252f6f79d208f9d9fea2efb028a3fa6d)
 * Git commit message:
