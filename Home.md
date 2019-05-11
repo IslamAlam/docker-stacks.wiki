@@ -7,6 +7,7 @@ The remainder of this page is an auto-generated index of Docker image build date
 
 |Date|Image|Links|
 |-|-|-|
+|`2019-05-11T16:12:42Z`|`jupyter/tensorflow-notebook:ef92c1ee701a`|[Git diff](https://github.com/jupyter/docker-stacks/commit/ef92c1ee701ae68f298d4e5b975de9f4aea9f349)<br />[Dockerfile](https://github.com/jupyter/docker-stacks/blob/ef92c1ee701ae68f298d4e5b975de9f4aea9f349/tensorflow-notebook/Dockerfile)<br />[Build manifest](./tensorflow-notebook-ef92c1ee701a)|
 |`2019-05-11T15:57:03Z`|`jupyter/datascience-notebook:ef92c1ee701a`|[Git diff](https://github.com/jupyter/docker-stacks/commit/ef92c1ee701ae68f298d4e5b975de9f4aea9f349)<br />[Dockerfile](https://github.com/jupyter/docker-stacks/blob/ef92c1ee701ae68f298d4e5b975de9f4aea9f349/datascience-notebook/Dockerfile)<br />[Build manifest](./datascience-notebook-ef92c1ee701a)|
 |`2019-05-11T15:17:51Z`|`jupyter/r-notebook:ef92c1ee701a`|[Git diff](https://github.com/jupyter/docker-stacks/commit/ef92c1ee701ae68f298d4e5b975de9f4aea9f349)<br />[Dockerfile](https://github.com/jupyter/docker-stacks/blob/ef92c1ee701ae68f298d4e5b975de9f4aea9f349/r-notebook/Dockerfile)<br />[Build manifest](./r-notebook-ef92c1ee701a)|
 |`2019-05-11T15:02:47Z`|`jupyter/scipy-notebook:ef92c1ee701a`|[Git diff](https://github.com/jupyter/docker-stacks/commit/ef92c1ee701ae68f298d4e5b975de9f4aea9f349)<br />[Dockerfile](https://github.com/jupyter/docker-stacks/blob/ef92c1ee701ae68f298d4e5b975de9f4aea9f349/scipy-notebook/Dockerfile)<br />[Build manifest](./scipy-notebook-ef92c1ee701a)|
