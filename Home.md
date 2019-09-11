@@ -9,6 +9,7 @@ Each build receives a unique git SHA tag. Starting around 2019-05-19, each build
 
 |Date|Image|Links|
 |-|-|-|
+|`2019-09-11T14:25:54Z`|`jupyter/datascience-notebook:1386e2046833`|[Git diff](https://github.com/jupyter/docker-stacks/commit/1386e20468332f32a028c6224bbd8439eb406ee4)<br />[Dockerfile](https://github.com/jupyter/docker-stacks/blob/1386e20468332f32a028c6224bbd8439eb406ee4/datascience-notebook/Dockerfile)<br />[Build manifest](./datascience-notebook-1386e2046833)|
 |`2019-09-11T13:47:10Z`|`jupyter/r-notebook:1386e2046833`|[Git diff](https://github.com/jupyter/docker-stacks/commit/1386e20468332f32a028c6224bbd8439eb406ee4)<br />[Dockerfile](https://github.com/jupyter/docker-stacks/blob/1386e20468332f32a028c6224bbd8439eb406ee4/r-notebook/Dockerfile)<br />[Build manifest](./r-notebook-1386e2046833)|
 |`2019-09-11T13:17:55Z`|`jupyter/scipy-notebook:1386e2046833`|[Git diff](https://github.com/jupyter/docker-stacks/commit/1386e20468332f32a028c6224bbd8439eb406ee4)<br />[Dockerfile](https://github.com/jupyter/docker-stacks/blob/1386e20468332f32a028c6224bbd8439eb406ee4/scipy-notebook/Dockerfile)<br />[Build manifest](./scipy-notebook-1386e2046833)|
 |`2019-09-11T12:43:26Z`|`jupyter/minimal-notebook:1386e2046833`|[Git diff](https://github.com/jupyter/docker-stacks/commit/1386e20468332f32a028c6224bbd8439eb406ee4)<br />[Dockerfile](https://github.com/jupyter/docker-stacks/blob/1386e20468332f32a028c6224bbd8439eb406ee4/minimal-notebook/Dockerfile)<br />[Build manifest](./minimal-notebook-1386e2046833)|
