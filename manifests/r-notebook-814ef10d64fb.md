@@ -1,5 +1,5 @@
-* Build datetime: 2019-11-10T05:32:49Z
-* DockerHub build code: biqyevjeawu9mnkfisaun5v
+* Build datetime: 2019-11-10T07:53:35Z
+* DockerHub build code: bfix9jpqpqdjnqjm86znha7
 * Docker image: index.docker.io/jupyter/r-notebook:814ef10d64fb
 * Git commit SHA: [814ef10d64fb79570b4eea7a3dfae02669a01dec](https://github.com/jupyter/docker-stacks/commit/814ef10d64fb79570b4eea7a3dfae02669a01dec)
 * Git commit message:
