@@ -1,5 +1,5 @@
-* Build datetime: 2019-11-10T03:09:09Z
-* DockerHub build code: bfb6kzxkjcvebbalqjhnxii
+* Build datetime: 2019-11-10T04:24:35Z
+* DockerHub build code: b6dhfwwkbzztl48ydzxx7fc
 * Docker image: index.docker.io/jupyter/minimal-notebook:814ef10d64fb
 * Git commit SHA: [814ef10d64fb79570b4eea7a3dfae02669a01dec](https://github.com/jupyter/docker-stacks/commit/814ef10d64fb79570b4eea7a3dfae02669a01dec)
 * Git commit message:
@@ -79,7 +79,7 @@ jsonschema                3.1.1                    py37_0    conda-forge
 jupyter_client            5.3.3                    py37_1    conda-forge
 jupyter_core              4.5.0                      py_0    conda-forge
 jupyterhub                1.0.0                    py37_0    conda-forge
-jupyterlab                1.1.3                      py_0    conda-forge
+jupyterlab                1.2.1                      py_0    conda-forge
 jupyterlab_server         1.0.6                      py_0    conda-forge
 krb5                      1.16.3            h05b26f9_1001    conda-forge
 libcurl                   7.65.3               hda55be3_0    conda-forge
