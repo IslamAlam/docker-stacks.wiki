@@ -9,6 +9,7 @@ Each build receives a unique git SHA tag. Starting around 2019-05-19, each build
 
 |Date|Image|Links|
 |-|-|-|
+|`2019-12-02T15:48:38Z`|`jupyter/tensorflow-notebook:7a0c7325e470`|[Git diff](https://github.com/jupyter/docker-stacks/commit/7a0c7325e470b6d9aea05d2baedfc690e858bcba)<br />[Dockerfile](https://github.com/jupyter/docker-stacks/blob/7a0c7325e470b6d9aea05d2baedfc690e858bcba/tensorflow-notebook/Dockerfile)<br />[Build manifest](./tensorflow-notebook-7a0c7325e470)|
 |`2019-12-02T15:24:15Z`|`jupyter/datascience-notebook:7a0c7325e470`|[Git diff](https://github.com/jupyter/docker-stacks/commit/7a0c7325e470b6d9aea05d2baedfc690e858bcba)<br />[Dockerfile](https://github.com/jupyter/docker-stacks/blob/7a0c7325e470b6d9aea05d2baedfc690e858bcba/datascience-notebook/Dockerfile)<br />[Build manifest](./datascience-notebook-7a0c7325e470)|
 |`2019-12-02T14:43:24Z`|`jupyter/pyspark-notebook:7a0c7325e470`|[Git diff](https://github.com/jupyter/docker-stacks/commit/7a0c7325e470b6d9aea05d2baedfc690e858bcba)<br />[Dockerfile](https://github.com/jupyter/docker-stacks/blob/7a0c7325e470b6d9aea05d2baedfc690e858bcba/pyspark-notebook/Dockerfile)<br />[Build manifest](./pyspark-notebook-7a0c7325e470)|
 |`2019-12-02T14:01:22Z`|`jupyter/r-notebook:7a0c7325e470`|[Git diff](https://github.com/jupyter/docker-stacks/commit/7a0c7325e470b6d9aea05d2baedfc690e858bcba)<br />[Dockerfile](https://github.com/jupyter/docker-stacks/blob/7a0c7325e470b6d9aea05d2baedfc690e858bcba/r-notebook/Dockerfile)<br />[Build manifest](./r-notebook-7a0c7325e470)|
