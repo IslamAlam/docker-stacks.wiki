@@ -9,6 +9,7 @@ Each build receives a unique git SHA tag. Starting around 2019-05-19, each build
 
 |Date|Image|Links|
 |-|-|-|
+|`2020-02-28T18:56:46Z`|`jupyter/tensorflow-notebook:678ada768ab1`|[Git diff](https://github.com/jupyter/docker-stacks/commit/678ada768ab10733ca41defefbdae19bf36a5b50)<br />[Dockerfile](https://github.com/jupyter/docker-stacks/blob/678ada768ab10733ca41defefbdae19bf36a5b50/tensorflow-notebook/Dockerfile)<br />[Build manifest](./tensorflow-notebook-678ada768ab1)|
 |`2020-02-28T18:25:42Z`|`jupyter/scipy-notebook:678ada768ab1`|[Git diff](https://github.com/jupyter/docker-stacks/commit/678ada768ab10733ca41defefbdae19bf36a5b50)<br />[Dockerfile](https://github.com/jupyter/docker-stacks/blob/678ada768ab10733ca41defefbdae19bf36a5b50/scipy-notebook/Dockerfile)<br />[Build manifest](./scipy-notebook-678ada768ab1)|
 |`2020-02-28T17:56:21Z`|`jupyter/r-notebook:678ada768ab1`|[Git diff](https://github.com/jupyter/docker-stacks/commit/678ada768ab10733ca41defefbdae19bf36a5b50)<br />[Dockerfile](https://github.com/jupyter/docker-stacks/blob/678ada768ab10733ca41defefbdae19bf36a5b50/r-notebook/Dockerfile)<br />[Build manifest](./r-notebook-678ada768ab1)|
 |`2020-02-28T17:36:40Z`|`jupyter/minimal-notebook:678ada768ab1`|[Git diff](https://github.com/jupyter/docker-stacks/commit/678ada768ab10733ca41defefbdae19bf36a5b50)<br />[Dockerfile](https://github.com/jupyter/docker-stacks/blob/678ada768ab10733ca41defefbdae19bf36a5b50/minimal-notebook/Dockerfile)<br />[Build manifest](./minimal-notebook-678ada768ab1)|
