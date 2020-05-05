@@ -9,6 +9,7 @@ Each build receives a unique git SHA tag. Starting around 2019-05-19, each build
 
 |Date|Image|Links|
 |-|-|-|
+|`2020-05-05T03:55:54Z`|`jupyter/pyspark-notebook:3b1f4f5e6cc1`|[Git diff](https://github.com/jupyter/docker-stacks/commit/3b1f4f5e6cc1fd81a14bd57e805fbb25daa3063c)<br />[Dockerfile](https://github.com/jupyter/docker-stacks/blob/3b1f4f5e6cc1fd81a14bd57e805fbb25daa3063c/pyspark-notebook/Dockerfile)<br />[Build manifest](./pyspark-notebook-3b1f4f5e6cc1)|
 |`2020-05-05T03:26:55Z`|`jupyter/r-notebook:3b1f4f5e6cc1`|[Git diff](https://github.com/jupyter/docker-stacks/commit/3b1f4f5e6cc1fd81a14bd57e805fbb25daa3063c)<br />[Dockerfile](https://github.com/jupyter/docker-stacks/blob/3b1f4f5e6cc1fd81a14bd57e805fbb25daa3063c/r-notebook/Dockerfile)<br />[Build manifest](./r-notebook-3b1f4f5e6cc1)|
 |`2020-05-05T02:59:07Z`|`jupyter/scipy-notebook:3b1f4f5e6cc1`|[Git diff](https://github.com/jupyter/docker-stacks/commit/3b1f4f5e6cc1fd81a14bd57e805fbb25daa3063c)<br />[Dockerfile](https://github.com/jupyter/docker-stacks/blob/3b1f4f5e6cc1fd81a14bd57e805fbb25daa3063c/scipy-notebook/Dockerfile)<br />[Build manifest](./scipy-notebook-3b1f4f5e6cc1)|
 |`2020-05-05T02:26:22Z`|`jupyter/minimal-notebook:3b1f4f5e6cc1`|[Git diff](https://github.com/jupyter/docker-stacks/commit/3b1f4f5e6cc1fd81a14bd57e805fbb25daa3063c)<br />[Dockerfile](https://github.com/jupyter/docker-stacks/blob/3b1f4f5e6cc1fd81a14bd57e805fbb25daa3063c/minimal-notebook/Dockerfile)<br />[Build manifest](./minimal-notebook-3b1f4f5e6cc1)|
