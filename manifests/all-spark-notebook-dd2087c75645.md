@@ -1,5 +1,5 @@
-* Build datetime: 2020-06-15T14:16:34Z
-* DockerHub build code: bkqneos2kuxc2zobkegkj6j
+* Build datetime: 2020-06-15T15:06:20Z
+* DockerHub build code: brk8ypucbkfrmg7mytzsd2f
 * Docker image: index.docker.io/jupyter/all-spark-notebook:dd2087c75645
 * Docker image size: 
 * Git commit SHA: [dd2087c7564588e89b774218bee8c07c60ef49c9](https://github.com/jupyter/docker-stacks/commit/dd2087c7564588e89b774218bee8c07c60ef49c9)
@@ -70,7 +70,7 @@ _openmp_mutex             4.5                       0_gnu    conda-forge
 _r-mutex                  1.0.1               anacondar_1    conda-forge
 abseil-cpp                20200225.2           he1b5a44_0    conda-forge
 alembic                   1.4.2              pyh9f0ad1d_0    conda-forge
-arrow-cpp                 0.17.1          py37h1234567_4_cpu    conda-forge
+arrow-cpp                 0.17.1          py37h1234567_5_cpu    conda-forge
 async_generator           1.10                       py_0    conda-forge
 attrs                     19.3.0                     py_0    conda-forge
 aws-sdk-cpp               1.7.164              hc831370_1    conda-forge
@@ -240,7 +240,7 @@ protobuf                  3.11.4           py37h3340039_1    conda-forge
 psutil                    5.7.0            py37h8f50634_1    conda-forge
 pthread-stubs             0.4               h14c3975_1001    conda-forge
 ptyprocess                0.6.0                   py_1001    conda-forge
-pyarrow                   0.17.1          py37h1234567_4_cpu    conda-forge
+pyarrow                   0.17.1          py37h1234567_5_cpu    conda-forge
 pycosat                   0.6.3           py37h8f50634_1004    conda-forge
 pycparser                 2.20                       py_0    conda-forge
 pycurl                    7.43.0.5         py37h16ce93b_0    conda-forge
@@ -359,7 +359,7 @@ sed                       4.7               h1bed415_1000    conda-forge
 send2trash                1.5.0                      py_0    conda-forge
 setuptools                47.1.1           py37hc8dfbb8_0    conda-forge
 six                       1.15.0             pyh9f0ad1d_0    conda-forge
-snappy                    1.1.8                he1b5a44_1    conda-forge
+snappy                    1.1.8                he1b5a44_2    conda-forge
 sortedcontainers          2.2.2              pyh9f0ad1d_0    conda-forge
 soupsieve                 2.0.1            py37hc8dfbb8_0    conda-forge
 spylon                    0.3.0                      py_1    conda-forge
