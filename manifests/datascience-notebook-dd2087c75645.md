@@ -1,5 +1,5 @@
-* Build datetime: 2020-06-15T13:31:16Z
-* DockerHub build code: bpy9gpnhdrwdiwboq4psrn8
+* Build datetime: 2020-06-15T14:31:03Z
+* DockerHub build code: bjtker3kuhabpfqnjas4i6h
 * Docker image: index.docker.io/jupyter/datascience-notebook:dd2087c75645
 * Docker image size: 
 * Git commit SHA: [dd2087c7564588e89b774218bee8c07c60ef49c9](https://github.com/jupyter/docker-stacks/commit/dd2087c7564588e89b774218bee8c07c60ef49c9)
@@ -392,7 +392,7 @@ r-sourcetools             0.1.7           r36he1b5a44_1002    conda-forge
 r-squarem                 2020.3            r36h6115d3f_0    conda-forge
 r-stringi                 1.4.6             r36h0e574ca_2    conda-forge
 r-stringr                 1.4.0             r36h6115d3f_2    conda-forge
-r-survival                3.1_12            r36hcdcec82_1    conda-forge
+r-survival                3.2_3             r36hcdcec82_0    conda-forge
 r-sys                     3.3               r36hcdcec82_1    conda-forge
 r-testthat                2.3.2             r36h0357c0b_1    conda-forge
 r-tibble                  3.0.1             r36hcdcec82_1    conda-forge
@@ -648,7 +648,7 @@ stats         "stats"         "3.6.3"
 stats4        "stats4"        "3.6.3"      
 stringi       "stringi"       "1.4.6"      
 stringr       "stringr"       "1.4.0"      
-survival      "survival"      "3.1-12"     
+survival      "survival"      "3.2-3"      
 sys           "sys"           "3.3"        
 tcltk         "tcltk"         "3.6.3"      
 testthat      "testthat"      "2.3.2"      
