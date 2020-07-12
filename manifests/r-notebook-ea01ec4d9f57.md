@@ -1,5 +1,5 @@
-* Build datetime: 2020-07-12T20:35:50Z
-* DockerHub build code: bvtvfr3sf4vwtxuuhqd2agf
+* Build datetime: 2020-07-12T22:04:01Z
+* DockerHub build code: br4sy2cxal6zruxg4yh2quc
 * Docker image: index.docker.io/jupyter/r-notebook:ea01ec4d9f57
 * Docker image size: 
 * Git commit SHA: [ea01ec4d9f5715ab7dd85d4742ad6416c343c8bd](https://github.com/jupyter/docker-stacks/commit/ea01ec4d9f5715ab7dd85d4742ad6416c343c8bd)
@@ -281,7 +281,7 @@ Python 3.8.3
      active environment : None
        user config file : /home/jovyan/.condarc
  populated config files : /opt/conda/.condarc
-          conda version : 4.8.2
+          conda version : 4.8.3
     conda-build version : not installed
          python version : 3.8.3.final.0
        virtual packages : __glibc=2.31
@@ -297,7 +297,7 @@ Python 3.8.3
        envs directories : /opt/conda/envs
                           /home/jovyan/.conda/envs
                platform : linux-64
-             user-agent : conda/4.8.2 requests/2.24.0 CPython/3.8.3 Linux/4.4.0-1060-aws ubuntu/20.04 glibc/2.31
+             user-agent : conda/4.8.3 requests/2.24.0 CPython/3.8.3 Linux/4.4.0-1060-aws ubuntu/20.04 glibc/2.31
                 UID:GID : 1000:100
              netrc file : None
            offline mode : False
@@ -314,7 +314,7 @@ alembic                   1.4.2              pyh9f0ad1d_0    conda-forge
 async_generator           1.10                       py_0    conda-forge
 attrs                     19.3.0                     py_0    conda-forge
 backcall                  0.2.0              pyh9f0ad1d_0    conda-forge
-binutils_impl_linux-64    2.34                 h53a641e_5    conda-forge
+binutils_impl_linux-64    2.34                 h53a641e_7    conda-forge
 binutils_linux-64         2.34                hc952b39_20    conda-forge
 bleach                    3.1.5              pyh9f0ad1d_0    conda-forge
 blinker                   1.4                        py_1    conda-forge
@@ -327,11 +327,11 @@ certifi                   2020.6.20        py38h32f6830_0    conda-forge
 certipy                   0.1.3                      py_0    conda-forge
 cffi                      1.14.0           py38hd463f26_0    conda-forge
 chardet                   3.0.4           py38h32f6830_1006    conda-forge
-conda                     4.8.2                    py38_0    conda-forge
+conda                     4.8.3            py38h32f6830_2    conda-forge
 conda-package-handling    1.6.0            py38h1e0a361_2    conda-forge
 configurable-http-proxy   4.2.1           node13_he01fd0c_0    conda-forge
 cryptography              2.9.2            py38h766eaa4_0    conda-forge
-curl                      7.71.1               he644dc0_0    conda-forge
+curl                      7.71.1               he644dc0_1    conda-forge
 decorator                 4.4.2                      py_0    conda-forge
 defusedxml                0.6.0                      py_0    conda-forge
 entrypoints               0.3             py38h32f6830_1001    conda-forge
@@ -354,7 +354,7 @@ icu                       64.2                 he1b5a44_1    conda-forge
 idna                      2.10               pyh9f0ad1d_0    conda-forge
 importlib-metadata        1.7.0            py38h32f6830_0    conda-forge
 importlib_metadata        1.7.0                         0    conda-forge
-ipykernel                 5.3.0            py38h23f93f0_0    conda-forge
+ipykernel                 5.3.2            py38h23f93f0_0    conda-forge
 ipython                   7.16.1           py38h23f93f0_0    conda-forge
 ipython_genutils          0.2.0                      py_1    conda-forge
 jedi                      0.17.1           py38h32f6830_0    conda-forge
@@ -367,14 +367,14 @@ jupyter_core              4.6.3            py38h32f6830_1    conda-forge
 jupyter_telemetry         0.0.5                      py_0    conda-forge
 jupyterhub                1.1.0                    py38_2    conda-forge
 jupyterhub-base           1.1.0                    py38_2    conda-forge
-jupyterlab                2.1.4                      py_1    conda-forge
-jupyterlab_server         1.1.5                      py_0    conda-forge
+jupyterlab                2.1.5                      py_0    conda-forge
+jupyterlab_server         1.2.0                      py_0    conda-forge
 krb5                      1.17.1               hfafb76e_1    conda-forge
-ld_impl_linux-64          2.34                 h53a641e_5    conda-forge
+ld_impl_linux-64          2.34                 h53a641e_7    conda-forge
 libblas                   3.8.0               14_openblas    conda-forge
 libcblas                  3.8.0               14_openblas    conda-forge
-libcurl                   7.71.1               hcdd3856_0    conda-forge
-libedit                   3.1.20191231         h46ee950_0    conda-forge
+libcurl                   7.71.1               hcdd3856_1    conda-forge
+libedit                   3.1.20191231         h46ee950_1    conda-forge
 libffi                    3.2.1             he1b5a44_1007    conda-forge
 libgcc-ng                 9.2.0                h24d8f2e_2    conda-forge
 libgfortran-ng            7.5.0                hdf63c60_6    conda-forge
@@ -384,7 +384,7 @@ liblapack                 3.8.0               14_openblas    conda-forge
 libopenblas               0.3.7                h5ec1e0e_6    conda-forge
 libpng                    1.6.37               hed695b0_1    conda-forge
 libsodium                 1.0.17               h516909a_0    conda-forge
-libssh2                   1.9.0                hab1572f_2    conda-forge
+libssh2                   1.9.0                hab1572f_3    conda-forge
 libstdcxx-ng              9.2.0                hdf63c60_2    conda-forge
 libtiff                   4.1.0                hc7e4089_6    conda-forge
 libuuid                   2.32.1            h14c3975_1000    conda-forge
@@ -399,10 +399,10 @@ mako                      1.1.0                      py_0    conda-forge
 markupsafe                1.1.1            py38h1e0a361_1    conda-forge
 mistune                   0.8.4           py38h1e0a361_1001    conda-forge
 nbconvert                 5.6.1            py38h32f6830_1    conda-forge
-nbformat                  5.0.6                      py_0    conda-forge
+nbformat                  5.0.7                      py_0    conda-forge
 ncurses                   6.1               hf484d3e_1002    conda-forge
 nodejs                    13.13.0              hf5d1a2b_0    conda-forge
-notebook                  6.0.3            py38h32f6830_0    conda-forge
+notebook                  6.0.3            py38h32f6830_1    conda-forge
 oauthlib                  3.0.1                      py_0    conda-forge
 openssl                   1.1.1g               h516909a_0    conda-forge
 packaging                 20.4               pyh9f0ad1d_0    conda-forge
@@ -423,7 +423,7 @@ pthread-stubs             0.4               h14c3975_1001    conda-forge
 ptyprocess                0.6.0                   py_1001    conda-forge
 pycosat                   0.6.3           py38h1e0a361_1004    conda-forge
 pycparser                 2.20               pyh9f0ad1d_2    conda-forge
-pycurl                    7.43.0.5         py38h16ce93b_0    conda-forge
+pycurl                    7.43.0.5         py38h4400d41_2    conda-forge
 pygments                  2.6.1                      py_0    conda-forge
 pyjwt                     1.7.1                      py_0    conda-forge
 pyopenssl                 19.1.0                     py_1    conda-forge
@@ -662,17 +662,17 @@ r-yaml                    2.2.1             r40hcdcec82_1    conda-forge
 r-yardstick               0.0.6             r40h0357c0b_1    conda-forge
 r-zeallot                 0.1.0           r40h6115d3f_1002    conda-forge
 r-zoo                     1.8_8             r40hcdcec82_0    conda-forge
-readline                  8.0                  hf8c457e_0    conda-forge
+readline                  8.0                  h46ee950_1    conda-forge
 requests                  2.24.0             pyh9f0ad1d_0    conda-forge
 ruamel.yaml               0.16.6           py38h1e0a361_1    conda-forge
 ruamel.yaml.clib          0.2.0            py38h1e0a361_1    conda-forge
 ruamel_yaml               0.15.80         py38h1e0a361_1001    conda-forge
 sed                       4.7               h1bed415_1000    conda-forge
 send2trash                1.5.0                      py_0    conda-forge
-setuptools                49.1.0           py38h32f6830_0    conda-forge
+setuptools                49.2.0           py38h32f6830_0    conda-forge
 six                       1.15.0             pyh9f0ad1d_0    conda-forge
 sqlalchemy                1.3.18           py38h1e0a361_0    conda-forge
-sqlite                    3.32.3               hcee41ef_0    conda-forge
+sqlite                    3.32.3               hcee41ef_1    conda-forge
 terminado                 0.8.3            py38h32f6830_1    conda-forge
 testpath                  0.4.4                      py_0    conda-forge
 tini                      0.18.0            h14c3975_1001    conda-forge
@@ -697,7 +697,7 @@ xorg-libxrender           0.9.10            h516909a_1002    conda-forge
 xorg-renderproto          0.11.1            h14c3975_1002    conda-forge
 xorg-xextproto            7.3.0             h14c3975_1002    conda-forge
 xorg-xproto               7.0.31            h14c3975_1007    conda-forge
-xz                        5.2.5                h516909a_0    conda-forge
+xz                        5.2.5                h516909a_1    conda-forge
 yaml                      0.2.5                h516909a_0    conda-forge
 zeromq                    4.3.2                he1b5a44_2    conda-forge
 zipp                      3.1.0                      py_0    conda-forge
@@ -711,7 +711,7 @@ zstd                      1.4.4                h6597ccf_3    conda-forge
 Listing...
 adduser/now 3.118ubuntu2 all [installed,local]
 adwaita-icon-theme/now 3.36.1-2ubuntu0.20.04.2 all [installed,local]
-apt/now 2.0.2 amd64 [installed,local]
+apt/now 2.0.2ubuntu0.1 amd64 [installed,local]
 autoconf/now 2.69-11.1 all [installed,local]
 automake/now 1:1.16.1-4ubuntu6 all [installed,local]
 autotools-dev/now 20180224.1 all [installed,local]
@@ -775,7 +775,7 @@ jed-common/now 1:0.99.19-7build1 all [installed,local]
 jed/now 1:0.99.19-7build1 amd64 [installed,local]
 libacl1/now 2.2.53-6 amd64 [installed,local]
 libapache-pom-java/now 18-1 all [installed,local]
-libapt-pkg6.0/now 2.0.2 amd64 [installed,local]
+libapt-pkg6.0/now 2.0.2ubuntu0.1 amd64 [installed,local]
 libasan5/now 9.3.0-10ubuntu2 amd64 [installed,local]
 libasn1-8-heimdal/now 7.7.0+dfsg-1ubuntu1 amd64 [installed,local]
 libasound2-data/now 1.2.2-2.1ubuntu1 all [installed,local]
@@ -848,7 +848,7 @@ libgfortran5/now 10-20200411-0ubuntu1 amd64 [installed,local]
 libglib2.0-0/now 2.64.3-1~ubuntu20.04.1 amd64 [installed,local]
 libglibmm-2.4-1v5/now 2.64.2-1 amd64 [installed,local]
 libgmp10/now 2:6.2.0+dfsg-4 amd64 [installed,local]
-libgnutls30/now 3.6.13-2ubuntu1 amd64 [installed,local]
+libgnutls30/now 3.6.13-2ubuntu1.1 amd64 [installed,local]
 libgomp1/now 10-20200411-0ubuntu1 amd64 [installed,local]
 libgpg-error0/now 1.37-1 amd64 [installed,local]
 libgpm2/now 1.20.7-5 amd64 [installed,local]
@@ -970,7 +970,7 @@ libssl1.1/now 1.1.1f-1ubuntu2 amd64 [installed,local]
 libstdc++-9-dev/now 9.3.0-10ubuntu2 amd64 [installed,local]
 libstdc++6/now 10-20200411-0ubuntu1 amd64 [installed,local]
 libsynctex2/now 2019.20190605.51237-3build2 amd64 [installed,local]
-libsystemd0/now 245.4-4ubuntu3 amd64 [installed,local]
+libsystemd0/now 245.4-4ubuntu3.1 amd64 [installed,local]
 libtasn1-6/now 4.16.0-2 amd64 [installed,local]
 libtcl8.6/now 8.6.10+dfsg-1 amd64 [installed,local]
 libteckit0/now 2.5.8+ds2-5ubuntu2 amd64 [installed,local]
@@ -984,7 +984,7 @@ libtinfo6/now 6.2-0ubuntu2 amd64 [installed,local]
 libtk8.6/now 8.6.10-1 amd64 [installed,local]
 libtsan0/now 10-20200411-0ubuntu1 amd64 [installed,local]
 libubsan1/now 10-20200411-0ubuntu1 amd64 [installed,local]
-libudev1/now 245.4-4ubuntu3 amd64 [installed,local]
+libudev1/now 245.4-4ubuntu3.1 amd64 [installed,local]
 libunistring2/now 0.9.10-2 amd64 [installed,local]
 libuuid1/now 2.34-0.1ubuntu9 amd64 [installed,local]
 libvisio-0.1-1/now 0.1.7-1build2 amd64 [installed,local]
