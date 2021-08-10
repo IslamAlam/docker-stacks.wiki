@@ -10,9 +10,9 @@ maintaining the Jupyter Docker stacks images.
 
 ## Build History
 
-The remainder of this page is an auto-generated index of Docker image build dates, tags, commits, and manifests. 
+This is an auto-generated index of information from the image building system. In this index you can find image tags, changed commits, and manifests that describes the image installed software versions.
 
-Each build receives a unique git SHA tag. Starting around 2019-05-19, each build also receives tags indicating the versions of key runtimes and packages. Note that version tags like `python-3.7.3` and `notebook-5.7.8` advance to the newest build containing those versions. On the other hand, git SHA tags are unique and remain pinned to a particular build forever.
+Note that image tags like `python-3.9.6` will be updated just like the `latest` tag as long as Python 3.9.6 is being installed in the latest image builds. If you want to avoid a changing reference to an image, you should use a date tag.
 
 |Date|Image|Links|
 |-|-|-|
