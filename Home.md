@@ -1,7 +1,9 @@
-Welcome! Please see https://jupyter-docker-stacks.readthedocs.io for help using, contributing to, and
+# Jupyter Docker Stacks build manifests
+
+Welcome! Please see <https://jupyter-docker-stacks.readthedocs.io> for help using, contributing to, and
 maintaining the Jupyter Docker stacks images.
 
-### Build History
+## Build History
 
 The remainder of this page is an auto-generated index of Docker image build dates, tags, commits, and manifests. 
 
