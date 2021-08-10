@@ -3,6 +3,11 @@
 Welcome! Please see <https://jupyter-docker-stacks.readthedocs.io> for help using, contributing to, and
 maintaining the Jupyter Docker stacks images.
 
+## Developers note
+
+**Please, do not manually change this page in the web interface - it will truncate the content**
+**Instead, clone this wiki repository `https://github.com/jupyter/docker-stacks.wiki` and use a text editor to change the content.**
+
 ## Build History
 
 The remainder of this page is an auto-generated index of Docker image build dates, tags, commits, and manifests. 
