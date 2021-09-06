@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2021-09-04T17:17:31Z
+* Build datetime: 2021-09-06T04:24:28Z
 * Docker image: jupyter/pyspark-notebook:05663b48bb84
 * Docker image size: 3.19GB
 * Git commit SHA: [05663b48bb84d152d426412cc64c4d181d003be9](https://github.com/jupyter/docker-stacks/commit/05663b48bb84d152d426412cc64c4d181d003be9)
@@ -152,13 +152,13 @@ cryptography              3.4.7            py39hbca0aa6_0    conda-forge
 cycler                    0.10.0                     py_2    conda-forge
 cython                    0.29.24          py39he80948d_0    conda-forge
 cytoolz                   0.11.0           py39h3811e60_3    conda-forge
-dask                      2021.8.1           pyhd8ed1ab_0    conda-forge
-dask-core                 2021.8.1           pyhd8ed1ab_0    conda-forge
+dask                      2021.9.0           pyhd8ed1ab_0    conda-forge
+dask-core                 2021.9.0           pyhd8ed1ab_0    conda-forge
 debugpy                   1.4.1            py39he80948d_0    conda-forge
 decorator                 5.0.9              pyhd8ed1ab_0    conda-forge
 defusedxml                0.7.1              pyhd8ed1ab_0    conda-forge
 dill                      0.3.4              pyhd8ed1ab_0    conda-forge
-distributed               2021.8.1         py39hf3d152e_0    conda-forge
+distributed               2021.9.0         py39hf3d152e_0    conda-forge
 entrypoints               0.3             py39hde42818_1002    conda-forge
 freetype                  2.10.4               h0708190_1    conda-forge
 fsspec                    2021.8.1           pyhd8ed1ab_0    conda-forge
@@ -286,7 +286,7 @@ partd                     1.2.0              pyhd8ed1ab_0    conda-forge
 patsy                     0.5.1                      py_0    conda-forge
 pexpect                   4.8.0              pyh9f0ad1d_2    conda-forge
 pickleshare               0.7.5           py39hde42818_1002    conda-forge
-pillow                    8.3.1            py39ha612740_0    conda-forge
+pillow                    8.3.2            py39ha612740_0    conda-forge
 pip                       21.2.4             pyhd8ed1ab_0    conda-forge
 pooch                     1.5.1              pyhd8ed1ab_0    conda-forge
 prometheus_client         0.11.0             pyhd8ed1ab_0    conda-forge
@@ -361,7 +361,7 @@ xlrd                      2.0.1              pyhd8ed1ab_3    conda-forge
 xz                        5.2.5                h516909a_1    conda-forge
 yaml                      0.2.5                h516909a_0    conda-forge
 zeromq                    4.3.4                h9c3ff4c_1    conda-forge
-zfp                       0.5.5                h9c3ff4c_5    conda-forge
+zfp                       0.5.5                h9c3ff4c_6    conda-forge
 zict                      2.0.0                      py_0    conda-forge
 zipp                      3.5.0              pyhd8ed1ab_0    conda-forge
 zlib                      1.2.11            h516909a_1010    conda-forge

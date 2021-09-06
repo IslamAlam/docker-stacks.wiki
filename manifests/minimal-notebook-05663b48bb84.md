@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2021-09-04T17:16:45Z
+* Build datetime: 2021-09-06T04:23:41Z
 * Docker image: jupyter/minimal-notebook:05663b48bb84
 * Docker image size: 1.36GB
 * Git commit SHA: [05663b48bb84d152d426412cc64c4d181d003be9](https://github.com/jupyter/docker-stacks/commit/05663b48bb84d152d426412cc64c4d181d003be9)
@@ -182,7 +182,7 @@ nest-asyncio              1.5.1              pyhd8ed1ab_0    conda-forge
 nodejs                    15.14.0              h92b4a50_0    conda-forge
 notebook                  6.4.3              pyha770c72_0    conda-forge
 oauthlib                  3.1.1              pyhd8ed1ab_0    conda-forge
-openssl                   1.1.1k               h7f98852_1    conda-forge
+openssl                   1.1.1l               h7f98852_0    conda-forge
 packaging                 21.0               pyhd8ed1ab_0    conda-forge
 pamela                    1.0.0                      py_0    conda-forge
 pandoc                    2.14.2               h7f98852_0    conda-forge

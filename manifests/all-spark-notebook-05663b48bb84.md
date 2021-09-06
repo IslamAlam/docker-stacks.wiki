@@ -2,9 +2,9 @@
 
 ## Build Info
 
-* Build datetime: 2021-09-04T17:17:41Z
+* Build datetime: 2021-09-06T04:24:38Z
 * Docker image: jupyter/all-spark-notebook:05663b48bb84
-* Docker image size: 4.06GB
+* Docker image size: 4.05GB
 * Git commit SHA: [05663b48bb84d152d426412cc64c4d181d003be9](https://github.com/jupyter/docker-stacks/commit/05663b48bb84d152d426412cc64c4d181d003be9)
 * Git commit message:
 ```
@@ -106,7 +106,7 @@ altair                    4.1.0                      py_1    conda-forge
 anyio                     3.3.0            py39hf3d152e_0    conda-forge
 appdirs                   1.4.4              pyh9f0ad1d_0    conda-forge
 argon2-cffi               20.1.0           py39h3811e60_2    conda-forge
-arrow-cpp                 5.0.0           py39he92c077_3_cpu    conda-forge
+arrow-cpp                 5.0.0           py39hb25b845_4_cpu    conda-forge
 async_generator           1.10                       py_0    conda-forge
 attrs                     21.2.0             pyhd8ed1ab_0    conda-forge
 aws-c-cal                 0.5.11               h95a6274_0    conda-forge
@@ -158,13 +158,13 @@ curl                      7.78.0               hea6ffbf_0    conda-forge
 cycler                    0.10.0                     py_2    conda-forge
 cython                    0.29.24          py39he80948d_0    conda-forge
 cytoolz                   0.11.0           py39h3811e60_3    conda-forge
-dask                      2021.8.1           pyhd8ed1ab_0    conda-forge
-dask-core                 2021.8.1           pyhd8ed1ab_0    conda-forge
+dask                      2021.9.0           pyhd8ed1ab_0    conda-forge
+dask-core                 2021.9.0           pyhd8ed1ab_0    conda-forge
 debugpy                   1.4.1            py39he80948d_0    conda-forge
 decorator                 5.0.9              pyhd8ed1ab_0    conda-forge
 defusedxml                0.7.1              pyhd8ed1ab_0    conda-forge
 dill                      0.3.4              pyhd8ed1ab_0    conda-forge
-distributed               2021.8.1         py39hf3d152e_0    conda-forge
+distributed               2021.9.0         py39hf3d152e_0    conda-forge
 entrypoints               0.3             py39hde42818_1002    conda-forge
 findspark                 1.3.0                      py_1    conda-forge
 font-ttf-dejavu-sans-mono 2.37                 hab24e00_0    conda-forge
@@ -189,7 +189,7 @@ gmp                       6.2.1                h58526e2_0    conda-forge
 gmpy2                     2.1.0b5          py39h78fa15d_0    conda-forge
 graphite2                 1.3.13            h58526e2_1001    conda-forge
 greenlet                  1.1.1            py39he80948d_0    conda-forge
-grpc-cpp                  1.39.1               hf1f433d_0    conda-forge
+grpc-cpp                  1.39.1               h850795e_1    conda-forge
 gsl                       2.7                  he838d99_0    conda-forge
 gxx_impl_linux-64         9.4.0                h03d3576_8    conda-forge
 gxx_linux-64              9.4.0                h0316aca_0    conda-forge
@@ -324,7 +324,7 @@ pcre                      8.45                 h9c3ff4c_0    conda-forge
 pcre2                     10.37                h032f7d1_0    conda-forge
 pexpect                   4.8.0              pyh9f0ad1d_2    conda-forge
 pickleshare               0.7.5           py39hde42818_1002    conda-forge
-pillow                    8.3.1            py39ha612740_0    conda-forge
+pillow                    8.3.2            py39ha612740_0    conda-forge
 pip                       21.2.4             pyhd8ed1ab_0    conda-forge
 pixman                    0.40.0               h36c2ea0_0    conda-forge
 pooch                     1.5.1              pyhd8ed1ab_0    conda-forge
@@ -335,7 +335,7 @@ protobuf                  3.16.0           py39he80948d_0    conda-forge
 psutil                    5.8.0            py39h3811e60_1    conda-forge
 pthread-stubs             0.4               h36c2ea0_1001    conda-forge
 ptyprocess                0.7.0              pyhd3deb0d_0    conda-forge
-pyarrow                   5.0.0           py39h3ebc44c_3_cpu    conda-forge
+pyarrow                   5.0.0           py39h3ebc44c_4_cpu    conda-forge
 pycosat                   0.6.3           py39h3811e60_1006    conda-forge
 pycparser                 2.20               pyh9f0ad1d_2    conda-forge
 pycurl                    7.44.1           py39h72e3413_0    conda-forge
@@ -441,7 +441,7 @@ r-waldo                   0.3.0             r41hc72bb7e_0    conda-forge
 r-withr                   2.4.2             r41hc72bb7e_0    conda-forge
 r-xml2                    1.3.2             r41h03ef668_1    conda-forge
 r-yaml                    2.2.1             r41hcfec24a_1    conda-forge
-re2                       2021.08.01           h9c3ff4c_0    conda-forge
+re2                       2021.09.01           h9c3ff4c_0    conda-forge
 readline                  8.1                  h46c0cb4_0    conda-forge
 reproc                    14.2.3               h7f98852_0    conda-forge
 reproc-cpp                14.2.3               h9c3ff4c_0    conda-forge
@@ -506,7 +506,7 @@ xorg-xproto               7.0.31            h7f98852_1007    conda-forge
 xz                        5.2.5                h516909a_1    conda-forge
 yaml                      0.2.5                h516909a_0    conda-forge
 zeromq                    4.3.4                h9c3ff4c_1    conda-forge
-zfp                       0.5.5                h9c3ff4c_5    conda-forge
+zfp                       0.5.5                h9c3ff4c_6    conda-forge
 zict                      2.0.0                      py_0    conda-forge
 zipp                      3.5.0              pyhd8ed1ab_0    conda-forge
 zlib                      1.2.11            h516909a_1010    conda-forge

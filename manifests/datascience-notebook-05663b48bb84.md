@@ -2,9 +2,9 @@
 
 ## Build Info
 
-* Build datetime: 2021-09-04T17:17:19Z
+* Build datetime: 2021-09-06T04:24:15Z
 * Docker image: jupyter/datascience-notebook:05663b48bb84
-* Docker image size: 4.04GB
+* Docker image size: 4.03GB
 * Git commit SHA: [05663b48bb84d152d426412cc64c4d181d003be9](https://github.com/jupyter/docker-stacks/commit/05663b48bb84d152d426412cc64c4d181d003be9)
 * Git commit message:
 ```
@@ -1364,7 +1364,7 @@ Julia Version 1.6.2
 Commit 1b93d53fc4 (2021-07-14 15:36 UTC)
 Platform Info:
   OS: Linux (x86_64-pc-linux-gnu)
-  CPU: Intel(R) Xeon(R) Platinum 8171M CPU @ 2.60GHz
+  CPU: Intel(R) Xeon(R) Platinum 8272CL CPU @ 2.60GHz
   WORD_SIZE: 64
   LIBM: libopenlibm
   LLVM: libLLVM-11.0.1 (ORCJIT, skylake-avx512)
