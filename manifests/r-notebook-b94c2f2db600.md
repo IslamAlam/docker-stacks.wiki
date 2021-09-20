@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2021-09-18T00:09:26Z
+* Build datetime: 2021-09-20T04:33:07Z
 * Docker image: jupyter/r-notebook:b94c2f2db600
 * Docker image size: 2.5GB
 * Git commit SHA: [b94c2f2db6009553035422e87ce893bcaf7b4a3c](https://github.com/jupyter/docker-stacks/commit/b94c2f2db6009553035422e87ce893bcaf7b4a3c)
@@ -167,8 +167,8 @@ jinja2                    3.0.1              pyhd8ed1ab_0    conda-forge
 jpeg                      9d                   h36c2ea0_0    conda-forge
 json5                     0.9.5              pyh9f0ad1d_0    conda-forge
 jsonschema                3.2.0              pyhd8ed1ab_3    conda-forge
-jupyter_client            7.0.2              pyhd8ed1ab_0    conda-forge
-jupyter_core              4.7.1            py39hf3d152e_0    conda-forge
+jupyter_client            7.0.3              pyhd8ed1ab_0    conda-forge
+jupyter_core              4.8.1            py39hf3d152e_0    conda-forge
 jupyter_server            1.11.0             pyhd8ed1ab_0    conda-forge
 jupyter_telemetry         0.1.0              pyhd8ed1ab_1    conda-forge
 jupyterhub                1.4.2            py39hf3d152e_0    conda-forge
@@ -220,14 +220,14 @@ mamba                     0.15.3           py39h951de11_0    conda-forge
 markupsafe                2.0.1            py39h3811e60_0    conda-forge
 matplotlib-inline         0.1.3              pyhd8ed1ab_0    conda-forge
 mistune                   0.8.4           py39h3811e60_1004    conda-forge
-nbclassic                 0.3.1              pyhd8ed1ab_1    conda-forge
+nbclassic                 0.3.2              pyhd8ed1ab_0    conda-forge
 nbclient                  0.5.4              pyhd8ed1ab_0    conda-forge
 nbconvert                 6.1.0            py39hf3d152e_1    conda-forge
 nbformat                  5.1.3              pyhd8ed1ab_0    conda-forge
 ncurses                   6.2                  h58526e2_4    conda-forge
 nest-asyncio              1.5.1              pyhd8ed1ab_0    conda-forge
 nodejs                    15.14.0              h92b4a50_0    conda-forge
-notebook                  6.4.3              pyha770c72_0    conda-forge
+notebook                  6.4.4              pyha770c72_0    conda-forge
 oauthlib                  3.1.1              pyhd8ed1ab_0    conda-forge
 openssl                   1.1.1l               h7f98852_0    conda-forge
 packaging                 21.0               pyhd8ed1ab_0    conda-forge
@@ -260,7 +260,7 @@ python-dateutil           2.8.2              pyhd8ed1ab_0    conda-forge
 python-json-logger        2.0.1              pyh9f0ad1d_0    conda-forge
 python_abi                3.9                      2_cp39    conda-forge
 pytz                      2021.1             pyhd8ed1ab_0    conda-forge
-pyzmq                     22.2.1           py39h37b5a0c_0    conda-forge
+pyzmq                     22.3.0           py39h37b5a0c_0    conda-forge
 r-askpass                 1.1               r41hcfec24a_2    conda-forge
 r-assertthat              0.2.1             r41hc72bb7e_2    conda-forge
 r-backports               1.2.1             r41hcfec24a_0    conda-forge

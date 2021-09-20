@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2021-09-18T00:10:02Z
+* Build datetime: 2021-09-20T04:33:34Z
 * Docker image: jupyter/datascience-notebook:b94c2f2db600
 * Docker image size: 4.04GB
 * Git commit SHA: [b94c2f2db6009553035422e87ce893bcaf7b4a3c](https://github.com/jupyter/docker-stacks/commit/b94c2f2db6009553035422e87ce893bcaf7b4a3c)
@@ -202,8 +202,8 @@ joblib                    1.0.1              pyhd8ed1ab_0    conda-forge
 jpeg                      9d                   h36c2ea0_0    conda-forge
 json5                     0.9.5              pyh9f0ad1d_0    conda-forge
 jsonschema                3.2.0              pyhd8ed1ab_3    conda-forge
-jupyter_client            7.0.2              pyhd8ed1ab_0    conda-forge
-jupyter_core              4.7.1            py39hf3d152e_0    conda-forge
+jupyter_client            7.0.3              pyhd8ed1ab_0    conda-forge
+jupyter_core              4.8.1            py39hf3d152e_0    conda-forge
 jupyter_server            1.11.0             pyhd8ed1ab_0    conda-forge
 jupyter_telemetry         0.1.0              pyhd8ed1ab_1    conda-forge
 jupyterhub                1.4.2            py39hf3d152e_0    conda-forge
@@ -219,7 +219,7 @@ krb5                      1.19.2               hcc1bbae_0    conda-forge
 lcms2                     2.12                 hddcbb42_0    conda-forge
 ld_impl_linux-64          2.36.1               hea4e1c9_2    conda-forge
 lerc                      2.2.1                h9c3ff4c_0    conda-forge
-libaec                    1.0.5                h9c3ff4c_0    conda-forge
+libaec                    1.0.6                h9c3ff4c_0    conda-forge
 libarchive                3.5.2                hccf745f_0    conda-forge
 libblas                   3.9.0           11_linux64_openblas    conda-forge
 libbrotlicommon           1.0.9                h7f98852_5    conda-forge
@@ -276,7 +276,7 @@ mpc                       1.2.1                h9f54685_0    conda-forge
 mpfr                      4.1.0                h9202a9a_1    conda-forge
 mpmath                    1.2.1              pyhd8ed1ab_0    conda-forge
 msgpack-python            1.0.2            py39h1a9c180_1    conda-forge
-nbclassic                 0.3.1              pyhd8ed1ab_1    conda-forge
+nbclassic                 0.3.2              pyhd8ed1ab_0    conda-forge
 nbclient                  0.5.4              pyhd8ed1ab_0    conda-forge
 nbconvert                 6.1.0            py39hf3d152e_1    conda-forge
 nbformat                  5.1.3              pyhd8ed1ab_0    conda-forge
@@ -284,7 +284,7 @@ ncurses                   6.2                  h58526e2_4    conda-forge
 nest-asyncio              1.5.1              pyhd8ed1ab_0    conda-forge
 networkx                  2.5                        py_0    conda-forge
 nodejs                    15.14.0              h92b4a50_0    conda-forge
-notebook                  6.4.3              pyha770c72_0    conda-forge
+notebook                  6.4.4              pyha770c72_0    conda-forge
 numba                     0.54.0           py39h56b8d98_0    conda-forge
 numexpr                   2.7.3            py39hde0f152_0    conda-forge
 numpy                     1.20.3           py39hdbf815f_1    conda-forge
@@ -333,7 +333,7 @@ python_abi                3.9                      2_cp39    conda-forge
 pytz                      2021.1             pyhd8ed1ab_0    conda-forge
 pywavelets                1.1.1            py39hce5d2b2_3    conda-forge
 pyyaml                    5.4.1            py39h3811e60_1    conda-forge
-pyzmq                     22.2.1           py39h37b5a0c_0    conda-forge
+pyzmq                     22.3.0           py39h37b5a0c_0    conda-forge
 r-askpass                 1.1               r41hcfec24a_2    conda-forge
 r-assertthat              0.2.1             r41hc72bb7e_2    conda-forge
 r-backports               1.2.1             r41hcfec24a_0    conda-forge
@@ -1372,10 +1372,10 @@ Julia Version 1.6.2
 Commit 1b93d53fc4 (2021-07-14 15:36 UTC)
 Platform Info:
   OS: Linux (x86_64-pc-linux-gnu)
-  CPU: Intel(R) Xeon(R) CPU E5-2673 v4 @ 2.30GHz
+  CPU: Intel(R) Xeon(R) Platinum 8272CL CPU @ 2.60GHz
   WORD_SIZE: 64
   LIBM: libopenlibm
-  LLVM: libLLVM-11.0.1 (ORCJIT, broadwell)
+  LLVM: libLLVM-11.0.1 (ORCJIT, skylake-avx512)
 Environment:
   JULIA_DEPOT_PATH = /opt/julia
   JULIA_PKGDIR = /opt/julia

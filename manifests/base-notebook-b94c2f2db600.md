@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2021-09-18T00:09:08Z
+* Build datetime: 2021-09-20T04:32:53Z
 * Docker image: jupyter/base-notebook:b94c2f2db600
 * Docker image size: 667MB
 * Git commit SHA: [b94c2f2db6009553035422e87ce893bcaf7b4a3c](https://github.com/jupyter/docker-stacks/commit/b94c2f2db6009553035422e87ce893bcaf7b4a3c)
@@ -99,7 +99,7 @@ Python 3.9.6
 # Name                    Version                   Build  Channel
 _libgcc_mutex             0.1                 conda_forge    conda-forge
 _openmp_mutex             4.5                       1_gnu    conda-forge
-alembic                   1.7.1              pyhd8ed1ab_0    conda-forge
+alembic                   1.7.3              pyhd8ed1ab_0    conda-forge
 anyio                     3.3.0            py39hf3d152e_0    conda-forge
 argon2-cffi               20.1.0           py39h3811e60_2    conda-forge
 async_generator           1.10                       py_0    conda-forge
