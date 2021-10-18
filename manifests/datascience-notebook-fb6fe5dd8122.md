@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2021-10-17T00:20:17Z
+* Build datetime: 2021-10-18T04:58:01Z
 * Docker image: jupyter/datascience-notebook:fb6fe5dd8122
 * Docker image size: 4.09GB
 * Git commit SHA: [fb6fe5dd812200163f8291fa96d6cb25b5049394](https://github.com/jupyter/docker-stacks/commit/fb6fe5dd812200163f8291fa96d6cb25b5049394)
@@ -275,7 +275,7 @@ openjpeg                  2.4.0                hb52868f_1    conda-forge
 openssl                   1.1.1l               h7f98852_0    conda-forge
 packaging                 21.0               pyhd8ed1ab_0    conda-forge
 pamela                    1.0.0                      py_0    conda-forge
-pandas                    1.3.3            py39hde0f152_0    conda-forge
+pandas                    1.3.4            py39hde0f152_0    conda-forge
 pandoc                    2.14.2               h7f98852_0    conda-forge
 pandocfilters             1.5.0              pyhd8ed1ab_0    conda-forge
 pango                     1.48.10              h54213e6_2    conda-forge
@@ -483,7 +483,7 @@ r-rsample                 0.1.0             r41hc72bb7e_0    conda-forge
 r-rsqlite                 2.2.8             r41h03ef668_0    conda-forge
 r-rstudioapi              0.13              r41hc72bb7e_0    conda-forge
 r-rversions               2.1.1             r41hc72bb7e_0    conda-forge
-r-rvest                   1.0.1             r41hc72bb7e_0    conda-forge
+r-rvest                   1.0.2             r41hc72bb7e_0    conda-forge
 r-sass                    0.4.0             r41h03ef668_0    conda-forge
 r-scales                  1.1.1             r41hc72bb7e_0    conda-forge
 r-selectr                 0.4_2             r41hc72bb7e_1    conda-forge
@@ -509,7 +509,7 @@ r-ttr                     0.24.2            r41hcfec24a_0    conda-forge
 r-tune                    0.1.6             r41hc72bb7e_0    conda-forge
 r-tzdb                    0.1.2             r41h03ef668_2    conda-forge
 r-urca                    1.3_0           r41h859d828_1006    conda-forge
-r-usethis                 2.0.1             r41hc72bb7e_0    conda-forge
+r-usethis                 2.1.0             r41hc72bb7e_0    conda-forge
 r-utf8                    1.2.2             r41hcfec24a_0    conda-forge
 r-uuid                    0.1_4             r41hcfec24a_1    conda-forge
 r-vctrs                   0.3.8             r41hcfec24a_1    conda-forge
@@ -1290,7 +1290,7 @@ rsample       "rsample"       "0.1.0"
 RSQLite       "RSQLite"       "2.2.8"     
 rstudioapi    "rstudioapi"    "0.13"      
 rversions     "rversions"     "2.1.1"     
-rvest         "rvest"         "1.0.1"     
+rvest         "rvest"         "1.0.2"     
 sass          "sass"          "0.4.0"     
 scales        "scales"        "1.1.1"     
 selectr       "selectr"       "0.4-2"     
@@ -1321,7 +1321,7 @@ TTR           "TTR"           "0.24.2"
 tune          "tune"          "0.1.6"     
 tzdb          "tzdb"          "0.1.2"     
 urca          "urca"          "1.3-0"     
-usethis       "usethis"       "2.0.1"     
+usethis       "usethis"       "2.1.0"     
 utf8          "utf8"          "1.2.2"     
 utils         "utils"         "4.1.1"     
 uuid          "uuid"          "0.1-4"     
@@ -1354,10 +1354,10 @@ Julia Version 1.6.3
 Commit ae8452a9e0 (2021-09-23 17:34 UTC)
 Platform Info:
   OS: Linux (x86_64-pc-linux-gnu)
-  CPU: Intel(R) Xeon(R) CPU E5-2673 v4 @ 2.30GHz
+  CPU: Intel(R) Xeon(R) CPU E5-2673 v3 @ 2.40GHz
   WORD_SIZE: 64
   LIBM: libopenlibm
-  LLVM: libLLVM-11.0.1 (ORCJIT, broadwell)
+  LLVM: libLLVM-11.0.1 (ORCJIT, haswell)
 Environment:
   JULIA_DEPOT_PATH = /opt/julia
   JULIA_PKGDIR = /opt/julia

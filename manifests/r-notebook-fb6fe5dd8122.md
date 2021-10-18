@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2021-10-17T00:19:35Z
+* Build datetime: 2021-10-18T04:57:22Z
 * Docker image: jupyter/r-notebook:fb6fe5dd8122
 * Docker image size: 2.52GB
 * Git commit SHA: [fb6fe5dd812200163f8291fa96d6cb25b5049394](https://github.com/jupyter/docker-stacks/commit/fb6fe5dd812200163f8291fa96d6cb25b5049394)
@@ -408,7 +408,7 @@ r-rsample                 0.1.0             r41hc72bb7e_0    conda-forge
 r-rsqlite                 2.2.8             r41h03ef668_0    conda-forge
 r-rstudioapi              0.13              r41hc72bb7e_0    conda-forge
 r-rversions               2.1.1             r41hc72bb7e_0    conda-forge
-r-rvest                   1.0.1             r41hc72bb7e_0    conda-forge
+r-rvest                   1.0.2             r41hc72bb7e_0    conda-forge
 r-sass                    0.4.0             r41h03ef668_0    conda-forge
 r-scales                  1.1.1             r41hc72bb7e_0    conda-forge
 r-selectr                 0.4_2             r41hc72bb7e_1    conda-forge
@@ -434,7 +434,7 @@ r-ttr                     0.24.2            r41hcfec24a_0    conda-forge
 r-tune                    0.1.6             r41hc72bb7e_0    conda-forge
 r-tzdb                    0.1.2             r41h03ef668_2    conda-forge
 r-urca                    1.3_0           r41h859d828_1006    conda-forge
-r-usethis                 2.0.1             r41hc72bb7e_0    conda-forge
+r-usethis                 2.1.0             r41hc72bb7e_0    conda-forge
 r-utf8                    1.2.2             r41hcfec24a_0    conda-forge
 r-uuid                    0.1_4             r41hcfec24a_1    conda-forge
 r-vctrs                   0.3.8             r41hcfec24a_1    conda-forge
@@ -1084,7 +1084,7 @@ rsample       "rsample"       "0.1.0"
 RSQLite       "RSQLite"       "2.2.8"     
 rstudioapi    "rstudioapi"    "0.13"      
 rversions     "rversions"     "2.1.1"     
-rvest         "rvest"         "1.0.1"     
+rvest         "rvest"         "1.0.2"     
 sass          "sass"          "0.4.0"     
 scales        "scales"        "1.1.1"     
 selectr       "selectr"       "0.4-2"     
@@ -1115,7 +1115,7 @@ TTR           "TTR"           "0.24.2"
 tune          "tune"          "0.1.6"     
 tzdb          "tzdb"          "0.1.2"     
 urca          "urca"          "1.3-0"     
-usethis       "usethis"       "2.0.1"     
+usethis       "usethis"       "2.1.0"     
 utf8          "utf8"          "1.2.2"     
 utils         "utils"         "4.1.1"     
 uuid          "uuid"          "0.1-4"     

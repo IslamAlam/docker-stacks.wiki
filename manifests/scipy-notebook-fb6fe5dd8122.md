@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2021-10-17T00:19:49Z
+* Build datetime: 2021-10-18T04:57:35Z
 * Docker image: jupyter/scipy-notebook:fb6fe5dd8122
 * Docker image size: 2.58GB
 * Git commit SHA: [fb6fe5dd812200163f8291fa96d6cb25b5049394](https://github.com/jupyter/docker-stacks/commit/fb6fe5dd812200163f8291fa96d6cb25b5049394)
@@ -242,7 +242,7 @@ openjpeg                  2.4.0                hb52868f_1    conda-forge
 openssl                   1.1.1l               h7f98852_0    conda-forge
 packaging                 21.0               pyhd8ed1ab_0    conda-forge
 pamela                    1.0.0                      py_0    conda-forge
-pandas                    1.3.3            py39hde0f152_0    conda-forge
+pandas                    1.3.4            py39hde0f152_0    conda-forge
 pandoc                    2.14.2               h7f98852_0    conda-forge
 pandocfilters             1.5.0              pyhd8ed1ab_0    conda-forge
 parso                     0.8.2              pyhd8ed1ab_0    conda-forge

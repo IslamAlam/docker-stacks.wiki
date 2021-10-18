@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2021-10-17T00:19:14Z
+* Build datetime: 2021-10-18T04:57:03Z
 * Docker image: jupyter/base-notebook:fb6fe5dd8122
 * Docker image size: 670MB
 * Git commit SHA: [fb6fe5dd812200163f8291fa96d6cb25b5049394](https://github.com/jupyter/docker-stacks/commit/fb6fe5dd812200163f8291fa96d6cb25b5049394)
@@ -109,7 +109,7 @@ greenlet                  1.1.2            py39he80948d_0    conda-forge
 icu                       68.1                 h58526e2_0    conda-forge
 idna                      3.1                pyhd3deb0d_0    conda-forge
 importlib-metadata        4.8.1            py39hf3d152e_0    conda-forge
-importlib_resources       5.2.2              pyhd8ed1ab_0    conda-forge
+importlib_resources       5.2.3              pyhd8ed1ab_0    conda-forge
 ipykernel                 6.4.1            py39hef51801_0    conda-forge
 ipython                   7.28.0           py39hef51801_0    conda-forge
 ipython_genutils          0.2.0                      py_1    conda-forge

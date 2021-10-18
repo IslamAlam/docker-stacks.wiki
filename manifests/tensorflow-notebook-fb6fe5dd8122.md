@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2021-10-17T00:20:02Z
+* Build datetime: 2021-10-18T04:57:48Z
 * Docker image: jupyter/tensorflow-notebook:fb6fe5dd8122
 * Docker image size: 3.34GB
 * Git commit SHA: [fb6fe5dd812200163f8291fa96d6cb25b5049394](https://github.com/jupyter/docker-stacks/commit/fb6fe5dd812200163f8291fa96d6cb25b5049394)
@@ -261,7 +261,7 @@ openssl                   1.1.1l               h7f98852_0    conda-forge
 opt_einsum                3.3.0              pyhd8ed1ab_1    conda-forge
 packaging                 21.0               pyhd8ed1ab_0    conda-forge
 pamela                    1.0.0                      py_0    conda-forge
-pandas                    1.3.3            py39hde0f152_0    conda-forge
+pandas                    1.3.4            py39hde0f152_0    conda-forge
 pandoc                    2.14.2               h7f98852_0    conda-forge
 pandocfilters             1.5.0              pyhd8ed1ab_0    conda-forge
 parso                     0.8.2              pyhd8ed1ab_0    conda-forge
