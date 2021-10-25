@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2021-10-23T14:37:04Z
+* Build datetime: 2021-10-25T05:04:42Z
 * Docker image: jupyter/r-notebook:82ce73789ba4
 * Docker image size: 2.52GB
 * Git commit SHA: [82ce73789ba4ae47c49110f326da501fdbb91bf5](https://github.com/jupyter/docker-stacks/commit/82ce73789ba4ae47c49110f326da501fdbb91bf5)
@@ -168,7 +168,7 @@ libgcc-ng                 11.2.0              h1d223b6_11    conda-forge
 libgfortran-ng            11.2.0              h69a702a_11    conda-forge
 libgfortran5              11.2.0              h5c6108e_11    conda-forge
 libgit2                   1.3.0                hee63804_1    conda-forge
-libglib                   2.70.0               h174f98d_0    conda-forge
+libglib                   2.70.0               h174f98d_1    conda-forge
 libgomp                   11.2.0              h1d223b6_11    conda-forge
 libiconv                  1.16                 h516909a_0    conda-forge
 liblapack                 3.9.0           12_linux64_openblas    conda-forge
@@ -216,10 +216,10 @@ pcre                      8.45                 h9c3ff4c_0    conda-forge
 pcre2                     10.37                h032f7d1_0    conda-forge
 pexpect                   4.8.0              pyh9f0ad1d_2    conda-forge
 pickleshare               0.7.5           py39hde42818_1002    conda-forge
-pip                       21.3               pyhd8ed1ab_0    conda-forge
+pip                       21.3.1             pyhd8ed1ab_0    conda-forge
 pixman                    0.40.0               h36c2ea0_0    conda-forge
 prometheus_client         0.11.0             pyhd8ed1ab_0    conda-forge
-prompt-toolkit            3.0.20             pyha770c72_0    conda-forge
+prompt-toolkit            3.0.21             pyha770c72_0    conda-forge
 pthread-stubs             0.4               h36c2ea0_1001    conda-forge
 ptyprocess                0.7.0              pyhd3deb0d_0    conda-forge
 pycosat                   0.6.3           py39h3811e60_1006    conda-forge
@@ -476,7 +476,7 @@ tktable                   2.10                 hb7b940f_3    conda-forge
 tornado                   6.1              py39h3811e60_1    conda-forge
 tqdm                      4.62.3             pyhd8ed1ab_0    conda-forge
 traitlets                 5.1.0              pyhd8ed1ab_0    conda-forge
-tzdata                    2021d                he74cb21_0    conda-forge
+tzdata                    2021e                he74cb21_0    conda-forge
 unixodbc                  2.3.9                hb166930_0    conda-forge
 urllib3                   1.26.7             pyhd8ed1ab_0    conda-forge
 wcwidth                   0.2.5              pyh9f0ad1d_2    conda-forge

@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2021-10-23T14:37:15Z
+* Build datetime: 2021-10-25T05:04:55Z
 * Docker image: jupyter/scipy-notebook:82ce73789ba4
 * Docker image size: 2.58GB
 * Git commit SHA: [82ce73789ba4ae47c49110f326da501fdbb91bf5](https://github.com/jupyter/docker-stacks/commit/82ce73789ba4ae47c49110f326da501fdbb91bf5)
@@ -249,10 +249,10 @@ patsy                     0.5.2              pyhd8ed1ab_0    conda-forge
 pexpect                   4.8.0              pyh9f0ad1d_2    conda-forge
 pickleshare               0.7.5           py39hde42818_1002    conda-forge
 pillow                    8.3.2            py39ha612740_0    conda-forge
-pip                       21.3               pyhd8ed1ab_0    conda-forge
+pip                       21.3.1             pyhd8ed1ab_0    conda-forge
 pooch                     1.5.2              pyhd8ed1ab_0    conda-forge
 prometheus_client         0.11.0             pyhd8ed1ab_0    conda-forge
-prompt-toolkit            3.0.20             pyha770c72_0    conda-forge
+prompt-toolkit            3.0.21             pyha770c72_0    conda-forge
 protobuf                  3.18.1           py39he80948d_0    conda-forge
 psutil                    5.8.0            py39h3811e60_1    conda-forge
 ptyprocess                0.7.0              pyhd3deb0d_0    conda-forge
@@ -309,7 +309,7 @@ tornado                   6.1              py39h3811e60_1    conda-forge
 tqdm                      4.62.3             pyhd8ed1ab_0    conda-forge
 traitlets                 5.1.0              pyhd8ed1ab_0    conda-forge
 typing_extensions         3.10.0.2           pyha770c72_0    conda-forge
-tzdata                    2021d                he74cb21_0    conda-forge
+tzdata                    2021e                he74cb21_0    conda-forge
 urllib3                   1.26.7             pyhd8ed1ab_0    conda-forge
 wcwidth                   0.2.5              pyh9f0ad1d_2    conda-forge
 webencodings              0.5.1                      py_1    conda-forge

@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2021-10-23T14:38:02Z
+* Build datetime: 2021-10-25T05:05:56Z
 * Docker image: jupyter/all-spark-notebook:82ce73789ba4
 * Docker image size: 4.18GB
 * Git commit SHA: [82ce73789ba4ae47c49110f326da501fdbb91bf5](https://github.com/jupyter/docker-stacks/commit/82ce73789ba4ae47c49110f326da501fdbb91bf5)
@@ -134,13 +134,13 @@ curl                      7.79.1               h2574ce0_1    conda-forge
 cycler                    0.10.0                     py_2    conda-forge
 cython                    0.29.24          py39he80948d_0    conda-forge
 cytoolz                   0.11.0           py39h3811e60_3    conda-forge
-dask                      2021.9.1           pyhd8ed1ab_0    conda-forge
-dask-core                 2021.9.1           pyhd8ed1ab_0    conda-forge
+dask                      2021.10.0          pyhd8ed1ab_0    conda-forge
+dask-core                 2021.10.0          pyhd8ed1ab_0    conda-forge
 debugpy                   1.4.1            py39he80948d_0    conda-forge
 decorator                 5.1.0              pyhd8ed1ab_0    conda-forge
 defusedxml                0.7.1              pyhd8ed1ab_0    conda-forge
 dill                      0.3.4              pyhd8ed1ab_0    conda-forge
-distributed               2021.9.1         py39hf3d152e_0    conda-forge
+distributed               2021.10.0        py39hf3d152e_0    conda-forge
 entrypoints               0.3             py39hde42818_1002    conda-forge
 findspark                 1.3.0                      py_1    conda-forge
 font-ttf-dejavu-sans-mono 2.37                 hab24e00_0    conda-forge
@@ -226,7 +226,7 @@ libgcc-devel_linux-64     9.4.0               hd854feb_11    conda-forge
 libgcc-ng                 11.2.0              h1d223b6_11    conda-forge
 libgfortran-ng            11.2.0              h69a702a_11    conda-forge
 libgfortran5              11.2.0              h5c6108e_11    conda-forge
-libglib                   2.70.0               h174f98d_0    conda-forge
+libglib                   2.70.0               h174f98d_1    conda-forge
 libgomp                   11.2.0              h1d223b6_11    conda-forge
 libiconv                  1.16                 h516909a_0    conda-forge
 liblapack                 3.9.0           12_linux64_openblas    conda-forge
@@ -303,12 +303,12 @@ pcre2                     10.37                h032f7d1_0    conda-forge
 pexpect                   4.8.0              pyh9f0ad1d_2    conda-forge
 pickleshare               0.7.5           py39hde42818_1002    conda-forge
 pillow                    8.3.2            py39ha612740_0    conda-forge
-pip                       21.3               pyhd8ed1ab_0    conda-forge
+pip                       21.3.1             pyhd8ed1ab_0    conda-forge
 pixman                    0.40.0               h36c2ea0_0    conda-forge
 pooch                     1.5.2              pyhd8ed1ab_0    conda-forge
 portalocker               2.3.2            py39hf3d152e_0    conda-forge
 prometheus_client         0.11.0             pyhd8ed1ab_0    conda-forge
-prompt-toolkit            3.0.20             pyha770c72_0    conda-forge
+prompt-toolkit            3.0.21             pyha770c72_0    conda-forge
 protobuf                  3.18.1           py39he80948d_0    conda-forge
 psutil                    5.8.0            py39h3811e60_1    conda-forge
 pthread-stubs             0.4               h36c2ea0_1001    conda-forge
@@ -461,7 +461,7 @@ tornado                   6.1              py39h3811e60_1    conda-forge
 tqdm                      4.62.3             pyhd8ed1ab_0    conda-forge
 traitlets                 5.1.0              pyhd8ed1ab_0    conda-forge
 typing_extensions         3.10.0.2           pyha770c72_0    conda-forge
-tzdata                    2021d                he74cb21_0    conda-forge
+tzdata                    2021e                he74cb21_0    conda-forge
 urllib3                   1.26.7             pyhd8ed1ab_0    conda-forge
 wcwidth                   0.2.5              pyh9f0ad1d_2    conda-forge
 webencodings              0.5.1                      py_1    conda-forge
@@ -597,7 +597,7 @@ libc-bin/now 2.31-0ubuntu9.2 amd64 [installed,local]
 libc-dev-bin/now 2.31-0ubuntu9.2 amd64 [installed,local]
 libc6-dev/now 2.31-0ubuntu9.2 amd64 [installed,local]
 libc6/now 2.31-0ubuntu9.2 amd64 [installed,local]
-libcaca0/now 0.99.beta19-2.1ubuntu1.20.04.1 amd64 [installed,local]
+libcaca0/now 0.99.beta19-2.1ubuntu1.20.04.2 amd64 [installed,local]
 libcairo-gobject2/now 1.16.0-4ubuntu1 amd64 [installed,local]
 libcairo2/now 1.16.0-4ubuntu1 amd64 [installed,local]
 libcairomm-1.0-1v5/now 1.12.2-4build1 amd64 [installed,local]
