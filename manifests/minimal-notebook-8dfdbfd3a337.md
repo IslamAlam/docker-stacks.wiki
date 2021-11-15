@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2021-11-10T20:20:11Z
+* Build datetime: 2021-11-15T05:03:08Z
 * Docker image: jupyter/minimal-notebook:8dfdbfd3a337
 * Docker image size: 1.37GB
 * Git commit SHA: [8dfdbfd3a3370ec138a7b85ae42422de8da3ca1b](https://github.com/jupyter/docker-stacks/commit/8dfdbfd3a3370ec138a7b85ae42422de8da3ca1b)
@@ -110,7 +110,7 @@ icu                       69.1                 h9c3ff4c_0    conda-forge
 idna                      3.1                pyhd3deb0d_0    conda-forge
 importlib-metadata        4.8.2            py39hf3d152e_0    conda-forge
 importlib_resources       5.4.0              pyhd8ed1ab_0    conda-forge
-ipykernel                 6.4.2            py39hef51801_0    conda-forge
+ipykernel                 6.5.0            py39hef51801_0    conda-forge
 ipython                   7.29.0           py39hef51801_1    conda-forge
 ipython_genutils          0.2.0                      py_1    conda-forge
 jedi                      0.18.0           py39hf3d152e_3    conda-forge
@@ -129,7 +129,7 @@ jupyterlab_server         2.8.2              pyhd8ed1ab_0    conda-forge
 krb5                      1.19.2               hcc1bbae_3    conda-forge
 ld_impl_linux-64          2.36.1               hea4e1c9_2    conda-forge
 libarchive                3.5.2                hccf745f_1    conda-forge
-libcurl                   7.79.1               h2574ce0_1    conda-forge
+libcurl                   7.80.0               h2574ce0_0    conda-forge
 libedit                   3.1.20191231         he28a2e2_2    conda-forge
 libev                     4.33                 h516909a_1    conda-forge
 libffi                    3.4.2                h7f98852_5    conda-forge

@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2021-11-10T20:20:43Z
+* Build datetime: 2021-11-15T05:03:43Z
 * Docker image: jupyter/tensorflow-notebook:8dfdbfd3a337
 * Docker image size: 7.85GB
 * Git commit SHA: [8dfdbfd3a3370ec138a7b85ae42422de8da3ca1b](https://github.com/jupyter/docker-stacks/commit/8dfdbfd3a3370ec138a7b85ae42422de8da3ca1b)
@@ -145,7 +145,7 @@ gast                      0.4.0              pyh9f0ad1d_0    conda-forge
 giflib                    5.2.1                h36c2ea0_2    conda-forge
 gmp                       6.2.1                h58526e2_0    conda-forge
 gmpy2                     2.1.0rc1         py39h78fa15d_0    conda-forge
-google-auth               1.35.0             pyh6c4a22f_0    conda-forge
+google-auth               2.3.3              pyh6c4a22f_0    conda-forge
 google-auth-oauthlib      0.4.6              pyhd8ed1ab_0    conda-forge
 google-pasta              0.2.0              pyh8c360ce_0    conda-forge
 greenlet                  1.1.2            py39he80948d_1    conda-forge
@@ -160,7 +160,7 @@ imagecodecs               2021.8.26        py39h571908b_2    conda-forge
 imageio                   2.9.0                      py_0    conda-forge
 importlib-metadata        4.8.2            py39hf3d152e_0    conda-forge
 importlib_resources       5.4.0              pyhd8ed1ab_0    conda-forge
-ipykernel                 6.4.2            py39hef51801_0    conda-forge
+ipykernel                 6.5.0            py39hef51801_0    conda-forge
 ipympl                    0.8.2              pyhd8ed1ab_0    conda-forge
 ipython                   7.29.0           py39hef51801_1    conda-forge
 ipython_genutils          0.2.0                      py_1    conda-forge
@@ -197,7 +197,7 @@ libbrotlicommon           1.0.9                h7f98852_6    conda-forge
 libbrotlidec              1.0.9                h7f98852_6    conda-forge
 libbrotlienc              1.0.9                h7f98852_6    conda-forge
 libcblas                  3.9.0           12_linux64_openblas    conda-forge
-libcurl                   7.79.1               h2574ce0_1    conda-forge
+libcurl                   7.80.0               h2574ce0_0    conda-forge
 libdeflate                1.8                  h7f98852_0    conda-forge
 libedit                   3.1.20191231         he28a2e2_2    conda-forge
 libev                     4.33                 h516909a_1    conda-forge
@@ -232,7 +232,7 @@ mako                      1.1.5              pyhd8ed1ab_0    conda-forge
 mamba                     0.17.0           py39h951de11_0    conda-forge
 markdown                  3.3.4              pyhd8ed1ab_0    conda-forge
 markupsafe                2.0.1            py39h3811e60_1    conda-forge
-matplotlib-base           3.4.3            py39h2fa2bec_1    conda-forge
+matplotlib-base           3.4.3            py39h2fa2bec_2    conda-forge
 matplotlib-inline         0.1.3              pyhd8ed1ab_0    conda-forge
 mistune                   0.8.4           py39h3811e60_1005    conda-forge
 mock                      4.0.3            py39hf3d152e_2    conda-forge
@@ -311,7 +311,7 @@ ruamel.yaml               0.17.17          py39h3811e60_0    conda-forge
 ruamel.yaml.clib          0.2.2            py39h3811e60_2    conda-forge
 ruamel_yaml               0.15.80         py39h3811e60_1006    conda-forge
 scikit-image              0.18.3           py39hde0f152_0    conda-forge
-scikit-learn              1.0.1            py39h7c5d8c9_1    conda-forge
+scikit-learn              1.0.1            py39h4dfa638_2    conda-forge
 scipy                     1.7.2            py39hee8e79c_0    conda-forge
 seaborn                   0.11.2               hd8ed1ab_0    conda-forge
 seaborn-base              0.11.2             pyhd8ed1ab_0    conda-forge
@@ -324,10 +324,10 @@ sortedcontainers          2.4.0              pyhd8ed1ab_0    conda-forge
 soupsieve                 2.3                pyhd8ed1ab_0    conda-forge
 sqlalchemy                1.4.26           py39h3811e60_1    conda-forge
 sqlite                    3.36.0               h9cd32fc_2    conda-forge
-statsmodels               0.13.0           py39hce5d2b2_1    conda-forge
+statsmodels               0.13.1           py39hce5d2b2_0    conda-forge
 sympy                     1.9              py39hf3d152e_1    conda-forge
 tblib                     1.7.0              pyhd8ed1ab_0    conda-forge
-tensorboard               2.6.0              pyhd8ed1ab_1    conda-forge
+tensorboard               2.7.0              pyhd8ed1ab_0    conda-forge
 tensorboard-data-server   0.6.0            py39h95dcef6_1    conda-forge
 tensorboard-plugin-wit    1.8.0              pyh44b312d_0    conda-forge
 tensorflow                2.6.0           cuda111py39h383fce0_2    conda-forge

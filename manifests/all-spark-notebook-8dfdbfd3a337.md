@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2021-11-10T20:21:30Z
+* Build datetime: 2021-11-15T05:04:26Z
 * Docker image: jupyter/all-spark-notebook:8dfdbfd3a337
 * Docker image size: 4.26GB
 * Git commit SHA: [8dfdbfd3a3370ec138a7b85ae42422de8da3ca1b](https://github.com/jupyter/docker-stacks/commit/8dfdbfd3a3370ec138a7b85ae42422de8da3ca1b)
@@ -138,7 +138,7 @@ conda                     4.10.3           py39hf3d152e_3    conda-forge
 conda-package-handling    1.7.3            py39h3811e60_1    conda-forge
 configurable-http-proxy   4.2.3           node12_hac6e442_0    conda-forge
 cryptography              35.0.0           py39h95dcef6_2    conda-forge
-curl                      7.79.1               h2574ce0_1    conda-forge
+curl                      7.80.0               h2574ce0_0    conda-forge
 cycler                    0.11.0             pyhd8ed1ab_0    conda-forge
 cython                    0.29.24          py39he80948d_1    conda-forge
 cytoolz                   0.11.2           py39h3811e60_1    conda-forge
@@ -187,9 +187,9 @@ imagecodecs               2021.8.26        py39h571908b_2    conda-forge
 imageio                   2.9.0                      py_0    conda-forge
 importlib-metadata        4.8.2            py39hf3d152e_0    conda-forge
 importlib_resources       5.4.0              pyhd8ed1ab_0    conda-forge
-ipykernel                 6.4.2            py39hef51801_0    conda-forge
+ipykernel                 6.5.0            py39hef51801_0    conda-forge
 ipympl                    0.8.2              pyhd8ed1ab_0    conda-forge
-ipyparallel               7.1.0              pyhd8ed1ab_0    conda-forge
+ipyparallel               8.0.0              pyhd8ed1ab_0    conda-forge
 ipython                   7.29.0           py39hef51801_1    conda-forge
 ipython_genutils          0.2.0                      py_1    conda-forge
 ipywidgets                7.6.5              pyhd8ed1ab_0    conda-forge
@@ -224,7 +224,7 @@ libbrotlicommon           1.0.9                h7f98852_6    conda-forge
 libbrotlidec              1.0.9                h7f98852_6    conda-forge
 libbrotlienc              1.0.9                h7f98852_6    conda-forge
 libcblas                  3.9.0           12_linux64_openblas    conda-forge
-libcurl                   7.79.1               h2574ce0_1    conda-forge
+libcurl                   7.80.0               h2574ce0_0    conda-forge
 libdeflate                1.8                  h7f98852_0    conda-forge
 libedit                   3.1.20191231         he28a2e2_2    conda-forge
 libev                     4.33                 h516909a_1    conda-forge
@@ -255,7 +255,7 @@ libtiff                   4.3.0                h6f004c6_2    conda-forge
 libutf8proc               2.6.1                h7f98852_0    conda-forge
 libuuid                   2.32.1            h7f98852_1000    conda-forge
 libwebp-base              1.2.1                h7f98852_0    conda-forge
-libxcb                    1.13              h7f98852_1003    conda-forge
+libxcb                    1.13              h7f98852_1004    conda-forge
 libxml2                   2.9.12               h72842e0_0    conda-forge
 libzlib                   1.2.11            h36c2ea0_1013    conda-forge
 libzopfli                 1.0.3                h9c3ff4c_0    conda-forge
@@ -309,7 +309,7 @@ pcre                      8.45                 h9c3ff4c_0    conda-forge
 pcre2                     10.37                h032f7d1_0    conda-forge
 pexpect                   4.8.0              pyh9f0ad1d_2    conda-forge
 pickleshare               0.7.5           py39hde42818_1002    conda-forge
-pillow                    8.3.2            py39ha612740_0    conda-forge
+pillow                    8.4.0            py39ha612740_0    conda-forge
 pip                       21.3.1             pyhd8ed1ab_0    conda-forge
 pixman                    0.40.0               h36c2ea0_0    conda-forge
 pooch                     1.5.2              pyhd8ed1ab_0    conda-forge

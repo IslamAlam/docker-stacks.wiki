@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2021-11-10T20:20:20Z
+* Build datetime: 2021-11-15T05:03:18Z
 * Docker image: jupyter/r-notebook:8dfdbfd3a337
 * Docker image size: 2.57GB
 * Git commit SHA: [8dfdbfd3a3370ec138a7b85ae42422de8da3ca1b](https://github.com/jupyter/docker-stacks/commit/8dfdbfd3a3370ec138a7b85ae42422de8da3ca1b)
@@ -106,7 +106,7 @@ conda                     4.10.3           py39hf3d152e_3    conda-forge
 conda-package-handling    1.7.3            py39h3811e60_1    conda-forge
 configurable-http-proxy   4.2.3           node12_hac6e442_0    conda-forge
 cryptography              35.0.0           py39h95dcef6_2    conda-forge
-curl                      7.79.1               h2574ce0_1    conda-forge
+curl                      7.80.0               h2574ce0_0    conda-forge
 debugpy                   1.5.1            py39he80948d_0    conda-forge
 decorator                 5.1.0              pyhd8ed1ab_0    conda-forge
 defusedxml                0.7.1              pyhd8ed1ab_0    conda-forge
@@ -135,7 +135,7 @@ icu                       68.2                 h9c3ff4c_0    conda-forge
 idna                      3.1                pyhd3deb0d_0    conda-forge
 importlib-metadata        4.8.2            py39hf3d152e_0    conda-forge
 importlib_resources       5.4.0              pyhd8ed1ab_0    conda-forge
-ipykernel                 6.4.2            py39hef51801_0    conda-forge
+ipykernel                 6.5.0            py39hef51801_0    conda-forge
 ipython                   7.29.0           py39hef51801_1    conda-forge
 ipython_genutils          0.2.0                      py_1    conda-forge
 jbig                      2.1               h7f98852_2003    conda-forge
@@ -160,7 +160,7 @@ lerc                      3.0                  h9c3ff4c_0    conda-forge
 libarchive                3.5.2                hccf745f_1    conda-forge
 libblas                   3.9.0           12_linux64_openblas    conda-forge
 libcblas                  3.9.0           12_linux64_openblas    conda-forge
-libcurl                   7.79.1               h2574ce0_1    conda-forge
+libcurl                   7.80.0               h2574ce0_0    conda-forge
 libdeflate                1.8                  h7f98852_0    conda-forge
 libedit                   3.1.20191231         he28a2e2_2    conda-forge
 libev                     4.33                 h516909a_1    conda-forge
@@ -186,7 +186,7 @@ libstdcxx-ng              11.2.0              he4da1e4_11    conda-forge
 libtiff                   4.3.0                h6f004c6_2    conda-forge
 libuuid                   2.32.1            h7f98852_1000    conda-forge
 libwebp-base              1.2.1                h7f98852_0    conda-forge
-libxcb                    1.13              h7f98852_1003    conda-forge
+libxcb                    1.13              h7f98852_1004    conda-forge
 libxml2                   2.9.12               h72842e0_0    conda-forge
 libzlib                   1.2.11            h36c2ea0_1013    conda-forge
 lz4-c                     1.9.3                h9c3ff4c_1    conda-forge
@@ -297,7 +297,7 @@ r-future                  1.23.0            r41hc72bb7e_0    conda-forge
 r-future.apply            1.8.1             r41hc72bb7e_0    conda-forge
 r-gargle                  1.2.0             r41hc72bb7e_0    conda-forge
 r-generics                0.1.1             r41hc72bb7e_0    conda-forge
-r-gert                    1.4.2             r41h29657ab_0    conda-forge
+r-gert                    1.4.3             r41h29657ab_0    conda-forge
 r-ggplot2                 3.3.5             r41hc72bb7e_0    conda-forge
 r-gh                      1.3.0             r41hc72bb7e_0    conda-forge
 r-git2r                   0.28.0            r41hf628c3e_1    conda-forge
@@ -387,7 +387,7 @@ r-rcolorbrewer            1.1_2           r41h785f33e_1003    conda-forge
 r-rcpp                    1.0.7             r41h03ef668_0    conda-forge
 r-rcpparmadillo           0.10.7.3.0        r41h306847c_0    conda-forge
 r-rcurl                   1.98_1.5          r41hcfec24a_0    conda-forge
-r-readr                   2.0.2             r41h03ef668_0    conda-forge
+r-readr                   2.1.0             r41h03ef668_0    conda-forge
 r-readxl                  1.3.1             r41h2713e49_4    conda-forge
 r-recipes                 0.1.17            r41hc72bb7e_0    conda-forge
 r-rematch                 1.0.1           r41hc72bb7e_1003    conda-forge
@@ -438,7 +438,7 @@ r-utf8                    1.2.2             r41hcfec24a_0    conda-forge
 r-uuid                    1.0_3             r41hcfec24a_0    conda-forge
 r-vctrs                   0.3.8             r41hcfec24a_1    conda-forge
 r-viridislite             0.4.0             r41hc72bb7e_0    conda-forge
-r-vroom                   1.5.5             r41h03ef668_1    conda-forge
+r-vroom                   1.5.6             r41h03ef668_0    conda-forge
 r-waldo                   0.3.1             r41hc72bb7e_0    conda-forge
 r-warp                    0.2.0             r41hcfec24a_1    conda-forge
 r-whisker                 0.4               r41hc72bb7e_1    conda-forge
@@ -967,7 +967,7 @@ future        "future"        "1.23.0"
 future.apply  "future.apply"  "1.8.1"     
 gargle        "gargle"        "1.2.0"     
 generics      "generics"      "0.1.1"     
-gert          "gert"          "1.4.2"     
+gert          "gert"          "1.4.3"     
 ggplot2       "ggplot2"       "3.3.5"     
 gh            "gh"            "1.3.0"     
 git2r         "git2r"         "0.28.0"    
@@ -1062,7 +1062,7 @@ RColorBrewer  "RColorBrewer"  "1.1-2"
 Rcpp          "Rcpp"          "1.0.7"     
 RcppArmadillo "RcppArmadillo" "0.10.7.3.0"
 RCurl         "RCurl"         "1.98-1.5"  
-readr         "readr"         "2.0.2"     
+readr         "readr"         "2.1.0"     
 readxl        "readxl"        "1.3.1"     
 recipes       "recipes"       "0.1.17"    
 rematch       "rematch"       "1.0.1"     
@@ -1119,7 +1119,7 @@ utils         "utils"         "4.1.1"
 uuid          "uuid"          "1.0-3"     
 vctrs         "vctrs"         "0.3.8"     
 viridisLite   "viridisLite"   "0.4.0"     
-vroom         "vroom"         "1.5.5"     
+vroom         "vroom"         "1.5.6"     
 waldo         "waldo"         "0.3.1"     
 warp          "warp"          "0.2.0"     
 whisker       "whisker"       "0.4"       

@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2021-11-10T20:20:57Z
+* Build datetime: 2021-11-15T05:03:56Z
 * Docker image: jupyter/datascience-notebook:8dfdbfd3a337
 * Docker image size: 4.14GB
 * Git commit SHA: [8dfdbfd3a3370ec138a7b85ae42422de8da3ca1b](https://github.com/jupyter/docker-stacks/commit/8dfdbfd3a3370ec138a7b85ae42422de8da3ca1b)
@@ -96,7 +96,7 @@ blas-devel                3.9.0           12_linux64_openblas    conda-forge
 bleach                    4.1.0              pyhd8ed1ab_0    conda-forge
 blinker                   1.4                        py_1    conda-forge
 blosc                     1.21.0               h9c3ff4c_0    conda-forge
-bokeh                     2.4.1            py39hf3d152e_1    conda-forge
+bokeh                     2.4.1            py39hf3d152e_2    conda-forge
 bottleneck                1.3.2            py39hce5d2b2_5    conda-forge
 brotli                    1.0.9                h7f98852_6    conda-forge
 brotli-bin                1.0.9                h7f98852_6    conda-forge
@@ -124,7 +124,7 @@ conda                     4.10.3           py39hf3d152e_3    conda-forge
 conda-package-handling    1.7.3            py39h3811e60_1    conda-forge
 configurable-http-proxy   4.2.3           node12_hac6e442_0    conda-forge
 cryptography              35.0.0           py39h95dcef6_2    conda-forge
-curl                      7.79.1               h2574ce0_1    conda-forge
+curl                      7.80.0               h2574ce0_0    conda-forge
 cycler                    0.11.0             pyhd8ed1ab_0    conda-forge
 cython                    0.29.24          py39he80948d_1    conda-forge
 cytoolz                   0.11.2           py39h3811e60_1    conda-forge
@@ -169,7 +169,7 @@ imagecodecs               2021.8.26        py39h571908b_2    conda-forge
 imageio                   2.9.0                      py_0    conda-forge
 importlib-metadata        4.8.2            py39hf3d152e_0    conda-forge
 importlib_resources       5.4.0              pyhd8ed1ab_0    conda-forge
-ipykernel                 6.4.2            py39hef51801_0    conda-forge
+ipykernel                 6.5.0            py39hef51801_0    conda-forge
 ipympl                    0.8.2              pyhd8ed1ab_0    conda-forge
 ipython                   7.29.0           py39hef51801_1    conda-forge
 ipython_genutils          0.2.0                      py_1    conda-forge
@@ -205,7 +205,7 @@ libbrotlicommon           1.0.9                h7f98852_6    conda-forge
 libbrotlidec              1.0.9                h7f98852_6    conda-forge
 libbrotlienc              1.0.9                h7f98852_6    conda-forge
 libcblas                  3.9.0           12_linux64_openblas    conda-forge
-libcurl                   7.79.1               h2574ce0_1    conda-forge
+libcurl                   7.80.0               h2574ce0_0    conda-forge
 libdeflate                1.8                  h7f98852_0    conda-forge
 libedit                   3.1.20191231         he28a2e2_2    conda-forge
 libev                     4.33                 h516909a_1    conda-forge
@@ -234,7 +234,7 @@ libstdcxx-ng              11.2.0              he4da1e4_11    conda-forge
 libtiff                   4.3.0                h6f004c6_2    conda-forge
 libuuid                   2.32.1            h7f98852_1000    conda-forge
 libwebp-base              1.2.1                h7f98852_0    conda-forge
-libxcb                    1.13              h7f98852_1003    conda-forge
+libxcb                    1.13              h7f98852_1004    conda-forge
 libxml2                   2.9.12               h72842e0_0    conda-forge
 libzlib                   1.2.11            h36c2ea0_1013    conda-forge
 libzopfli                 1.0.3                h9c3ff4c_0    conda-forge
@@ -247,7 +247,7 @@ make                      4.3                  hd18ef5c_1    conda-forge
 mako                      1.1.5              pyhd8ed1ab_0    conda-forge
 mamba                     0.17.0           py39h951de11_0    conda-forge
 markupsafe                2.0.1            py39h3811e60_1    conda-forge
-matplotlib-base           3.4.3            py39h2fa2bec_1    conda-forge
+matplotlib-base           3.4.3            py39h2fa2bec_2    conda-forge
 matplotlib-inline         0.1.3              pyhd8ed1ab_0    conda-forge
 mistune                   0.8.4           py39h3811e60_1005    conda-forge
 mock                      4.0.3            py39hf3d152e_2    conda-forge
@@ -374,7 +374,7 @@ r-future                  1.23.0            r41hc72bb7e_0    conda-forge
 r-future.apply            1.8.1             r41hc72bb7e_0    conda-forge
 r-gargle                  1.2.0             r41hc72bb7e_0    conda-forge
 r-generics                0.1.1             r41hc72bb7e_0    conda-forge
-r-gert                    1.4.2             r41h29657ab_0    conda-forge
+r-gert                    1.4.3             r41h29657ab_0    conda-forge
 r-ggplot2                 3.3.5             r41hc72bb7e_0    conda-forge
 r-gh                      1.3.0             r41hc72bb7e_0    conda-forge
 r-git2r                   0.28.0            r41hf628c3e_1    conda-forge
@@ -464,7 +464,7 @@ r-rcolorbrewer            1.1_2           r41h785f33e_1003    conda-forge
 r-rcpp                    1.0.7             r41h03ef668_0    conda-forge
 r-rcpparmadillo           0.10.7.3.0        r41h306847c_0    conda-forge
 r-rcurl                   1.98_1.5          r41hcfec24a_0    conda-forge
-r-readr                   2.0.2             r41h03ef668_0    conda-forge
+r-readr                   2.1.0             r41h03ef668_0    conda-forge
 r-readxl                  1.3.1             r41h2713e49_4    conda-forge
 r-recipes                 0.1.17            r41hc72bb7e_0    conda-forge
 r-rematch                 1.0.1           r41hc72bb7e_1003    conda-forge
@@ -515,7 +515,7 @@ r-utf8                    1.2.2             r41hcfec24a_0    conda-forge
 r-uuid                    1.0_3             r41hcfec24a_0    conda-forge
 r-vctrs                   0.3.8             r41hcfec24a_1    conda-forge
 r-viridislite             0.4.0             r41hc72bb7e_0    conda-forge
-r-vroom                   1.5.5             r41h03ef668_1    conda-forge
+r-vroom                   1.5.6             r41h03ef668_0    conda-forge
 r-waldo                   0.3.1             r41hc72bb7e_0    conda-forge
 r-warp                    0.2.0             r41hcfec24a_1    conda-forge
 r-whisker                 0.4               r41hc72bb7e_1    conda-forge
@@ -540,7 +540,7 @@ ruamel.yaml               0.17.17          py39h3811e60_0    conda-forge
 ruamel.yaml.clib          0.2.2            py39h3811e60_2    conda-forge
 ruamel_yaml               0.15.80         py39h3811e60_1006    conda-forge
 scikit-image              0.18.3           py39hde0f152_0    conda-forge
-scikit-learn              1.0.1            py39h7c5d8c9_1    conda-forge
+scikit-learn              1.0.1            py39h4dfa638_2    conda-forge
 scipy                     1.7.2            py39hee8e79c_0    conda-forge
 seaborn                   0.11.2               hd8ed1ab_0    conda-forge
 seaborn-base              0.11.2             pyhd8ed1ab_0    conda-forge
@@ -555,7 +555,7 @@ sortedcontainers          2.4.0              pyhd8ed1ab_0    conda-forge
 soupsieve                 2.3                pyhd8ed1ab_0    conda-forge
 sqlalchemy                1.4.26           py39h3811e60_1    conda-forge
 sqlite                    3.36.0               h9cd32fc_2    conda-forge
-statsmodels               0.13.0           py39hce5d2b2_1    conda-forge
+statsmodels               0.13.1           py39hce5d2b2_0    conda-forge
 sympy                     1.9              py39hf3d152e_1    conda-forge
 sysroot_linux-64          2.12                he073ed8_15    conda-forge
 tblib                     1.7.0              pyhd8ed1ab_0    conda-forge
@@ -1175,7 +1175,7 @@ future        "future"        "1.23.0"
 future.apply  "future.apply"  "1.8.1"     
 gargle        "gargle"        "1.2.0"     
 generics      "generics"      "0.1.1"     
-gert          "gert"          "1.4.2"     
+gert          "gert"          "1.4.3"     
 ggplot2       "ggplot2"       "3.3.5"     
 gh            "gh"            "1.3.0"     
 git2r         "git2r"         "0.28.0"    
@@ -1270,7 +1270,7 @@ RColorBrewer  "RColorBrewer"  "1.1-2"
 Rcpp          "Rcpp"          "1.0.7"     
 RcppArmadillo "RcppArmadillo" "0.10.7.3.0"
 RCurl         "RCurl"         "1.98-1.5"  
-readr         "readr"         "2.0.2"     
+readr         "readr"         "2.1.0"     
 readxl        "readxl"        "1.3.1"     
 recipes       "recipes"       "0.1.17"    
 rematch       "rematch"       "1.0.1"     
@@ -1327,7 +1327,7 @@ utils         "utils"         "4.1.1"
 uuid          "uuid"          "1.0-3"     
 vctrs         "vctrs"         "0.3.8"     
 viridisLite   "viridisLite"   "0.4.0"     
-vroom         "vroom"         "1.5.5"     
+vroom         "vroom"         "1.5.6"     
 waldo         "waldo"         "0.3.1"     
 warp          "warp"          "0.2.0"     
 whisker       "whisker"       "0.4"       
@@ -1354,10 +1354,10 @@ Julia Version 1.6.3
 Commit ae8452a9e0 (2021-09-23 17:34 UTC)
 Platform Info:
   OS: Linux (x86_64-pc-linux-gnu)
-  CPU: Intel(R) Xeon(R) Platinum 8171M CPU @ 2.60GHz
+  CPU: Intel(R) Xeon(R) CPU E5-2673 v4 @ 2.30GHz
   WORD_SIZE: 64
   LIBM: libopenlibm
-  LLVM: libLLVM-11.0.1 (ORCJIT, skylake-avx512)
+  LLVM: libLLVM-11.0.1 (ORCJIT, broadwell)
 Environment:
   JULIA_DEPOT_PATH = /opt/julia
   JULIA_PKGDIR = /opt/julia
