@@ -2,9 +2,9 @@
 
 ## Build Info
 
-* Build datetime: 2021-12-16T12:39:51Z
+* Build datetime: 2021-12-20T05:06:54Z
 * Docker image: jupyter/datascience-notebook:ace92d3c5f3e
-* Docker image size: 4.25GB
+* Docker image size: 4.15GB
 * Git commit SHA: [ace92d3c5f3e619b4d9c33add1d745ba324ae72c](https://github.com/jupyter/docker-stacks/commit/ace92d3c5f3e619b4d9c33add1d745ba324ae72c)
 * Git commit message:
 ```
@@ -124,7 +124,7 @@ configurable-http-proxy   4.5.0           node17_h7e777a6_2    conda-forge
 cryptography              36.0.0           py39h95dcef6_0    conda-forge
 curl                      7.80.0               h2574ce0_0    conda-forge
 cycler                    0.11.0             pyhd8ed1ab_0    conda-forge
-cython                    0.29.25          py39he80948d_0    conda-forge
+cython                    0.29.26          py39he80948d_0    conda-forge
 cytoolz                   0.11.2           py39h3811e60_1    conda-forge
 dask                      2021.12.0          pyhd8ed1ab_0    conda-forge
 dask-core                 2021.12.0          pyhd8ed1ab_0    conda-forge
@@ -141,7 +141,7 @@ font-ttf-ubuntu           0.83                 hab24e00_0    conda-forge
 fontconfig                2.13.1            hba837de_1005    conda-forge
 fonts-conda-ecosystem     1                             0    conda-forge
 fonts-conda-forge         1                             0    conda-forge
-fonttools                 4.28.3           py39h3811e60_0    conda-forge
+fonttools                 4.28.5           py39h3811e60_0    conda-forge
 freetype                  2.10.4               h0708190_1    conda-forge
 fribidi                   1.0.10               h36c2ea0_0    conda-forge
 fsspec                    2021.11.1          pyhd8ed1ab_0    conda-forge
@@ -179,7 +179,7 @@ jinja2                    3.0.3              pyhd8ed1ab_0    conda-forge
 joblib                    1.1.0              pyhd8ed1ab_0    conda-forge
 jpeg                      9d                   h36c2ea0_0    conda-forge
 json5                     0.9.5              pyh9f0ad1d_0    conda-forge
-jsonschema                4.2.1              pyhd8ed1ab_1    conda-forge
+jsonschema                4.3.0              pyhd8ed1ab_0    conda-forge
 jupyter_client            7.1.0              pyhd8ed1ab_0    conda-forge
 jupyter_core              4.9.1            py39hf3d152e_1    conda-forge
 jupyter_server            1.13.1             pyhd8ed1ab_0    conda-forge
@@ -384,7 +384,7 @@ r-gh                      1.3.0             r41hc72bb7e_0    conda-forge
 r-git2r                   0.29.0            r41hf628c3e_0    conda-forge
 r-gitcreds                0.1.1             r41hc72bb7e_0    conda-forge
 r-globals                 0.14.0            r41hc72bb7e_0    conda-forge
-r-glue                    1.5.1             r41hcfec24a_0    conda-forge
+r-glue                    1.6.0             r41hcfec24a_0    conda-forge
 r-googledrive             2.0.0             r41hc72bb7e_0    conda-forge
 r-googlesheets4           1.0.0             r41h785f33e_0    conda-forge
 r-gower                   0.2.2             r41hcfec24a_0    conda-forge
@@ -410,7 +410,7 @@ r-iterators               1.0.13            r41hc72bb7e_0    conda-forge
 r-jquerylib               0.1.4             r41hc72bb7e_0    conda-forge
 r-jsonlite                1.7.2             r41hcfec24a_0    conda-forge
 r-kernsmooth              2.23_20           r41h742201e_0    conda-forge
-r-knitr                   1.35              r41hc72bb7e_0    conda-forge
+r-knitr                   1.37              r41hc72bb7e_0    conda-forge
 r-labeling                0.4.2             r41hc72bb7e_0    conda-forge
 r-later                   1.2.0             r41h03ef668_0    conda-forge
 r-lattice                 0.20_45           r41hcfec24a_0    conda-forge
@@ -436,8 +436,8 @@ r-nlme                    3.1_153           r41h859d828_0    conda-forge
 r-nnet                    7.3_16            r41hcfec24a_0    conda-forge
 r-numderiv                2016.8_1.1        r41hc72bb7e_3    conda-forge
 r-nycflights13            1.0.2             r41hc72bb7e_0    conda-forge
-r-openssl                 1.4.5             r41he36bf35_1    conda-forge
-r-parallelly              1.29.0            r41hc72bb7e_0    conda-forge
+r-openssl                 1.4.6             r41he36bf35_0    conda-forge
+r-parallelly              1.30.0            r41hc72bb7e_0    conda-forge
 r-parsnip                 0.1.7             r41hc72bb7e_0    conda-forge
 r-patchwork               1.1.1             r41hc72bb7e_0    conda-forge
 r-pbdzmq                  0.3_6             r41h42bf92c_0    conda-forge
@@ -453,7 +453,7 @@ r-proc                    1.18.0            r41h03ef668_0    conda-forge
 r-processx                3.5.2             r41hcfec24a_0    conda-forge
 r-prodlim                 2019.11.13        r41h03ef668_1    conda-forge
 r-progress                1.2.2             r41hc72bb7e_2    conda-forge
-r-progressr               0.9.0             r41hc72bb7e_0    conda-forge
+r-progressr               0.10.0            r41hc72bb7e_0    conda-forge
 r-promises                1.2.0.1           r41h03ef668_0    conda-forge
 r-proxy                   0.4_26            r41hcfec24a_0    conda-forge
 r-ps                      1.6.0             r41hcfec24a_0    conda-forge
@@ -466,7 +466,7 @@ r-rappdirs                0.3.3             r41hcfec24a_0    conda-forge
 r-rcmdcheck               1.4.0             r41h785f33e_0    conda-forge
 r-rcolorbrewer            1.1_2           r41h785f33e_1003    conda-forge
 r-rcpp                    1.0.7             r41h03ef668_0    conda-forge
-r-rcpparmadillo           0.10.7.3.0        r41h306847c_0    conda-forge
+r-rcpparmadillo           0.10.7.5.0        r41h306847c_0    conda-forge
 r-rcurl                   1.98_1.5          r41hcfec24a_0    conda-forge
 r-readr                   2.1.1             r41h03ef668_0    conda-forge
 r-readxl                  1.3.1             r41h2713e49_4    conda-forge
@@ -508,7 +508,7 @@ r-tidyr                   1.1.4             r41h03ef668_0    conda-forge
 r-tidyselect              1.1.1             r41hc72bb7e_0    conda-forge
 r-tidyverse               1.3.1             r41hc72bb7e_0    conda-forge
 r-timedate                3043.102        r41hc72bb7e_1002    conda-forge
-r-tinytex                 0.35              r41hc72bb7e_0    conda-forge
+r-tinytex                 0.36              r41hc72bb7e_0    conda-forge
 r-tseries                 0.10_49           r41h742201e_0    conda-forge
 r-ttr                     0.24.3            r41hcfec24a_0    conda-forge
 r-tune                    0.1.6             r41hc72bb7e_0    conda-forge
@@ -543,7 +543,7 @@ rpy2                      3.4.5           py39r41hce5d2b2_2    conda-forge
 ruamel.yaml               0.17.17          py39h3811e60_1    conda-forge
 ruamel.yaml.clib          0.2.6            py39h3811e60_0    conda-forge
 ruamel_yaml               0.15.80         py39h3811e60_1006    conda-forge
-scikit-image              0.19.0           py39hde0f152_0    conda-forge
+scikit-image              0.19.1           py39hde0f152_0    conda-forge
 scikit-learn              1.0.1            py39h4dfa638_3    conda-forge
 scipy                     1.7.3            py39hee8e79c_0    conda-forge
 seaborn                   0.11.2               hd8ed1ab_0    conda-forge
@@ -892,8 +892,8 @@ libpython2-stdlib/now 2.7.17-2ubuntu4 amd64 [installed,local]
 libpython2.7-minimal/now 2.7.18-1~20.04.1 amd64 [installed,local]
 libpython2.7-stdlib/now 2.7.18-1~20.04.1 amd64 [installed,local]
 libpython3-stdlib/now 3.8.2-0ubuntu2 amd64 [installed,local]
-libpython3.8-minimal/now 3.8.10-0ubuntu1~20.04.1 amd64 [installed,local]
-libpython3.8-stdlib/now 3.8.10-0ubuntu1~20.04.1 amd64 [installed,local]
+libpython3.8-minimal/now 3.8.10-0ubuntu1~20.04.2 amd64 [installed,local]
+libpython3.8-stdlib/now 3.8.10-0ubuntu1~20.04.2 amd64 [installed,local]
 libquadmath0/now 10.3.0-1ubuntu1~20.04 amd64 [installed,local]
 libraw1394-11/now 2.1.2-1 amd64 [installed,local]
 libreadline8/now 8.0-4 amd64 [installed,local]
@@ -907,7 +907,7 @@ libsamplerate0/now 0.1.9-2 amd64 [installed,local]
 libsasl2-2/now 2.1.27+dfsg-2 amd64 [installed,local]
 libsasl2-modules-db/now 2.1.27+dfsg-2 amd64 [installed,local]
 libsdl2-2.0-0/now 2.0.10+dfsg1-3 amd64 [installed,local]
-libseccomp2/now 2.5.1-1ubuntu1~20.04.1 amd64 [installed,local]
+libseccomp2/now 2.5.1-1ubuntu1~20.04.2 amd64 [installed,local]
 libselinux1/now 3.0-1build2 amd64 [installed,local]
 libsemanage-common/now 3.0-1build2 all [installed,local]
 libsemanage1/now 3.0-1build2 amd64 [installed,local]
@@ -1054,8 +1054,8 @@ python2.7-minimal/now 2.7.18-1~20.04.1 amd64 [installed,local]
 python2.7/now 2.7.18-1~20.04.1 amd64 [installed,local]
 python2/now 2.7.17-2ubuntu4 amd64 [installed,local]
 python3-minimal/now 3.8.2-0ubuntu2 amd64 [installed,local]
-python3.8-minimal/now 3.8.10-0ubuntu1~20.04.1 amd64 [installed,local]
-python3.8/now 3.8.10-0ubuntu1~20.04.1 amd64 [installed,local]
+python3.8-minimal/now 3.8.10-0ubuntu1~20.04.2 amd64 [installed,local]
+python3.8/now 3.8.10-0ubuntu1~20.04.2 amd64 [installed,local]
 python3/now 3.8.2-0ubuntu2 amd64 [installed,local]
 readline-common/now 8.0-4 all [installed,local]
 run-one/now 1.17-0ubuntu1 all [installed,local]
@@ -1186,7 +1186,7 @@ gh            "gh"            "1.3.0"
 git2r         "git2r"         "0.29.0"    
 gitcreds      "gitcreds"      "0.1.1"     
 globals       "globals"       "0.14.0"    
-glue          "glue"          "1.5.1"     
+glue          "glue"          "1.6.0"     
 googledrive   "googledrive"   "2.0.0"     
 googlesheets4 "googlesheets4" "1.0.0"     
 gower         "gower"         "0.2.2"     
@@ -1215,7 +1215,7 @@ iterators     "iterators"     "1.0.13"
 jquerylib     "jquerylib"     "0.1.4"     
 jsonlite      "jsonlite"      "1.7.2"     
 KernSmooth    "KernSmooth"    "2.23-20"   
-knitr         "knitr"         "1.35"      
+knitr         "knitr"         "1.37"      
 labeling      "labeling"      "0.4.2"     
 later         "later"         "1.2.0"     
 lattice       "lattice"       "0.20-45"   
@@ -1242,9 +1242,9 @@ nlme          "nlme"          "3.1-153"
 nnet          "nnet"          "7.3-16"    
 numDeriv      "numDeriv"      "2016.8-1.1"
 nycflights13  "nycflights13"  "1.0.2"     
-openssl       "openssl"       "1.4.5"     
+openssl       "openssl"       "1.4.6"     
 parallel      "parallel"      "4.1.2"     
-parallelly    "parallelly"    "1.29.0"    
+parallelly    "parallelly"    "1.30.0"    
 parsnip       "parsnip"       "0.1.7"     
 patchwork     "patchwork"     "1.1.1"     
 pbdZMQ        "pbdZMQ"        "0.3-6"     
@@ -1260,7 +1260,7 @@ pROC          "pROC"          "1.18.0"
 processx      "processx"      "3.5.2"     
 prodlim       "prodlim"       "2019.11.13"
 progress      "progress"      "1.2.2"     
-progressr     "progressr"     "0.9.0"     
+progressr     "progressr"     "0.10.0"    
 promises      "promises"      "1.2.0.1"   
 proxy         "proxy"         "0.4-26"    
 ps            "ps"            "1.6.0"     
@@ -1273,7 +1273,7 @@ rappdirs      "rappdirs"      "0.3.3"
 rcmdcheck     "rcmdcheck"     "1.4.0"     
 RColorBrewer  "RColorBrewer"  "1.1-2"     
 Rcpp          "Rcpp"          "1.0.7"     
-RcppArmadillo "RcppArmadillo" "0.10.7.3.0"
+RcppArmadillo "RcppArmadillo" "0.10.7.5.0"
 RCurl         "RCurl"         "1.98-1.5"  
 readr         "readr"         "2.1.1"     
 readxl        "readxl"        "1.3.1"     
@@ -1319,7 +1319,7 @@ tidyr         "tidyr"         "1.1.4"
 tidyselect    "tidyselect"    "1.1.1"     
 tidyverse     "tidyverse"     "1.3.1"     
 timeDate      "timeDate"      "3043.102"  
-tinytex       "tinytex"       "0.35"      
+tinytex       "tinytex"       "0.36"      
 tools         "tools"         "4.1.2"     
 tseries       "tseries"       "0.10-49"   
 TTR           "TTR"           "0.24.3"    
@@ -1359,10 +1359,10 @@ Julia Version 1.7.0
 Commit 3bf9d17731 (2021-11-30 12:12 UTC)
 Platform Info:
   OS: Linux (x86_64-pc-linux-gnu)
-  CPU: Intel(R) Xeon(R) Platinum 8171M CPU @ 2.60GHz
+  CPU: Intel(R) Xeon(R) CPU E5-2673 v4 @ 2.30GHz
   WORD_SIZE: 64
   LIBM: libopenlibm
-  LLVM: libLLVM-12.0.1 (ORCJIT, skylake-avx512)
+  LLVM: libLLVM-12.0.1 (ORCJIT, broadwell)
 Environment:
   JULIA_DEPOT_PATH = /opt/julia
   JULIA_PKGDIR = /opt/julia

@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2021-12-16T12:39:08Z
+* Build datetime: 2021-12-20T05:06:12Z
 * Docker image: jupyter/minimal-notebook:ace92d3c5f3e
 * Docker image size: 1.38GB
 * Git commit SHA: [ace92d3c5f3e619b4d9c33add1d745ba324ae72c](https://github.com/jupyter/docker-stacks/commit/ace92d3c5f3e619b4d9c33add1d745ba324ae72c)
@@ -115,7 +115,7 @@ ipython_genutils          0.2.0                      py_1    conda-forge
 jedi                      0.18.1           py39hf3d152e_0    conda-forge
 jinja2                    3.0.3              pyhd8ed1ab_0    conda-forge
 json5                     0.9.5              pyh9f0ad1d_0    conda-forge
-jsonschema                4.2.1              pyhd8ed1ab_1    conda-forge
+jsonschema                4.3.0              pyhd8ed1ab_0    conda-forge
 jupyter_client            7.1.0              pyhd8ed1ab_0    conda-forge
 jupyter_core              4.9.1            py39hf3d152e_1    conda-forge
 jupyter_server            1.13.1             pyhd8ed1ab_0    conda-forge
@@ -421,7 +421,7 @@ librsvg2-common/now 2.48.9-1ubuntu0.20.04.1 amd64 [installed,local]
 librtmp1/now 2.4+20151223.gitfa8646d.1-2build1 amd64 [installed,local]
 libsasl2-2/now 2.1.27+dfsg-2 amd64 [installed,local]
 libsasl2-modules-db/now 2.1.27+dfsg-2 amd64 [installed,local]
-libseccomp2/now 2.5.1-1ubuntu1~20.04.1 amd64 [installed,local]
+libseccomp2/now 2.5.1-1ubuntu1~20.04.2 amd64 [installed,local]
 libselinux1/now 3.0-1build2 amd64 [installed,local]
 libsemanage-common/now 3.0-1build2 all [installed,local]
 libsemanage1/now 3.0-1build2 amd64 [installed,local]

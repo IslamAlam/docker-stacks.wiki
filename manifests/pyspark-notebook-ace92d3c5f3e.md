@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2021-12-16T12:40:08Z
+* Build datetime: 2021-12-20T05:07:11Z
 * Docker image: jupyter/pyspark-notebook:ace92d3c5f3e
 * Docker image size: 3.44GB
 * Git commit SHA: [ace92d3c5f3e619b4d9c33add1d745ba324ae72c](https://github.com/jupyter/docker-stacks/commit/ace92d3c5f3e619b4d9c33add1d745ba324ae72c)
@@ -81,22 +81,15 @@ alembic                   1.7.5              pyhd8ed1ab_0    conda-forge
 altair                    4.1.0                      py_1    conda-forge
 anyio                     3.4.0            py39hf3d152e_0    conda-forge
 argon2-cffi               21.1.0           py39h3811e60_2    conda-forge
-arrow-cpp                 6.0.1           py39h2c67c1e_5_cpu    conda-forge
+arrow-cpp                 6.0.1           py39hb340ef0_6_cpu    conda-forge
 async_generator           1.10                       py_0    conda-forge
 attrs                     21.2.0             pyhd8ed1ab_0    conda-forge
-aws-c-auth                0.6.8                hadad3cd_1    conda-forge
-aws-c-cal                 0.5.12               h70efedd_7    conda-forge
-aws-c-common              0.6.17               h7f98852_0    conda-forge
-aws-c-compression         0.2.14               h7c7754b_7    conda-forge
-aws-c-event-stream        0.2.7               hd2be095_32    conda-forge
-aws-c-http                0.6.10               h416565a_3    conda-forge
-aws-c-io                  0.10.14              he836878_0    conda-forge
-aws-c-mqtt                0.7.10               h885097b_0    conda-forge
-aws-c-s3                  0.1.29               h8d70ed6_0    conda-forge
-aws-c-sdkutils            0.1.1                h7c7754b_4    conda-forge
-aws-checksums             0.1.12               h7c7754b_6    conda-forge
-aws-crt-cpp               0.17.10              h6ab17b9_5    conda-forge
-aws-sdk-cpp               1.9.160              h36ff4c5_0    conda-forge
+aws-c-cal                 0.5.11               h95a6274_0    conda-forge
+aws-c-common              0.6.2                h7f98852_0    conda-forge
+aws-c-event-stream        0.2.7               h3541f99_13    conda-forge
+aws-c-io                  0.10.5               hfb6a706_0    conda-forge
+aws-checksums             0.1.11               ha31a3da_7    conda-forge
+aws-sdk-cpp               1.8.186              hb4091e7_3    conda-forge
 babel                     2.9.1              pyh44b312d_0    conda-forge
 backcall                  0.2.0              pyh9f0ad1d_0    conda-forge
 backports                 1.0                        py_2    conda-forge
@@ -163,7 +156,7 @@ imageio                   2.13.3             pyh239f2a4_0    conda-forge
 importlib-metadata        4.8.2            py39hf3d152e_0    conda-forge
 importlib_resources       5.4.0              pyhd8ed1ab_0    conda-forge
 ipykernel                 6.6.0            py39hef51801_0    conda-forge
-ipympl                    0.8.2              pyhd8ed1ab_0    conda-forge
+ipympl                    0.8.4              pyhd8ed1ab_0    conda-forge
 ipython                   7.30.1           py39hf3d152e_0    conda-forge
 ipython_genutils          0.2.0                      py_1    conda-forge
 ipywidgets                7.6.5              pyhd8ed1ab_0    conda-forge
@@ -173,7 +166,7 @@ jinja2                    3.0.3              pyhd8ed1ab_0    conda-forge
 joblib                    1.1.0              pyhd8ed1ab_0    conda-forge
 jpeg                      9d                   h36c2ea0_0    conda-forge
 json5                     0.9.5              pyh9f0ad1d_0    conda-forge
-jsonschema                4.2.1              pyhd8ed1ab_1    conda-forge
+jsonschema                4.3.0              pyhd8ed1ab_0    conda-forge
 jupyter_client            7.1.0              pyhd8ed1ab_0    conda-forge
 jupyter_core              4.9.1            py39hf3d152e_1    conda-forge
 jupyter_server            1.13.1             pyhd8ed1ab_0    conda-forge
@@ -223,7 +216,7 @@ libssh2                   1.10.0               ha56f1ee_2    conda-forge
 libstdcxx-ng              11.2.0              he4da1e4_11    conda-forge
 libthrift                 0.15.0               he6d91bd_1    conda-forge
 libtiff                   4.3.0                h6f004c6_2    conda-forge
-libutf8proc               2.6.1                h7f98852_0    conda-forge
+libutf8proc               2.7.0                h7f98852_0    conda-forge
 libuv                     1.42.0               h7f98852_0    conda-forge
 libwebp-base              1.2.1                h7f98852_0    conda-forge
 libxml2                   2.9.12               h885dcf4_1    conda-forge
@@ -283,7 +276,7 @@ prompt-toolkit            3.0.24             pyha770c72_0    conda-forge
 protobuf                  3.19.1           py39he80948d_1    conda-forge
 psutil                    5.8.0            py39h3811e60_2    conda-forge
 ptyprocess                0.7.0              pyhd3deb0d_0    conda-forge
-pyarrow                   6.0.1           py39hff6fa39_5_cpu    conda-forge
+pyarrow                   6.0.1           py39hff6fa39_6_cpu    conda-forge
 pybind11-abi              4                    hd8ed1ab_3    conda-forge
 pycosat                   0.6.3           py39h3811e60_1009    conda-forge
 pycparser                 2.21               pyhd8ed1ab_0    conda-forge
@@ -311,7 +304,7 @@ requests                  2.26.0             pyhd8ed1ab_1    conda-forge
 ruamel.yaml               0.17.17          py39h3811e60_1    conda-forge
 ruamel.yaml.clib          0.2.6            py39h3811e60_0    conda-forge
 ruamel_yaml               0.15.80         py39h3811e60_1006    conda-forge
-s2n                       1.3.0                h9b69904_0    conda-forge
+s2n                       1.0.10               h9b69904_0    conda-forge
 scikit-image              0.19.0           py39hde0f152_0    conda-forge
 scikit-learn              1.0.1            py39h4dfa638_3    conda-forge
 scipy                     1.7.3            py39hee8e79c_0    conda-forge
@@ -617,8 +610,8 @@ libpython2-stdlib/now 2.7.17-2ubuntu4 amd64 [installed,local]
 libpython2.7-minimal/now 2.7.18-1~20.04.1 amd64 [installed,local]
 libpython2.7-stdlib/now 2.7.18-1~20.04.1 amd64 [installed,local]
 libpython3-stdlib/now 3.8.2-0ubuntu2 amd64 [installed,local]
-libpython3.8-minimal/now 3.8.10-0ubuntu1~20.04.1 amd64 [installed,local]
-libpython3.8-stdlib/now 3.8.10-0ubuntu1~20.04.1 amd64 [installed,local]
+libpython3.8-minimal/now 3.8.10-0ubuntu1~20.04.2 amd64 [installed,local]
+libpython3.8-stdlib/now 3.8.10-0ubuntu1~20.04.2 amd64 [installed,local]
 libraw1394-11/now 2.1.2-1 amd64 [installed,local]
 libreadline8/now 8.0-4 amd64 [installed,local]
 librevenge-0.0-0/now 0.0.4-6ubuntu5 amd64 [installed,local]
@@ -631,7 +624,7 @@ libsamplerate0/now 0.1.9-2 amd64 [installed,local]
 libsasl2-2/now 2.1.27+dfsg-2 amd64 [installed,local]
 libsasl2-modules-db/now 2.1.27+dfsg-2 amd64 [installed,local]
 libsdl2-2.0-0/now 2.0.10+dfsg1-3 amd64 [installed,local]
-libseccomp2/now 2.5.1-1ubuntu1~20.04.1 amd64 [installed,local]
+libseccomp2/now 2.5.1-1ubuntu1~20.04.2 amd64 [installed,local]
 libselinux1/now 3.0-1build2 amd64 [installed,local]
 libsemanage-common/now 3.0-1build2 all [installed,local]
 libsemanage1/now 3.0-1build2 amd64 [installed,local]
@@ -760,7 +753,7 @@ ncurses-bin/now 6.2-0ubuntu2 amd64 [installed,local]
 netcat-openbsd/now 1.206-1ubuntu1 amd64 [installed,local]
 netcat/now 1.206-1ubuntu1 all [installed,local]
 ocl-icd-libopencl1/now 2.2.11-1ubuntu1 amd64 [installed,local]
-openjdk-11-jre-headless/now 11.0.11+9-0ubuntu2~20.04 amd64 [installed,local]
+openjdk-11-jre-headless/now 11.0.13+8-0ubuntu1~20.04 amd64 [installed,local]
 openssh-client/now 1:8.2p1-4ubuntu0.3 amd64 [installed,local]
 openssl/now 1.1.1f-1ubuntu2.10 amd64 [installed,local]
 passwd/now 1:4.8.1-1ubuntu5.20.04.1 amd64 [installed,local]
@@ -776,8 +769,8 @@ python2.7-minimal/now 2.7.18-1~20.04.1 amd64 [installed,local]
 python2.7/now 2.7.18-1~20.04.1 amd64 [installed,local]
 python2/now 2.7.17-2ubuntu4 amd64 [installed,local]
 python3-minimal/now 3.8.2-0ubuntu2 amd64 [installed,local]
-python3.8-minimal/now 3.8.10-0ubuntu1~20.04.1 amd64 [installed,local]
-python3.8/now 3.8.10-0ubuntu1~20.04.1 amd64 [installed,local]
+python3.8-minimal/now 3.8.10-0ubuntu1~20.04.2 amd64 [installed,local]
+python3.8/now 3.8.10-0ubuntu1~20.04.2 amd64 [installed,local]
 python3/now 3.8.2-0ubuntu2 amd64 [installed,local]
 readline-common/now 8.0-4 all [installed,local]
 run-one/now 1.17-0ubuntu1 all [installed,local]
@@ -839,7 +832,7 @@ Welcome to
    /___/ .__/\_,_/_/ /_/\_\   version 3.2.0
       /_/
                         
-Using Scala version 2.12.15, OpenJDK 64-Bit Server VM, 11.0.11
+Using Scala version 2.12.15, OpenJDK 64-Bit Server VM, 11.0.13
 Branch HEAD
 Compiled by user ubuntu on 2021-10-06T12:46:30Z
 Revision 5d45a415f3a29898d92380380cfd82bfc7f579ea

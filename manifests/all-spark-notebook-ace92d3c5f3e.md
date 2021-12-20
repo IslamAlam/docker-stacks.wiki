@@ -2,9 +2,9 @@
 
 ## Build Info
 
-* Build datetime: 2021-12-16T12:40:20Z
+* Build datetime: 2021-12-20T05:07:23Z
 * Docker image: jupyter/all-spark-notebook:ace92d3c5f3e
-* Docker image size: 4.32GB
+* Docker image size: 4.33GB
 * Git commit SHA: [ace92d3c5f3e619b4d9c33add1d745ba324ae72c](https://github.com/jupyter/docker-stacks/commit/ace92d3c5f3e619b4d9c33add1d745ba324ae72c)
 * Git commit message:
 ```
@@ -188,7 +188,7 @@ imageio                   2.13.3             pyh239f2a4_0    conda-forge
 importlib-metadata        4.8.2            py39hf3d152e_0    conda-forge
 importlib_resources       5.4.0              pyhd8ed1ab_0    conda-forge
 ipykernel                 6.6.0            py39hef51801_0    conda-forge
-ipympl                    0.8.2              pyhd8ed1ab_0    conda-forge
+ipympl                    0.8.4              pyhd8ed1ab_0    conda-forge
 ipyparallel               8.0.0              pyhd8ed1ab_1    conda-forge
 ipython                   7.30.1           py39hf3d152e_0    conda-forge
 ipython_genutils          0.2.0                      py_1    conda-forge
@@ -199,7 +199,7 @@ jinja2                    3.0.3              pyhd8ed1ab_0    conda-forge
 joblib                    1.1.0              pyhd8ed1ab_0    conda-forge
 jpeg                      9d                   h36c2ea0_0    conda-forge
 json5                     0.9.5              pyh9f0ad1d_0    conda-forge
-jsonschema                4.2.1              pyhd8ed1ab_1    conda-forge
+jsonschema                4.3.0              pyhd8ed1ab_0    conda-forge
 jupyter_client            7.1.0              pyhd8ed1ab_0    conda-forge
 jupyter_core              4.9.1            py39hf3d152e_1    conda-forge
 jupyter_server            1.13.1             pyhd8ed1ab_0    conda-forge
@@ -374,7 +374,7 @@ r-forge                   0.2.0             r41hc72bb7e_3    conda-forge
 r-generics                0.1.1             r41hc72bb7e_0    conda-forge
 r-ggplot2                 3.3.5             r41hc72bb7e_0    conda-forge
 r-globals                 0.14.0            r41hc72bb7e_0    conda-forge
-r-glue                    1.5.1             r41hcfec24a_0    conda-forge
+r-glue                    1.6.0             r41hcfec24a_0    conda-forge
 r-gtable                  0.3.0             r41hc72bb7e_3    conda-forge
 r-htmltools               0.5.2             r41h03ef668_0    conda-forge
 r-htmlwidgets             1.5.4             r41hc72bb7e_0    conda-forge
@@ -393,7 +393,7 @@ r-mgcv                    1.8_38            r41he454529_0    conda-forge
 r-mime                    0.12              r41hcfec24a_0    conda-forge
 r-munsell                 0.5.0           r41hc72bb7e_1003    conda-forge
 r-nlme                    3.1_153           r41h859d828_0    conda-forge
-r-openssl                 1.4.5             r41he36bf35_1    conda-forge
+r-openssl                 1.4.6             r41he36bf35_0    conda-forge
 r-pbdzmq                  0.3_6             r41h42bf92c_0    conda-forge
 r-pillar                  1.6.4             r41hc72bb7e_0    conda-forge
 r-pkgconfig               2.0.3             r41hc72bb7e_1    conda-forge
@@ -791,8 +791,8 @@ libpython2-stdlib/now 2.7.17-2ubuntu4 amd64 [installed,local]
 libpython2.7-minimal/now 2.7.18-1~20.04.1 amd64 [installed,local]
 libpython2.7-stdlib/now 2.7.18-1~20.04.1 amd64 [installed,local]
 libpython3-stdlib/now 3.8.2-0ubuntu2 amd64 [installed,local]
-libpython3.8-minimal/now 3.8.10-0ubuntu1~20.04.1 amd64 [installed,local]
-libpython3.8-stdlib/now 3.8.10-0ubuntu1~20.04.1 amd64 [installed,local]
+libpython3.8-minimal/now 3.8.10-0ubuntu1~20.04.2 amd64 [installed,local]
+libpython3.8-stdlib/now 3.8.10-0ubuntu1~20.04.2 amd64 [installed,local]
 libquadmath0/now 10.3.0-1ubuntu1~20.04 amd64 [installed,local]
 libraw1394-11/now 2.1.2-1 amd64 [installed,local]
 libreadline8/now 8.0-4 amd64 [installed,local]
@@ -806,7 +806,7 @@ libsamplerate0/now 0.1.9-2 amd64 [installed,local]
 libsasl2-2/now 2.1.27+dfsg-2 amd64 [installed,local]
 libsasl2-modules-db/now 2.1.27+dfsg-2 amd64 [installed,local]
 libsdl2-2.0-0/now 2.0.10+dfsg1-3 amd64 [installed,local]
-libseccomp2/now 2.5.1-1ubuntu1~20.04.1 amd64 [installed,local]
+libseccomp2/now 2.5.1-1ubuntu1~20.04.2 amd64 [installed,local]
 libselinux1/now 3.0-1build2 amd64 [installed,local]
 libsemanage-common/now 3.0-1build2 all [installed,local]
 libsemanage1/now 3.0-1build2 amd64 [installed,local]
@@ -954,8 +954,8 @@ python2.7-minimal/now 2.7.18-1~20.04.1 amd64 [installed,local]
 python2.7/now 2.7.18-1~20.04.1 amd64 [installed,local]
 python2/now 2.7.17-2ubuntu4 amd64 [installed,local]
 python3-minimal/now 3.8.2-0ubuntu2 amd64 [installed,local]
-python3.8-minimal/now 3.8.10-0ubuntu1~20.04.1 amd64 [installed,local]
-python3.8/now 3.8.10-0ubuntu1~20.04.1 amd64 [installed,local]
+python3.8-minimal/now 3.8.10-0ubuntu1~20.04.2 amd64 [installed,local]
+python3.8/now 3.8.10-0ubuntu1~20.04.2 amd64 [installed,local]
 python3/now 3.8.2-0ubuntu2 amd64 [installed,local]
 readline-common/now 8.0-4 all [installed,local]
 run-one/now 1.17-0ubuntu1 all [installed,local]
@@ -1074,7 +1074,7 @@ forge        "forge"        "0.2.0"
 generics     "generics"     "0.1.1"   
 ggplot2      "ggplot2"      "3.3.5"   
 globals      "globals"      "0.14.0"  
-glue         "glue"         "1.5.1"   
+glue         "glue"         "1.6.0"   
 graphics     "graphics"     "4.1.2"   
 grDevices    "grDevices"    "4.1.2"   
 grid         "grid"         "4.1.2"   
@@ -1097,7 +1097,7 @@ mgcv         "mgcv"         "1.8-38"
 mime         "mime"         "0.12"    
 munsell      "munsell"      "0.5.0"   
 nlme         "nlme"         "3.1-153" 
-openssl      "openssl"      "1.4.5"   
+openssl      "openssl"      "1.4.6"   
 parallel     "parallel"     "4.1.2"   
 pbdZMQ       "pbdZMQ"       "0.3-6"   
 pillar       "pillar"       "1.6.4"   

@@ -2,9 +2,9 @@
 
 ## Build Info
 
-* Build datetime: 2021-12-16T12:39:28Z
+* Build datetime: 2021-12-20T05:06:32Z
 * Docker image: jupyter/scipy-notebook:ace92d3c5f3e
-* Docker image size: 2.71GB
+* Docker image size: 2.6GB
 * Git commit SHA: [ace92d3c5f3e619b4d9c33add1d745ba324ae72c](https://github.com/jupyter/docker-stacks/commit/ace92d3c5f3e619b4d9c33add1d745ba324ae72c)
 * Git commit message:
 ```
@@ -118,7 +118,7 @@ conda-package-handling    1.7.3            py39h3811e60_1    conda-forge
 configurable-http-proxy   4.5.0           node17_h7e777a6_2    conda-forge
 cryptography              36.0.0           py39h95dcef6_0    conda-forge
 cycler                    0.11.0             pyhd8ed1ab_0    conda-forge
-cython                    0.29.25          py39he80948d_0    conda-forge
+cython                    0.29.26          py39he80948d_0    conda-forge
 cytoolz                   0.11.2           py39h3811e60_1    conda-forge
 dask                      2021.12.0          pyhd8ed1ab_0    conda-forge
 dask-core                 2021.12.0          pyhd8ed1ab_0    conda-forge
@@ -128,7 +128,7 @@ defusedxml                0.7.1              pyhd8ed1ab_0    conda-forge
 dill                      0.3.4              pyhd8ed1ab_0    conda-forge
 distributed               2021.12.0        py39hf3d152e_0    conda-forge
 entrypoints               0.3             pyhd8ed1ab_1003    conda-forge
-fonttools                 4.28.3           py39h3811e60_0    conda-forge
+fonttools                 4.28.5           py39h3811e60_0    conda-forge
 freetype                  2.10.4               h0708190_1    conda-forge
 fsspec                    2021.11.1          pyhd8ed1ab_0    conda-forge
 giflib                    5.2.1                h36c2ea0_2    conda-forge
@@ -155,7 +155,7 @@ jinja2                    3.0.3              pyhd8ed1ab_0    conda-forge
 joblib                    1.1.0              pyhd8ed1ab_0    conda-forge
 jpeg                      9d                   h36c2ea0_0    conda-forge
 json5                     0.9.5              pyh9f0ad1d_0    conda-forge
-jsonschema                4.2.1              pyhd8ed1ab_1    conda-forge
+jsonschema                4.3.0              pyhd8ed1ab_0    conda-forge
 jupyter_client            7.1.0              pyhd8ed1ab_0    conda-forge
 jupyter_core              4.9.1            py39hf3d152e_1    conda-forge
 jupyter_server            1.13.1             pyhd8ed1ab_0    conda-forge
@@ -286,7 +286,7 @@ requests                  2.26.0             pyhd8ed1ab_1    conda-forge
 ruamel.yaml               0.17.17          py39h3811e60_1    conda-forge
 ruamel.yaml.clib          0.2.6            py39h3811e60_0    conda-forge
 ruamel_yaml               0.15.80         py39h3811e60_1006    conda-forge
-scikit-image              0.19.0           py39hde0f152_0    conda-forge
+scikit-image              0.19.1           py39hde0f152_0    conda-forge
 scikit-learn              1.0.1            py39h4dfa638_3    conda-forge
 scipy                     1.7.3            py39hee8e79c_0    conda-forge
 seaborn                   0.11.2               hd8ed1ab_0    conda-forge
@@ -588,8 +588,8 @@ libpython2-stdlib/now 2.7.17-2ubuntu4 amd64 [installed,local]
 libpython2.7-minimal/now 2.7.18-1~20.04.1 amd64 [installed,local]
 libpython2.7-stdlib/now 2.7.18-1~20.04.1 amd64 [installed,local]
 libpython3-stdlib/now 3.8.2-0ubuntu2 amd64 [installed,local]
-libpython3.8-minimal/now 3.8.10-0ubuntu1~20.04.1 amd64 [installed,local]
-libpython3.8-stdlib/now 3.8.10-0ubuntu1~20.04.1 amd64 [installed,local]
+libpython3.8-minimal/now 3.8.10-0ubuntu1~20.04.2 amd64 [installed,local]
+libpython3.8-stdlib/now 3.8.10-0ubuntu1~20.04.2 amd64 [installed,local]
 libraw1394-11/now 2.1.2-1 amd64 [installed,local]
 libreadline8/now 8.0-4 amd64 [installed,local]
 librevenge-0.0-0/now 0.0.4-6ubuntu5 amd64 [installed,local]
@@ -602,7 +602,7 @@ libsamplerate0/now 0.1.9-2 amd64 [installed,local]
 libsasl2-2/now 2.1.27+dfsg-2 amd64 [installed,local]
 libsasl2-modules-db/now 2.1.27+dfsg-2 amd64 [installed,local]
 libsdl2-2.0-0/now 2.0.10+dfsg1-3 amd64 [installed,local]
-libseccomp2/now 2.5.1-1ubuntu1~20.04.1 amd64 [installed,local]
+libseccomp2/now 2.5.1-1ubuntu1~20.04.2 amd64 [installed,local]
 libselinux1/now 3.0-1build2 amd64 [installed,local]
 libsemanage-common/now 3.0-1build2 all [installed,local]
 libsemanage1/now 3.0-1build2 amd64 [installed,local]
@@ -746,8 +746,8 @@ python2.7-minimal/now 2.7.18-1~20.04.1 amd64 [installed,local]
 python2.7/now 2.7.18-1~20.04.1 amd64 [installed,local]
 python2/now 2.7.17-2ubuntu4 amd64 [installed,local]
 python3-minimal/now 3.8.2-0ubuntu2 amd64 [installed,local]
-python3.8-minimal/now 3.8.10-0ubuntu1~20.04.1 amd64 [installed,local]
-python3.8/now 3.8.10-0ubuntu1~20.04.1 amd64 [installed,local]
+python3.8-minimal/now 3.8.10-0ubuntu1~20.04.2 amd64 [installed,local]
+python3.8/now 3.8.10-0ubuntu1~20.04.2 amd64 [installed,local]
 python3/now 3.8.2-0ubuntu2 amd64 [installed,local]
 readline-common/now 8.0-4 all [installed,local]
 run-one/now 1.17-0ubuntu1 all [installed,local]
