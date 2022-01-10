@@ -2,9 +2,9 @@
 
 ## Build Info
 
-* Build datetime: 2022-01-09T22:25:55Z
+* Build datetime: 2022-01-10T05:11:32Z
 * Docker image: jupyter/pyspark-notebook:cfc62597b072
-* Docker image size: 3.4GB
+* Docker image size: 3.41GB
 * Git commit SHA: [cfc62597b072ed7fbf92870d00704363e0653779](https://github.com/jupyter/docker-stacks/commit/cfc62597b072ed7fbf92870d00704363e0653779)
 * Git commit message:
 ```
@@ -145,7 +145,7 @@ gflags                    2.2.2             he1b5a44_1004    conda-forge
 giflib                    5.2.1                h36c2ea0_2    conda-forge
 glog                      0.5.0                h48cff8f_0    conda-forge
 gmp                       6.2.1                h58526e2_0    conda-forge
-gmpy2                     2.1.0rc1         py39h78fa15d_0    conda-forge
+gmpy2                     2.1.2            py39h78fa15d_0    conda-forge
 greenlet                  1.1.2            py39he80948d_1    conda-forge
 grpc-cpp                  1.42.0               ha1441d3_1    conda-forge
 h5py                      3.6.0           nompi_py39h7e08c79_100    conda-forge
@@ -348,7 +348,7 @@ yaml-cpp                  0.6.3                he1b5a44_4    conda-forge
 zeromq                    4.3.4                h9c3ff4c_1    conda-forge
 zfp                       0.5.5                h9c3ff4c_8    conda-forge
 zict                      2.0.0                      py_0    conda-forge
-zipp                      3.6.0              pyhd8ed1ab_0    conda-forge
+zipp                      3.7.0              pyhd8ed1ab_0    conda-forge
 zlib                      1.2.11            h36c2ea0_1013    conda-forge
 zstd                      1.5.1                ha95c52a_0    conda-forge
 ```

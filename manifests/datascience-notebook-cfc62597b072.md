@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2022-01-09T22:25:41Z
+* Build datetime: 2022-01-10T05:11:14Z
 * Docker image: jupyter/datascience-notebook:cfc62597b072
 * Docker image size: 4.22GB
 * Git commit SHA: [cfc62597b072ed7fbf92870d00704363e0653779](https://github.com/jupyter/docker-stacks/commit/cfc62597b072ed7fbf92870d00704363e0653779)
@@ -603,7 +603,7 @@ yaml-cpp                  0.6.3                he1b5a44_4    conda-forge
 zeromq                    4.3.4                h9c3ff4c_1    conda-forge
 zfp                       0.5.5                h9c3ff4c_8    conda-forge
 zict                      2.0.0                      py_0    conda-forge
-zipp                      3.6.0              pyhd8ed1ab_0    conda-forge
+zipp                      3.7.0              pyhd8ed1ab_0    conda-forge
 zlib                      1.2.11            h36c2ea0_1013    conda-forge
 zstd                      1.5.1                ha95c52a_0    conda-forge
 ```
@@ -1359,7 +1359,7 @@ Julia Version 1.7.1
 Commit ac5cc99908 (2021-12-22 19:35 UTC)
 Platform Info:
   OS: Linux (x86_64-pc-linux-gnu)
-  CPU: Intel(R) Xeon(R) Platinum 8272CL CPU @ 2.60GHz
+  CPU: Intel(R) Xeon(R) Platinum 8171M CPU @ 2.60GHz
   WORD_SIZE: 64
   LIBM: libopenlibm
   LLVM: libLLVM-12.0.1 (ORCJIT, skylake-avx512)

@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2022-01-09T22:25:31Z
+* Build datetime: 2022-01-10T05:11:01Z
 * Docker image: jupyter/tensorflow-notebook:cfc62597b072
 * Docker image size: 7.1GB
 * Git commit SHA: [cfc62597b072ed7fbf92870d00704363e0653779](https://github.com/jupyter/docker-stacks/commit/cfc62597b072ed7fbf92870d00704363e0653779)
@@ -370,7 +370,7 @@ yarl                      1.7.2            py39h3811e60_1    conda-forge
 zeromq                    4.3.4                h9c3ff4c_1    conda-forge
 zfp                       0.5.5                h9c3ff4c_8    conda-forge
 zict                      2.0.0                      py_0    conda-forge
-zipp                      3.6.0              pyhd8ed1ab_0    conda-forge
+zipp                      3.7.0              pyhd8ed1ab_0    conda-forge
 zlib                      1.2.11            h36c2ea0_1013    conda-forge
 zstd                      1.5.1                ha95c52a_0    conda-forge
 ```

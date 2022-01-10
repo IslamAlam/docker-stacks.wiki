@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2022-01-09T22:25:06Z
+* Build datetime: 2022-01-10T05:10:29Z
 * Docker image: jupyter/minimal-notebook:cfc62597b072
 * Docker image size: 1.38GB
 * Git commit SHA: [cfc62597b072ed7fbf92870d00704363e0653779](https://github.com/jupyter/docker-stacks/commit/cfc62597b072ed7fbf92870d00704363e0653779)
@@ -221,7 +221,7 @@ xz                        5.2.5                h516909a_1    conda-forge
 yaml                      0.2.5                h7f98852_2    conda-forge
 yaml-cpp                  0.6.3                he1b5a44_4    conda-forge
 zeromq                    4.3.4                h9c3ff4c_1    conda-forge
-zipp                      3.6.0              pyhd8ed1ab_0    conda-forge
+zipp                      3.7.0              pyhd8ed1ab_0    conda-forge
 zlib                      1.2.11            h36c2ea0_1013    conda-forge
 zstd                      1.5.1                ha95c52a_0    conda-forge
 ```
