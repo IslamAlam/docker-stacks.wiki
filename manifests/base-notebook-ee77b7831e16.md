@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2022-01-14T19:13:29Z
+* Build datetime: 2022-01-17T05:21:51Z
 * Docker image: jupyter/base-notebook:ee77b7831e16
 * Docker image size: 687MB
 * Git commit SHA: [ee77b7831e16643c3bfee11d3ad81a7ff44cf2a5](https://github.com/jupyter/docker-stacks/commit/ee77b7831e16643c3bfee11d3ad81a7ff44cf2a5)
@@ -123,9 +123,9 @@ jedi                      0.18.1           py39hf3d152e_0    conda-forge
 jinja2                    3.0.3              pyhd8ed1ab_0    conda-forge
 json5                     0.9.5              pyh9f0ad1d_0    conda-forge
 jsonschema                4.4.0              pyhd8ed1ab_0    conda-forge
-jupyter_client            7.1.0              pyhd8ed1ab_0    conda-forge
+jupyter_client            7.1.1              pyhd8ed1ab_0    conda-forge
 jupyter_core              4.9.1            py39hf3d152e_1    conda-forge
-jupyter_server            1.13.2             pyhd8ed1ab_0    conda-forge
+jupyter_server            1.13.3             pyhd8ed1ab_0    conda-forge
 jupyter_telemetry         0.1.0              pyhd8ed1ab_1    conda-forge
 jupyterhub                2.0.2                hd8ed1ab_0    conda-forge
 jupyterhub-base           2.0.2              pyhd8ed1ab_0    conda-forge
@@ -214,7 +214,7 @@ six                       1.16.0             pyh6c4a22f_0    conda-forge
 sniffio                   1.2.0            py39hf3d152e_2    conda-forge
 sqlalchemy                1.4.29           py39h3811e60_0    conda-forge
 sqlite                    3.37.0               h9cd32fc_0    conda-forge
-stack_data                0.1.3              pyhd8ed1ab_1    conda-forge
+stack_data                0.1.4              pyhd8ed1ab_0    conda-forge
 terminado                 0.12.1           py39hf3d152e_1    conda-forge
 testpath                  0.5.0              pyhd8ed1ab_0    conda-forge
 tk                        8.6.11               h27826a3_1    conda-forge
