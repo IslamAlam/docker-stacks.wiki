@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2022-01-23T11:50:40Z
+* Build datetime: 2022-01-24T05:19:17Z
 * Docker image: jupyter/scipy-notebook:013a42fff3df
 * Docker image size: 2.86GB
 * Git commit SHA: [013a42fff3dfa10541c57287a03ebcab20bd0ec9](https://github.com/jupyter/docker-stacks/commit/013a42fff3dfa10541c57287a03ebcab20bd0ec9)
@@ -162,9 +162,9 @@ joblib                    1.1.0              pyhd8ed1ab_0    conda-forge
 jpeg                      9d                   h36c2ea0_0    conda-forge
 json5                     0.9.5              pyh9f0ad1d_0    conda-forge
 jsonschema                4.4.0              pyhd8ed1ab_0    conda-forge
-jupyter_client            7.1.1              pyhd8ed1ab_0    conda-forge
+jupyter_client            7.1.2              pyhd8ed1ab_0    conda-forge
 jupyter_core              4.9.1            py39hf3d152e_1    conda-forge
-jupyter_server            1.13.3             pyhd8ed1ab_0    conda-forge
+jupyter_server            1.13.4             pyhd8ed1ab_0    conda-forge
 jupyter_telemetry         0.1.0              pyhd8ed1ab_1    conda-forge
 jupyterhub                2.1.0                hd8ed1ab_0    conda-forge
 jupyterhub-base           2.1.0              pyhd8ed1ab_0    conda-forge
@@ -269,7 +269,7 @@ prompt-toolkit            3.0.24             pyha770c72_0    conda-forge
 protobuf                  3.19.3           py39he80948d_0    conda-forge
 psutil                    5.9.0            py39h3811e60_0    conda-forge
 ptyprocess                0.7.0              pyhd3deb0d_0    conda-forge
-pure_eval                 0.2.1              pyhd8ed1ab_1    conda-forge
+pure_eval                 0.2.2              pyhd8ed1ab_0    conda-forge
 pybind11-abi              4                    hd8ed1ab_3    conda-forge
 pycosat                   0.6.3           py39h3811e60_1009    conda-forge
 pycparser                 2.21               pyhd8ed1ab_0    conda-forge

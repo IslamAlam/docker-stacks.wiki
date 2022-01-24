@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2022-01-23T11:50:51Z
+* Build datetime: 2022-01-24T05:19:29Z
 * Docker image: jupyter/tensorflow-notebook:013a42fff3df
 * Docker image size: 7.4GB
 * Git commit SHA: [013a42fff3dfa10541c57287a03ebcab20bd0ec9](https://github.com/jupyter/docker-stacks/commit/013a42fff3dfa10541c57287a03ebcab20bd0ec9)
@@ -179,9 +179,9 @@ joblib                    1.1.0              pyhd8ed1ab_0    conda-forge
 jpeg                      9d                   h36c2ea0_0    conda-forge
 json5                     0.9.5              pyh9f0ad1d_0    conda-forge
 jsonschema                4.4.0              pyhd8ed1ab_0    conda-forge
-jupyter_client            7.1.1              pyhd8ed1ab_0    conda-forge
+jupyter_client            7.1.2              pyhd8ed1ab_0    conda-forge
 jupyter_core              4.9.1            py39hf3d152e_1    conda-forge
-jupyter_server            1.13.3             pyhd8ed1ab_0    conda-forge
+jupyter_server            1.13.4             pyhd8ed1ab_0    conda-forge
 jupyter_telemetry         0.1.0              pyhd8ed1ab_1    conda-forge
 jupyterhub                2.1.0                hd8ed1ab_0    conda-forge
 jupyterhub-base           2.1.0              pyhd8ed1ab_0    conda-forge
@@ -250,7 +250,7 @@ mpc                       1.2.1                h9f54685_0    conda-forge
 mpfr                      4.1.0                h9202a9a_1    conda-forge
 mpmath                    1.2.1              pyhd8ed1ab_0    conda-forge
 msgpack-python            1.0.3            py39h1a9c180_0    conda-forge
-multidict                 5.2.0            py39h3811e60_1    conda-forge
+multidict                 6.0.1            py39h3811e60_0    conda-forge
 munkres                   1.1.4              pyh9f0ad1d_0    conda-forge
 mypy_extensions           0.4.3            py39hf3d152e_4    conda-forge
 nbclassic                 0.3.5              pyhd8ed1ab_0    conda-forge
@@ -292,7 +292,7 @@ prompt-toolkit            3.0.24             pyha770c72_0    conda-forge
 protobuf                  3.18.1           py39he80948d_0    conda-forge
 psutil                    5.9.0            py39h3811e60_0    conda-forge
 ptyprocess                0.7.0              pyhd3deb0d_0    conda-forge
-pure_eval                 0.2.1              pyhd8ed1ab_1    conda-forge
+pure_eval                 0.2.2              pyhd8ed1ab_0    conda-forge
 pyasn1                    0.4.8                      py_0    conda-forge
 pyasn1-modules            0.2.7                      py_0    conda-forge
 pybind11-abi              4                    hd8ed1ab_3    conda-forge

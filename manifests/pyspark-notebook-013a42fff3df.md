@@ -2,9 +2,9 @@
 
 ## Build Info
 
-* Build datetime: 2022-01-23T11:51:21Z
+* Build datetime: 2022-01-24T05:19:59Z
 * Docker image: jupyter/pyspark-notebook:013a42fff3df
-* Docker image size: 3.46GB
+* Docker image size: 3.59GB
 * Git commit SHA: [013a42fff3dfa10541c57287a03ebcab20bd0ec9](https://github.com/jupyter/docker-stacks/commit/013a42fff3dfa10541c57287a03ebcab20bd0ec9)
 * Git commit message:
 ```
@@ -82,7 +82,7 @@ altair                    4.2.0              pyhd8ed1ab_1    conda-forge
 anyio                     3.5.0            py39hf3d152e_0    conda-forge
 argon2-cffi               21.3.0             pyhd8ed1ab_0    conda-forge
 argon2-cffi-bindings      21.2.0           py39h3811e60_1    conda-forge
-arrow-cpp                 6.0.1           py39h01fd06f_7_cpu    conda-forge
+arrow-cpp                 6.0.1           py39h01fd06f_8_cpu    conda-forge
 asttokens                 2.0.5              pyhd8ed1ab_0    conda-forge
 async_generator           1.10                       py_0    conda-forge
 attrs                     21.4.0             pyhd8ed1ab_0    conda-forge
@@ -173,9 +173,9 @@ joblib                    1.1.0              pyhd8ed1ab_0    conda-forge
 jpeg                      9d                   h36c2ea0_0    conda-forge
 json5                     0.9.5              pyh9f0ad1d_0    conda-forge
 jsonschema                4.4.0              pyhd8ed1ab_0    conda-forge
-jupyter_client            7.1.1              pyhd8ed1ab_0    conda-forge
+jupyter_client            7.1.2              pyhd8ed1ab_0    conda-forge
 jupyter_core              4.9.1            py39hf3d152e_1    conda-forge
-jupyter_server            1.13.3             pyhd8ed1ab_0    conda-forge
+jupyter_server            1.13.4             pyhd8ed1ab_0    conda-forge
 jupyter_telemetry         0.1.0              pyhd8ed1ab_1    conda-forge
 jupyterhub                2.1.0                hd8ed1ab_0    conda-forge
 jupyterhub-base           2.1.0              pyhd8ed1ab_0    conda-forge
@@ -267,7 +267,7 @@ openssl                   1.1.1l               h7f98852_0    conda-forge
 orc                       1.7.2                h1be678f_0    conda-forge
 packaging                 21.3               pyhd8ed1ab_0    conda-forge
 pamela                    1.0.0                      py_0    conda-forge
-pandas                    1.3.5            py39hde0f152_0    conda-forge
+pandas                    1.4.0            py39hde0f152_0    conda-forge
 pandoc                    2.17.0.1             h7f98852_0    conda-forge
 pandocfilters             1.5.0              pyhd8ed1ab_0    conda-forge
 parquet-cpp               1.5.1                         2    conda-forge
@@ -285,8 +285,8 @@ prompt-toolkit            3.0.24             pyha770c72_0    conda-forge
 protobuf                  3.19.3           py39he80948d_0    conda-forge
 psutil                    5.9.0            py39h3811e60_0    conda-forge
 ptyprocess                0.7.0              pyhd3deb0d_0    conda-forge
-pure_eval                 0.2.1              pyhd8ed1ab_1    conda-forge
-pyarrow                   6.0.1           py39hff6fa39_7_cpu    conda-forge
+pure_eval                 0.2.2              pyhd8ed1ab_0    conda-forge
+pyarrow                   6.0.1           py39hff6fa39_8_cpu    conda-forge
 pybind11-abi              4                    hd8ed1ab_3    conda-forge
 pycosat                   0.6.3           py39h3811e60_1009    conda-forge
 pycparser                 2.21               pyhd8ed1ab_0    conda-forge
