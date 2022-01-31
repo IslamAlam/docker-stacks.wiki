@@ -2,9 +2,9 @@
 
 ## Build Info
 
-* Build datetime: 2022-01-30T03:02:15Z
+* Build datetime: 2022-01-31T04:50:41Z
 * Docker image: jupyter/base-notebook:cf5a7ab55638
-* Docker image size: 805MB
+* Docker image size: 808MB
 * Git commit SHA: [cf5a7ab55638d7efcb074302e8cb74bded330b3a](https://github.com/jupyter/docker-stacks/commit/cf5a7ab55638d7efcb074302e8cb74bded330b3a)
 * Git commit message:
 ```
@@ -168,7 +168,7 @@ ncurses                   6.2                  h58526e2_4    conda-forge
 nest-asyncio              1.5.4              pyhd8ed1ab_0    conda-forge
 nodejs                    17.4.0               h8ca31f7_0    conda-forge
 notebook                  6.4.8              pyha770c72_0    conda-forge
-oauthlib                  3.1.1              pyhd8ed1ab_0    conda-forge
+oauthlib                  3.2.0              pyhd8ed1ab_0    conda-forge
 openssl                   1.1.1l               h7f98852_0    conda-forge
 packaging                 21.3               pyhd8ed1ab_0    conda-forge
 pamela                    1.0.0                      py_0    conda-forge
@@ -178,7 +178,7 @@ parso                     0.8.3              pyhd8ed1ab_0    conda-forge
 pathspec                  0.9.0              pyhd8ed1ab_0    conda-forge
 pexpect                   4.8.0              pyh9f0ad1d_2    conda-forge
 pickleshare               0.7.5                   py_1003    conda-forge
-pip                       21.3.1             pyhd8ed1ab_0    conda-forge
+pip                       22.0.1             pyhd8ed1ab_0    conda-forge
 platformdirs              2.3.0              pyhd8ed1ab_0    conda-forge
 prometheus_client         0.13.1             pyhd8ed1ab_0    conda-forge
 prompt-toolkit            3.0.26             pyha770c72_0    conda-forge
