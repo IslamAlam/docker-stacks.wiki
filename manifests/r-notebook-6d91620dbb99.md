@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2022-02-22T03:36:40Z
+* Build datetime: 2022-02-22T12:06:15Z
 * Docker image: jupyter/r-notebook:6d91620dbb99
 * Docker image size: 2.62GB
 * Git commit SHA: [6d91620dbb991a4f037f7978a210f3e06d2a8b2c](https://github.com/jupyter/docker-stacks/commit/6d91620dbb991a4f037f7978a210f3e06d2a8b2c)
@@ -270,7 +270,7 @@ r-caret                   6.0_90            r41hcfec24a_0    conda-forge
 r-cellranger              1.1.0           r41hc72bb7e_1004    conda-forge
 r-class                   7.3_20            r41hcfec24a_0    conda-forge
 r-cli                     3.2.0             r41h03ef668_0    conda-forge
-r-clipr                   0.7.1             r41hc72bb7e_0    conda-forge
+r-clipr                   0.8.0             r41hc72bb7e_0    conda-forge
 r-codetools               0.2_18            r41hc72bb7e_0    conda-forge
 r-colorspace              2.0_3             r41h06615bd_0    conda-forge
 r-commonmark              1.7             r41hcfec24a_1002    conda-forge
@@ -928,7 +928,7 @@ caret         "caret"         "6.0-90"
 cellranger    "cellranger"    "1.1.0"     
 class         "class"         "7.3-20"    
 cli           "cli"           "3.2.0"     
-clipr         "clipr"         "0.7.1"     
+clipr         "clipr"         "0.8.0"     
 codetools     "codetools"     "0.2-18"    
 colorspace    "colorspace"    "2.0-3"     
 commonmark    "commonmark"    "1.7"       
