@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2022-03-07T01:13:59Z
+* Build datetime: 2022-03-07T05:07:44Z
 * Docker image: jupyter/scipy-notebook:fd4f082df81c
 * Docker image size: 3.04GB
 * Git commit SHA: [fd4f082df81cec8862757894c11951b57b97feaa](https://github.com/jupyter/docker-stacks/commit/fd4f082df81cec8862757894c11951b57b97feaa)
@@ -116,7 +116,7 @@ charset-normalizer        2.0.12             pyhd8ed1ab_0    conda-forge
 click                     8.0.4            py39hf3d152e_0    conda-forge
 cloudpickle               2.0.0              pyhd8ed1ab_0    conda-forge
 colorama                  0.4.4              pyh9f0ad1d_0    conda-forge
-conda                     4.11.0           py39hf3d152e_0    conda-forge
+conda                     4.11.0           py39hf3d152e_1    conda-forge
 conda-package-handling    1.7.3            py39h3811e60_1    conda-forge
 configurable-http-proxy   4.5.1           node17_h7e777a6_1    conda-forge
 cryptography              36.0.1           py39h95dcef6_0    conda-forge
@@ -226,7 +226,7 @@ lz4-c                     1.9.3                h9c3ff4c_1    conda-forge
 lzo                       2.10              h516909a_1000    conda-forge
 mako                      1.1.6              pyhd8ed1ab_0    conda-forge
 mamba                     0.22.1           py39hfa8f2c8_0    conda-forge
-markupsafe                2.1.0            py39hb9d737c_0    conda-forge
+markupsafe                2.1.0            py39hb9d737c_1    conda-forge
 matplotlib-base           3.5.1            py39h2fa2bec_0    conda-forge
 matplotlib-inline         0.1.3              pyhd8ed1ab_0    conda-forge
 mistune                   0.8.4           py39h3811e60_1005    conda-forge
@@ -235,8 +235,8 @@ mpfr                      4.1.0                h9202a9a_1    conda-forge
 mpmath                    1.2.1              pyhd8ed1ab_0    conda-forge
 msgpack-python            1.0.3            py39h1a9c180_0    conda-forge
 munkres                   1.1.4              pyh9f0ad1d_0    conda-forge
-nbclassic                 0.3.5              pyhd8ed1ab_0    conda-forge
-nbclient                  0.5.11             pyhd8ed1ab_0    conda-forge
+nbclassic                 0.3.6              pyhd8ed1ab_0    conda-forge
+nbclient                  0.5.12             pyhd8ed1ab_0    conda-forge
 nbconvert                 6.4.2            py39hf3d152e_0    conda-forge
 nbformat                  5.1.3              pyhd8ed1ab_0    conda-forge
 ncurses                   6.3                  h9c3ff4c_0    conda-forge
@@ -245,6 +245,7 @@ networkx                  2.7.1              pyhd8ed1ab_0    conda-forge
 nodejs                    17.4.0               h8ca31f7_0    conda-forge
 nomkl                     1.0                  h5ca1d4c_0    conda-forge
 notebook                  6.4.8              pyha770c72_0    conda-forge
+notebook-shim             0.1.0              pyhd8ed1ab_0    conda-forge
 numba                     0.55.1           py39h56b8d98_0    conda-forge
 numexpr                   2.8.0           py39hbd72853_101    conda-forge
 numpy                     1.21.5           py39haac66dc_0    conda-forge

@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2022-03-07T01:13:34Z
+* Build datetime: 2022-03-07T05:07:15Z
 * Docker image: jupyter/base-notebook:fd4f082df81c
 * Docker image size: 805MB
 * Git commit SHA: [fd4f082df81cec8862757894c11951b57b97feaa](https://github.com/jupyter/docker-stacks/commit/fd4f082df81cec8862757894c11951b57b97feaa)
@@ -210,7 +210,7 @@ send2trash                1.8.0              pyhd8ed1ab_0    conda-forge
 setuptools                60.9.3           py39hf3d152e_0    conda-forge
 six                       1.16.0             pyh6c4a22f_0    conda-forge
 sniffio                   1.2.0            py39hf3d152e_2    conda-forge
-sqlalchemy                1.4.31           py39h3811e60_0    conda-forge
+sqlalchemy                1.4.32           py39hb9d737c_0    conda-forge
 sqlite                    3.37.0               h9cd32fc_0    conda-forge
 stack_data                0.2.0              pyhd8ed1ab_0    conda-forge
 terminado                 0.13.2           py39hf3d152e_0    conda-forge
