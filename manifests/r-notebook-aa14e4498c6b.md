@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2022-03-18T22:49:42Z
+* Build datetime: 2022-03-20T02:43:17Z
 * Docker image: jupyter/r-notebook:aa14e4498c6b
 * Docker image size: 2.63GB
 * Git commit SHA: [aa14e4498c6b1a1ea9d7de11d81c360214befd71](https://github.com/jupyter/docker-stacks/commit/aa14e4498c6b1a1ea9d7de11d81c360214befd71)
@@ -285,13 +285,13 @@ r-curl                    4.3.2             r41hcfec24a_0    conda-forge
 r-data.table              1.14.2            r41hcfec24a_0    conda-forge
 r-dbi                     1.1.2             r41hc72bb7e_0    conda-forge
 r-dbplyr                  2.1.1             r41hc72bb7e_0    conda-forge
-r-desc                    1.4.0             r41hc72bb7e_0    conda-forge
+r-desc                    1.4.1             r41hc72bb7e_0    conda-forge
 r-devtools                2.4.3             r41hc72bb7e_0    conda-forge
 r-dials                   0.1.0             r41hc72bb7e_1    conda-forge
 r-dicedesign              1.9               r41hcfec24a_0    conda-forge
 r-diffobj                 0.3.5             r41hcfec24a_0    conda-forge
 r-digest                  0.6.29            r41h03ef668_0    conda-forge
-r-dplyr                   1.0.7             r41h03ef668_0    conda-forge
+r-dplyr                   1.0.8             r41h7525677_0    conda-forge
 r-dt                      0.21              r41hc72bb7e_0    conda-forge
 r-dtplyr                  1.2.1             r41hc72bb7e_0    conda-forge
 r-e1071                   1.7_9             r41h03ef668_0    conda-forge
@@ -402,7 +402,7 @@ r-rcpparmadillo           0.10.8.1.0        r41h306847c_0    conda-forge
 r-rcurl                   1.98_1.6          r41hcfec24a_0    conda-forge
 r-readr                   2.1.2             r41h03ef668_0    conda-forge
 r-readxl                  1.3.1             r41h2713e49_4    conda-forge
-r-recipes                 0.1.17            r41hc72bb7e_0    conda-forge
+r-recipes                 0.2.0             r41hc72bb7e_0    conda-forge
 r-rematch                 1.0.1           r41hc72bb7e_1004    conda-forge
 r-rematch2                2.1.2             r41hc72bb7e_1    conda-forge
 r-remotes                 2.4.2             r41hc72bb7e_0    conda-forge
@@ -437,7 +437,7 @@ r-testthat                3.1.2             r41h03ef668_0    conda-forge
 r-tibble                  3.1.6             r41hcfec24a_0    conda-forge
 r-tidymodels              0.1.4             r41hc72bb7e_0    conda-forge
 r-tidyr                   1.2.0             r41h03ef668_0    conda-forge
-r-tidyselect              1.1.1             r41hc72bb7e_0    conda-forge
+r-tidyselect              1.1.2             r41hc72bb7e_0    conda-forge
 r-tidyverse               1.3.1             r41hc72bb7e_0    conda-forge
 r-timedate                3043.102        r41hc72bb7e_1002    conda-forge
 r-tinytex                 0.37              r41hc72bb7e_0    conda-forge
@@ -452,7 +452,7 @@ r-uuid                    1.0_4             r41h06615bd_0    conda-forge
 r-vctrs                   0.3.8             r41hcfec24a_1    conda-forge
 r-viridislite             0.4.0             r41hc72bb7e_0    conda-forge
 r-vroom                   1.5.7             r41h03ef668_0    conda-forge
-r-waldo                   0.3.1             r41hc72bb7e_0    conda-forge
+r-waldo                   0.4.0             r41hc72bb7e_0    conda-forge
 r-warp                    0.2.0             r41hcfec24a_1    conda-forge
 r-whisker                 0.4               r41hc72bb7e_1    conda-forge
 r-withr                   2.5.0             r41hc72bb7e_0    conda-forge
@@ -943,13 +943,13 @@ data.table    "data.table"    "1.14.2"
 datasets      "datasets"      "4.1.2"     
 DBI           "DBI"           "1.1.2"     
 dbplyr        "dbplyr"        "2.1.1"     
-desc          "desc"          "1.4.0"     
+desc          "desc"          "1.4.1"     
 devtools      "devtools"      "2.4.3"     
 dials         "dials"         "0.1.0"     
 DiceDesign    "DiceDesign"    "1.9"       
 diffobj       "diffobj"       "0.3.5"     
 digest        "digest"        "0.6.29"    
-dplyr         "dplyr"         "1.0.7"     
+dplyr         "dplyr"         "1.0.8"     
 DT            "DT"            "0.21"      
 dtplyr        "dtplyr"        "1.2.1"     
 e1071         "e1071"         "1.7-9"     
@@ -1065,7 +1065,7 @@ RcppArmadillo "RcppArmadillo" "0.10.8.1.0"
 RCurl         "RCurl"         "1.98-1.6"  
 readr         "readr"         "2.1.2"     
 readxl        "readxl"        "1.3.1"     
-recipes       "recipes"       "0.1.17"    
+recipes       "recipes"       "0.2.0"     
 rematch       "rematch"       "1.0.1"     
 rematch2      "rematch2"      "2.1.2"     
 remotes       "remotes"       "2.4.2"     
@@ -1104,7 +1104,7 @@ testthat      "testthat"      "3.1.2"
 tibble        "tibble"        "3.1.6"     
 tidymodels    "tidymodels"    "0.1.4"     
 tidyr         "tidyr"         "1.2.0"     
-tidyselect    "tidyselect"    "1.1.1"     
+tidyselect    "tidyselect"    "1.1.2"     
 tidyverse     "tidyverse"     "1.3.1"     
 timeDate      "timeDate"      "3043.102"  
 tinytex       "tinytex"       "0.37"      
@@ -1121,7 +1121,7 @@ uuid          "uuid"          "1.0-4"
 vctrs         "vctrs"         "0.3.8"     
 viridisLite   "viridisLite"   "0.4.0"     
 vroom         "vroom"         "1.5.7"     
-waldo         "waldo"         "0.3.1"     
+waldo         "waldo"         "0.4.0"     
 warp          "warp"          "0.2.0"     
 whisker       "whisker"       "0.4"       
 withr         "withr"         "2.5.0"     

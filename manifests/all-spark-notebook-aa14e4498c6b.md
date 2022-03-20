@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2022-03-18T22:50:48Z
+* Build datetime: 2022-03-20T02:44:08Z
 * Docker image: jupyter/all-spark-notebook:aa14e4498c6b
 * Docker image size: 4.58GB
 * Git commit SHA: [aa14e4498c6b1a1ea9d7de11d81c360214befd71](https://github.com/jupyter/docker-stacks/commit/aa14e4498c6b1a1ea9d7de11d81c360214befd71)
@@ -156,7 +156,7 @@ font-ttf-ubuntu           0.83                 hab24e00_0    conda-forge
 fontconfig                2.13.96              h8e229c2_2    conda-forge
 fonts-conda-ecosystem     1                             0    conda-forge
 fonts-conda-forge         1                             0    conda-forge
-fonttools                 4.31.0           py39hb9d737c_0    conda-forge
+fonttools                 4.31.1           py39hb9d737c_0    conda-forge
 freetype                  2.10.4               h0708190_1    conda-forge
 fribidi                   1.0.10               h36c2ea0_0    conda-forge
 fsspec                    2022.2.0           pyhd8ed1ab_0    conda-forge
@@ -366,10 +366,10 @@ r-crayon                  1.5.0             r41hc72bb7e_0    conda-forge
 r-curl                    4.3.2             r41hcfec24a_0    conda-forge
 r-dbi                     1.1.2             r41hc72bb7e_0    conda-forge
 r-dbplyr                  2.1.1             r41hc72bb7e_0    conda-forge
-r-desc                    1.4.0             r41hc72bb7e_0    conda-forge
+r-desc                    1.4.1             r41hc72bb7e_0    conda-forge
 r-diffobj                 0.3.5             r41hcfec24a_0    conda-forge
 r-digest                  0.6.29            r41h03ef668_0    conda-forge
-r-dplyr                   1.0.7             r41h03ef668_0    conda-forge
+r-dplyr                   1.0.8             r41h7525677_0    conda-forge
 r-ellipsis                0.3.2             r41hcfec24a_0    conda-forge
 r-evaluate                0.15              r41hc72bb7e_0    conda-forge
 r-fansi                   1.0.2             r41hcfec24a_0    conda-forge
@@ -427,12 +427,12 @@ r-sys                     3.4               r41hcfec24a_0    conda-forge
 r-testthat                3.1.2             r41h03ef668_0    conda-forge
 r-tibble                  3.1.6             r41hcfec24a_0    conda-forge
 r-tidyr                   1.2.0             r41h03ef668_0    conda-forge
-r-tidyselect              1.1.1             r41hc72bb7e_0    conda-forge
+r-tidyselect              1.1.2             r41hc72bb7e_0    conda-forge
 r-utf8                    1.2.2             r41hcfec24a_0    conda-forge
 r-uuid                    1.0_4             r41h06615bd_0    conda-forge
 r-vctrs                   0.3.8             r41hcfec24a_1    conda-forge
 r-viridislite             0.4.0             r41hc72bb7e_0    conda-forge
-r-waldo                   0.3.1             r41hc72bb7e_0    conda-forge
+r-waldo                   0.4.0             r41hc72bb7e_0    conda-forge
 r-withr                   2.5.0             r41hc72bb7e_0    conda-forge
 r-xml2                    1.3.3             r41h03ef668_0    conda-forge
 r-yaml                    2.3.5             r41h06615bd_0    conda-forge
@@ -1063,10 +1063,10 @@ curl         "curl"         "4.3.2"
 datasets     "datasets"     "4.1.2"   
 DBI          "DBI"          "1.1.2"   
 dbplyr       "dbplyr"       "2.1.1"   
-desc         "desc"         "1.4.0"   
+desc         "desc"         "1.4.1"   
 diffobj      "diffobj"      "0.3.5"   
 digest       "digest"       "0.6.29"  
-dplyr        "dplyr"        "1.0.7"   
+dplyr        "dplyr"        "1.0.8"   
 ellipsis     "ellipsis"     "0.3.2"   
 evaluate     "evaluate"     "0.15"    
 fansi        "fansi"        "1.0.2"   
@@ -1133,14 +1133,14 @@ tcltk        "tcltk"        "4.1.2"
 testthat     "testthat"     "3.1.2"   
 tibble       "tibble"       "3.1.6"   
 tidyr        "tidyr"        "1.2.0"   
-tidyselect   "tidyselect"   "1.1.1"   
+tidyselect   "tidyselect"   "1.1.2"   
 tools        "tools"        "4.1.2"   
 utf8         "utf8"         "1.2.2"   
 utils        "utils"        "4.1.2"   
 uuid         "uuid"         "1.0-4"   
 vctrs        "vctrs"        "0.3.8"   
 viridisLite  "viridisLite"  "0.4.0"   
-waldo        "waldo"        "0.3.1"   
+waldo        "waldo"        "0.4.0"   
 withr        "withr"        "2.5.0"   
 xml2         "xml2"         "1.3.3"   
 yaml         "yaml"         "2.3.5"   

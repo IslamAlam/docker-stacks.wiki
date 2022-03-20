@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2022-03-18T22:49:54Z
+* Build datetime: 2022-03-20T02:43:26Z
 * Docker image: jupyter/scipy-notebook:aa14e4498c6b
 * Docker image size: 3.05GB
 * Git commit SHA: [aa14e4498c6b1a1ea9d7de11d81c360214befd71](https://github.com/jupyter/docker-stacks/commit/aa14e4498c6b1a1ea9d7de11d81c360214befd71)
@@ -123,13 +123,13 @@ cryptography              36.0.1           py39h95dcef6_0    conda-forge
 cycler                    0.11.0             pyhd8ed1ab_0    conda-forge
 cython                    0.29.28          py39he80948d_0    conda-forge
 cytoolz                   0.11.2           py39h3811e60_1    conda-forge
-dask                      2022.2.1           pyhd8ed1ab_0    conda-forge
-dask-core                 2022.2.1           pyhd8ed1ab_0    conda-forge
+dask                      2022.3.0           pyhd8ed1ab_0    conda-forge
+dask-core                 2022.3.0           pyhd8ed1ab_0    conda-forge
 debugpy                   1.5.1            py39he80948d_0    conda-forge
 decorator                 5.1.1              pyhd8ed1ab_0    conda-forge
 defusedxml                0.7.1              pyhd8ed1ab_0    conda-forge
 dill                      0.3.4              pyhd8ed1ab_0    conda-forge
-distributed               2022.2.1           pyhd8ed1ab_0    conda-forge
+distributed               2022.3.0           pyhd8ed1ab_0    conda-forge
 entrypoints               0.4                pyhd8ed1ab_0    conda-forge
 executing                 0.8.3              pyhd8ed1ab_0    conda-forge
 flit-core                 3.7.1              pyhd8ed1ab_0    conda-forge
@@ -304,7 +304,7 @@ scipy                     1.8.0            py39hee8e79c_1    conda-forge
 seaborn                   0.11.2               hd8ed1ab_0    conda-forge
 seaborn-base              0.11.2             pyhd8ed1ab_0    conda-forge
 send2trash                1.8.0              pyhd8ed1ab_0    conda-forge
-setuptools                59.8.0           py39hf3d152e_0    conda-forge
+setuptools                60.9.3           py39hf3d152e_0    conda-forge
 six                       1.16.0             pyh6c4a22f_0    conda-forge
 snappy                    1.1.8                he1b5a44_3    conda-forge
 sniffio                   1.2.0            py39hf3d152e_2    conda-forge

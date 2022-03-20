@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2022-03-18T22:50:35Z
+* Build datetime: 2022-03-20T02:43:58Z
 * Docker image: jupyter/pyspark-notebook:aa14e4498c6b
 * Docker image size: 3.83GB
 * Git commit SHA: [aa14e4498c6b1a1ea9d7de11d81c360214befd71](https://github.com/jupyter/docker-stacks/commit/aa14e4498c6b1a1ea9d7de11d81c360214befd71)
@@ -141,7 +141,7 @@ distributed               2022.2.1           pyhd8ed1ab_0    conda-forge
 entrypoints               0.4                pyhd8ed1ab_0    conda-forge
 executing                 0.8.3              pyhd8ed1ab_0    conda-forge
 flit-core                 3.7.1              pyhd8ed1ab_0    conda-forge
-fonttools                 4.31.0           py39hb9d737c_0    conda-forge
+fonttools                 4.31.1           py39hb9d737c_0    conda-forge
 freetype                  2.10.4               h0708190_1    conda-forge
 fsspec                    2022.2.0           pyhd8ed1ab_0    conda-forge
 gflags                    2.2.2             he1b5a44_1004    conda-forge
