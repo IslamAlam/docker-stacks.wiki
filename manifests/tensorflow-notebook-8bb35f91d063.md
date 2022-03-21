@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2022-03-20T15:17:45Z
+* Build datetime: 2022-03-21T04:55:59Z
 * Docker image: jupyter/tensorflow-notebook:8bb35f91d063
 * Docker image size: 7.58GB
 * Git commit SHA: [8bb35f91d063d79e8b474965c04f230d7439ce05](https://github.com/jupyter/docker-stacks/commit/8bb35f91d063d79e8b474965c04f230d7439ce05)
@@ -344,7 +344,7 @@ sqlalchemy                1.4.32           py39hb9d737c_0    conda-forge
 sqlite                    3.37.0               h9cd32fc_0    conda-forge
 stack_data                0.2.0              pyhd8ed1ab_0    conda-forge
 statsmodels               0.13.2           py39hce5d2b2_0    conda-forge
-sympy                     1.10             py39hf3d152e_0    conda-forge
+sympy                     1.10.1           py39hf3d152e_0    conda-forge
 tblib                     1.7.0              pyhd8ed1ab_0    conda-forge
 tensorboard               2.6.0              pyhd8ed1ab_1    conda-forge
 tensorboard-data-server   0.6.0            py39h95dcef6_1    conda-forge

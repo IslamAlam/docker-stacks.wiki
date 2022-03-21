@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2022-03-20T15:17:58Z
+* Build datetime: 2022-03-21T04:56:09Z
 * Docker image: jupyter/datascience-notebook:8bb35f91d063
 * Docker image size: 4.47GB
 * Git commit SHA: [8bb35f91d063d79e8b474965c04f230d7439ce05](https://github.com/jupyter/docker-stacks/commit/8bb35f91d063d79e8b474965c04f230d7439ce05)
@@ -570,7 +570,7 @@ sqlalchemy                1.4.32           py39hb9d737c_0    conda-forge
 sqlite                    3.37.0               h9cd32fc_0    conda-forge
 stack_data                0.2.0              pyhd8ed1ab_0    conda-forge
 statsmodels               0.13.2           py39hce5d2b2_0    conda-forge
-sympy                     1.10             py39hf3d152e_0    conda-forge
+sympy                     1.10.1           py39hf3d152e_0    conda-forge
 sysroot_linux-64          2.12                he073ed8_15    conda-forge
 tblib                     1.7.0              pyhd8ed1ab_0    conda-forge
 terminado                 0.13.3           py39hf3d152e_0    conda-forge
@@ -1364,10 +1364,10 @@ Julia Version 1.7.2
 Commit bf53498635 (2022-02-06 15:21 UTC)
 Platform Info:
   OS: Linux (x86_64-pc-linux-gnu)
-  CPU: Intel(R) Xeon(R) CPU E5-2673 v3 @ 2.40GHz
+  CPU: Intel(R) Xeon(R) Platinum 8272CL CPU @ 2.60GHz
   WORD_SIZE: 64
   LIBM: libopenlibm
-  LLVM: libLLVM-12.0.1 (ORCJIT, haswell)
+  LLVM: libLLVM-12.0.1 (ORCJIT, skylake-avx512)
 Environment:
   JULIA_DEPOT_PATH = /opt/julia
   JULIA_PKGDIR = /opt/julia
