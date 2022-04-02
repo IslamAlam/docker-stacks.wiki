@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2022-04-02T01:48:41Z
+* Build datetime: 2022-04-02T11:32:48Z
 * Docker image: jupyter/r-notebook:c6f0aa1d94a4
 * Docker image size: 2.64GB
 * Git commit SHA: [c6f0aa1d94a4b07dd02042ad7c58d9c64bd7b278](https://github.com/jupyter/docker-stacks/commit/c6f0aa1d94a4b07dd02042ad7c58d9c64bd7b278)
@@ -91,7 +91,7 @@ binutils_impl_linux-64    2.36.1               h193b22a_2    conda-forge
 binutils_linux-64         2.36                 hf3e587d_9    conda-forge
 bleach                    4.1.0              pyhd8ed1ab_0    conda-forge
 blinker                   1.4                        py_1    conda-forge
-brotlipy                  0.7.0           py39h3811e60_1003    conda-forge
+brotlipy                  0.7.0           py39hb9d737c_1004    conda-forge
 bwidget                   1.9.14               ha770c72_1    conda-forge
 bzip2                     1.0.8                h7f98852_4    conda-forge
 c-ares                    1.18.1               h7f98852_0    conda-forge
@@ -103,7 +103,7 @@ cffi                      1.15.0           py39h4bc2ebd_0    conda-forge
 charset-normalizer        2.0.12             pyhd8ed1ab_0    conda-forge
 colorama                  0.4.4              pyh9f0ad1d_0    conda-forge
 conda                     4.12.0           py39hf3d152e_0    conda-forge
-conda-package-handling    1.8.0            py39hb9d737c_0    conda-forge
+conda-package-handling    1.8.1            py39hb9d737c_0    conda-forge
 configurable-http-proxy   4.5.1           node17_h7e777a6_1    conda-forge
 cryptography              36.0.2           py39hd97740a_0    conda-forge
 curl                      7.82.0               h7bff187_0    conda-forge
@@ -245,7 +245,7 @@ pyjwt                     2.3.0              pyhd8ed1ab_1    conda-forge
 pyopenssl                 22.0.0             pyhd8ed1ab_0    conda-forge
 pyparsing                 3.0.7              pyhd8ed1ab_0    conda-forge
 pyrsistent                0.18.1           py39h3811e60_0    conda-forge
-pysocks                   1.7.1            py39hf3d152e_4    conda-forge
+pysocks                   1.7.1            py39hf3d152e_5    conda-forge
 python                    3.9.10          h85951f9_2_cpython    conda-forge
 python-dateutil           2.8.2              pyhd8ed1ab_0    conda-forge
 python-json-logger        2.0.1              pyh9f0ad1d_0    conda-forge
@@ -480,7 +480,7 @@ setuptools                61.3.0           py39hf3d152e_0    conda-forge
 six                       1.16.0             pyh6c4a22f_0    conda-forge
 sniffio                   1.2.0            py39hf3d152e_3    conda-forge
 soupsieve                 2.3.1              pyhd8ed1ab_0    conda-forge
-sqlalchemy                1.4.33           py39hb9d737c_0    conda-forge
+sqlalchemy                1.4.34           py39hb9d737c_0    conda-forge
 sqlite                    3.37.1               h4ff8645_0    conda-forge
 stack_data                0.2.0              pyhd8ed1ab_0    conda-forge
 sysroot_linux-64          2.12                he073ed8_15    conda-forge

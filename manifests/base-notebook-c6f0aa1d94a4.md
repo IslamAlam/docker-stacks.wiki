@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2022-04-02T01:48:20Z
+* Build datetime: 2022-04-02T11:32:31Z
 * Docker image: jupyter/base-notebook:c6f0aa1d94a4
 * Docker image size: 807MB
 * Git commit SHA: [c6f0aa1d94a4b07dd02042ad7c58d9c64bd7b278](https://github.com/jupyter/docker-stacks/commit/c6f0aa1d94a4b07dd02042ad7c58d9c64bd7b278)
@@ -88,7 +88,7 @@ backports.functools_lru_cache 1.6.4              pyhd8ed1ab_0    conda-forge
 beautifulsoup4            4.10.0             pyha770c72_0    conda-forge
 bleach                    4.1.0              pyhd8ed1ab_0    conda-forge
 blinker                   1.4                        py_1    conda-forge
-brotlipy                  0.7.0           py39h3811e60_1003    conda-forge
+brotlipy                  0.7.0           py39hb9d737c_1004    conda-forge
 bzip2                     1.0.8                h7f98852_4    conda-forge
 c-ares                    1.18.1               h7f98852_0    conda-forge
 ca-certificates           2021.10.8            ha878542_0    conda-forge
@@ -107,7 +107,7 @@ defusedxml                0.7.1              pyhd8ed1ab_0    conda-forge
 entrypoints               0.4                pyhd8ed1ab_0    conda-forge
 executing                 0.8.3              pyhd8ed1ab_0    conda-forge
 flit-core                 3.7.1              pyhd8ed1ab_0    conda-forge
-greenlet                  1.1.2            py39he80948d_1    conda-forge
+greenlet                  1.1.2            py39h5a03fae_2    conda-forge
 icu                       70.1                 h27087fc_0    conda-forge
 idna                      3.3                pyhd8ed1ab_0    conda-forge
 importlib-metadata        4.11.3           py39hf3d152e_1    conda-forge
@@ -181,7 +181,7 @@ pickleshare               0.7.5                   py_1003    conda-forge
 pip                       22.0.4             pyhd8ed1ab_0    conda-forge
 prometheus_client         0.13.1             pyhd8ed1ab_0    conda-forge
 prompt-toolkit            3.0.27             pyha770c72_0    conda-forge
-psutil                    5.9.0            py39h3811e60_0    conda-forge
+psutil                    5.9.0            py39hb9d737c_1    conda-forge
 ptyprocess                0.7.0              pyhd3deb0d_0    conda-forge
 pure_eval                 0.2.2              pyhd8ed1ab_0    conda-forge
 pybind11-abi              4                    hd8ed1ab_3    conda-forge
@@ -193,7 +193,7 @@ pyjwt                     2.3.0              pyhd8ed1ab_1    conda-forge
 pyopenssl                 22.0.0             pyhd8ed1ab_0    conda-forge
 pyparsing                 3.0.7              pyhd8ed1ab_0    conda-forge
 pyrsistent                0.18.1           py39h3811e60_0    conda-forge
-pysocks                   1.7.1            py39hf3d152e_4    conda-forge
+pysocks                   1.7.1            py39hf3d152e_5    conda-forge
 python                    3.9.10          h85951f9_2_cpython    conda-forge
 python-dateutil           2.8.2              pyhd8ed1ab_0    conda-forge
 python-json-logger        2.0.1              pyh9f0ad1d_0    conda-forge

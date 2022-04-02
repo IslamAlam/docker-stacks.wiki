@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2022-04-02T01:49:58Z
+* Build datetime: 2022-04-02T11:33:46Z
 * Docker image: jupyter/all-spark-notebook:c6f0aa1d94a4
 * Docker image size: 4.6GB
 * Git commit SHA: [c6f0aa1d94a4b07dd02042ad7c58d9c64bd7b278](https://github.com/jupyter/docker-stacks/commit/c6f0aa1d94a4b07dd02042ad7c58d9c64bd7b278)
@@ -108,7 +108,7 @@ bokeh                     2.4.2            py39hf3d152e_0    conda-forge
 bottleneck                1.3.4            py39hd257fcd_0    conda-forge
 brotli                    1.0.9                h7f98852_6    conda-forge
 brotli-bin                1.0.9                h7f98852_6    conda-forge
-brotlipy                  0.7.0           py39h3811e60_1003    conda-forge
+brotlipy                  0.7.0           py39hb9d737c_1004    conda-forge
 brunsli                   0.1                  h9c3ff4c_0    conda-forge
 bwidget                   1.9.14               ha770c72_1    conda-forge
 bzip2                     1.0.8                h7f98852_4    conda-forge
@@ -128,7 +128,7 @@ click                     8.1.2            py39hf3d152e_0    conda-forge
 cloudpickle               2.0.0              pyhd8ed1ab_0    conda-forge
 colorama                  0.4.4              pyh9f0ad1d_0    conda-forge
 conda                     4.12.0           py39hf3d152e_0    conda-forge
-conda-package-handling    1.8.0            py39hb9d737c_0    conda-forge
+conda-package-handling    1.8.1            py39hb9d737c_0    conda-forge
 configurable-http-proxy   4.5.1           node17_h7e777a6_1    conda-forge
 cryptography              36.0.2           py39hd97740a_0    conda-forge
 curl                      7.82.0               h7bff187_0    conda-forge
@@ -210,7 +210,7 @@ jupyterlab_widgets        1.1.0              pyhd8ed1ab_0    conda-forge
 jxrlib                    1.1                  h7f98852_2    conda-forge
 kernel-headers_linux-64   2.6.32              he073ed8_15    conda-forge
 keyutils                  1.6.1                h166bdaf_0    conda-forge
-kiwisolver                1.4.2            py39hf939315_0    conda-forge
+kiwisolver                1.4.2            py39hf939315_1    conda-forge
 krb5                      1.19.3               h3790be6_0    conda-forge
 lcms2                     2.12                 hddcbb42_0    conda-forge
 ld_impl_linux-64          2.36.1               hea4e1c9_2    conda-forge
@@ -319,7 +319,7 @@ pcre                      8.45                 h9c3ff4c_0    conda-forge
 pcre2                     10.37                h032f7d1_0    conda-forge
 pexpect                   4.8.0              pyh9f0ad1d_2    conda-forge
 pickleshare               0.7.5                   py_1003    conda-forge
-pillow                    9.0.1            py39hae2aec6_2    conda-forge
+pillow                    9.1.0            py39hae2aec6_0    conda-forge
 pip                       22.0.4             pyhd8ed1ab_0    conda-forge
 pixman                    0.40.0               h36c2ea0_0    conda-forge
 portalocker               2.4.0            py39hf3d152e_0    conda-forge
@@ -340,7 +340,7 @@ pyjwt                     2.3.0              pyhd8ed1ab_1    conda-forge
 pyopenssl                 22.0.0             pyhd8ed1ab_0    conda-forge
 pyparsing                 3.0.7              pyhd8ed1ab_0    conda-forge
 pyrsistent                0.18.1           py39h3811e60_0    conda-forge
-pysocks                   1.7.1            py39hf3d152e_4    conda-forge
+pysocks                   1.7.1            py39hf3d152e_5    conda-forge
 pytables                  3.7.0            py39h2669a42_0    conda-forge
 python                    3.9.10          h85951f9_2_cpython    conda-forge
 python-dateutil           2.8.2              pyhd8ed1ab_0    conda-forge
@@ -461,7 +461,7 @@ sortedcontainers          2.4.0              pyhd8ed1ab_0    conda-forge
 soupsieve                 2.3.1              pyhd8ed1ab_0    conda-forge
 spylon                    0.3.0                      py_1    conda-forge
 spylon-kernel             0.4.1                   py_1000    conda-forge
-sqlalchemy                1.4.33           py39hb9d737c_0    conda-forge
+sqlalchemy                1.4.34           py39hb9d737c_0    conda-forge
 sqlite                    3.37.1               h4ff8645_0    conda-forge
 stack_data                0.2.0              pyhd8ed1ab_0    conda-forge
 statsmodels               0.13.2           py39hce5d2b2_0    conda-forge
