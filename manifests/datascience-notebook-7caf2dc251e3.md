@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2022-04-02T17:04:19Z
+* Build datetime: 2022-04-04T05:09:35Z
 * Docker image: jupyter/datascience-notebook:7caf2dc251e3
 * Docker image size: 4.46GB
 * Git commit SHA: [7caf2dc251e33087b84f8ad1381b05e3073196fc](https://github.com/jupyter/docker-stacks/commit/7caf2dc251e33087b84f8ad1381b05e3073196fc)
@@ -174,7 +174,7 @@ imagecodecs               2022.2.22        py39hd807fc7_1    conda-forge
 imageio                   2.16.1             pyhcf75d05_0    conda-forge
 importlib-metadata        4.11.3           py39hf3d152e_1    conda-forge
 importlib_resources       5.6.0              pyhd8ed1ab_0    conda-forge
-ipykernel                 6.11.0           py39hef51801_1    conda-forge
+ipykernel                 6.11.0           py39hef51801_2    conda-forge
 ipympl                    0.8.8              pyhd8ed1ab_0    conda-forge
 ipython                   8.2.0            py39hf3d152e_0    conda-forge
 ipython_genutils          0.2.0                      py_1    conda-forge
@@ -251,7 +251,7 @@ libxml2                   2.9.12               h22db469_2    conda-forge
 libzlib                   1.2.11            h166bdaf_1014    conda-forge
 libzopfli                 1.0.3                h9c3ff4c_0    conda-forge
 llvm-openmp               13.0.1               he0ac6c6_1    conda-forge
-llvmlite                  0.38.0           py39h1bbdace_0    conda-forge
+llvmlite                  0.38.0           py39h7d9a04d_1    conda-forge
 locket                    0.2.0                      py_2    conda-forge
 lz4                       4.0.0            py39h029007f_0    conda-forge
 lz4-c                     1.9.3                h9c3ff4c_1    conda-forge
@@ -476,7 +476,7 @@ r-r6                      2.5.1             r41hc72bb7e_0    conda-forge
 r-randomforest            4.6_14          r41h859d828_1004    conda-forge
 r-rappdirs                0.3.3             r41hcfec24a_0    conda-forge
 r-rcmdcheck               1.4.0             r41h785f33e_0    conda-forge
-r-rcolorbrewer            1.1_2           r41h785f33e_1003    conda-forge
+r-rcolorbrewer            1.1_3             r41h785f33e_0    conda-forge
 r-rcpp                    1.0.8.3           r41h7525677_0    conda-forge
 r-rcpparmadillo           0.10.8.1.0        r41h306847c_0    conda-forge
 r-rcurl                   1.98_1.6          r41hcfec24a_0    conda-forge
@@ -495,7 +495,7 @@ r-rmarkdown               2.13              r41hc72bb7e_1    conda-forge
 r-rodbc                   1.3_19            r41hcfec24a_0    conda-forge
 r-roxygen2                7.1.2             r41h03ef668_0    conda-forge
 r-rpart                   4.1.16            r41hcfec24a_0    conda-forge
-r-rprojroot               2.0.2             r41hc72bb7e_0    conda-forge
+r-rprojroot               2.0.3             r41hc72bb7e_0    conda-forge
 r-rsample                 0.1.1             r41hc72bb7e_0    conda-forge
 r-rsqlite                 2.2.8             r41h03ef668_0    conda-forge
 r-rstudioapi              0.13              r41hc72bb7e_0    conda-forge
@@ -588,7 +588,7 @@ tqdm                      4.63.1             pyhd8ed1ab_0    conda-forge
 traitlets                 5.1.1              pyhd8ed1ab_0    conda-forge
 typing_extensions         4.1.1              pyha770c72_0    conda-forge
 tzdata                    2022a                h191b570_0    conda-forge
-tzlocal                   4.1              py39hf3d152e_1    conda-forge
+tzlocal                   4.2              py39hf3d152e_0    conda-forge
 unicodedata2              14.0.0           py39h3811e60_0    conda-forge
 unixodbc                  2.3.9                hb166930_0    conda-forge
 urllib3                   1.26.9             pyhd8ed1ab_0    conda-forge
@@ -1279,7 +1279,7 @@ R6            "R6"            "2.5.1"
 randomForest  "randomForest"  "4.6-14"    
 rappdirs      "rappdirs"      "0.3.3"     
 rcmdcheck     "rcmdcheck"     "1.4.0"     
-RColorBrewer  "RColorBrewer"  "1.1-2"     
+RColorBrewer  "RColorBrewer"  "1.1-3"     
 Rcpp          "Rcpp"          "1.0.8.3"   
 RcppArmadillo "RcppArmadillo" "0.10.8.1.0"
 RCurl         "RCurl"         "1.98-1.6"  
@@ -1298,7 +1298,7 @@ rmarkdown     "rmarkdown"     "2.13"
 RODBC         "RODBC"         "1.3-19"    
 roxygen2      "roxygen2"      "7.1.2"     
 rpart         "rpart"         "4.1.16"    
-rprojroot     "rprojroot"     "2.0.2"     
+rprojroot     "rprojroot"     "2.0.3"     
 rsample       "rsample"       "0.1.1"     
 RSQLite       "RSQLite"       "2.2.8"     
 rstudioapi    "rstudioapi"    "0.13"      
@@ -1367,10 +1367,10 @@ Julia Version 1.7.2
 Commit bf53498635 (2022-02-06 15:21 UTC)
 Platform Info:
   OS: Linux (x86_64-pc-linux-gnu)
-  CPU: Intel(R) Xeon(R) CPU E5-2673 v3 @ 2.40GHz
+  CPU: Intel(R) Xeon(R) Platinum 8272CL CPU @ 2.60GHz
   WORD_SIZE: 64
   LIBM: libopenlibm
-  LLVM: libLLVM-12.0.1 (ORCJIT, haswell)
+  LLVM: libLLVM-12.0.1 (ORCJIT, skylake-avx512)
 Environment:
   JULIA_DEPOT_PATH = /opt/julia
   JULIA_PKGDIR = /opt/julia

@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2022-04-02T17:03:28Z
+* Build datetime: 2022-04-04T05:08:57Z
 * Docker image: jupyter/minimal-notebook:7caf2dc251e3
 * Docker image size: 1.46GB
 * Git commit SHA: [7caf2dc251e33087b84f8ad1381b05e3073196fc](https://github.com/jupyter/docker-stacks/commit/7caf2dc251e33087b84f8ad1381b05e3073196fc)
@@ -114,7 +114,7 @@ icu                       70.1                 h27087fc_0    conda-forge
 idna                      3.3                pyhd8ed1ab_0    conda-forge
 importlib-metadata        4.11.3           py39hf3d152e_1    conda-forge
 importlib_resources       5.6.0              pyhd8ed1ab_0    conda-forge
-ipykernel                 6.11.0           py39hef51801_1    conda-forge
+ipykernel                 6.11.0           py39hef51801_2    conda-forge
 ipython                   8.2.0            py39hf3d152e_0    conda-forge
 ipython_genutils          0.2.0                      py_1    conda-forge
 jedi                      0.18.1           py39hf3d152e_0    conda-forge

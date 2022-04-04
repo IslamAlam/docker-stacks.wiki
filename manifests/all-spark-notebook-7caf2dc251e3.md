@@ -2,9 +2,9 @@
 
 ## Build Info
 
-* Build datetime: 2022-04-02T17:04:54Z
+* Build datetime: 2022-04-04T05:10:02Z
 * Docker image: jupyter/all-spark-notebook:7caf2dc251e3
-* Docker image size: 4.6GB
+* Docker image size: 4.59GB
 * Git commit SHA: [7caf2dc251e33087b84f8ad1381b05e3073196fc](https://github.com/jupyter/docker-stacks/commit/7caf2dc251e33087b84f8ad1381b05e3073196fc)
 * Git commit message:
 ```
@@ -186,7 +186,7 @@ imagecodecs               2022.2.22        py39hd807fc7_1    conda-forge
 imageio                   2.16.1             pyhcf75d05_0    conda-forge
 importlib-metadata        4.11.3           py39hf3d152e_1    conda-forge
 importlib_resources       5.6.0              pyhd8ed1ab_0    conda-forge
-ipykernel                 6.11.0           py39hef51801_1    conda-forge
+ipykernel                 6.11.0           py39hef51801_2    conda-forge
 ipympl                    0.8.8              pyhd8ed1ab_0    conda-forge
 ipyparallel               8.2.1              pyhd8ed1ab_0    conda-forge
 ipython                   8.2.0            py39hf3d152e_0    conda-forge
@@ -309,7 +309,7 @@ openssl                   1.1.1n               h166bdaf_0    conda-forge
 orc                       1.7.3                h1be678f_0    conda-forge
 packaging                 21.3               pyhd8ed1ab_0    conda-forge
 pamela                    1.0.0                      py_0    conda-forge
-pandas                    1.4.1            py39hde0f152_0    conda-forge
+pandas                    1.4.2            py39h1832856_0    conda-forge
 pandoc                    2.17.1.1             ha770c72_0    conda-forge
 pandocfilters             1.5.0              pyhd8ed1ab_0    conda-forge
 pango                     1.50.6               hbd2fdc8_0    conda-forge
@@ -413,14 +413,14 @@ r-purrr                   0.3.4             r41hcfec24a_1    conda-forge
 r-r2d3                    0.2.6             r41hc72bb7e_0    conda-forge
 r-r6                      2.5.1             r41hc72bb7e_0    conda-forge
 r-rappdirs                0.3.3             r41hcfec24a_0    conda-forge
-r-rcolorbrewer            1.1_2           r41h785f33e_1003    conda-forge
+r-rcolorbrewer            1.1_3             r41h785f33e_0    conda-forge
 r-rcpp                    1.0.8.3           r41h7525677_0    conda-forge
 r-rcurl                   1.98_1.6          r41hcfec24a_0    conda-forge
 r-rematch2                2.1.2             r41hc72bb7e_1    conda-forge
 r-repr                    1.1.4             r41h785f33e_0    conda-forge
 r-rjson                   0.2.21            r41h03ef668_0    conda-forge
 r-rlang                   1.0.2             r41h7525677_0    conda-forge
-r-rprojroot               2.0.2             r41hc72bb7e_0    conda-forge
+r-rprojroot               2.0.3             r41hc72bb7e_0    conda-forge
 r-rstudioapi              0.13              r41hc72bb7e_0    conda-forge
 r-scales                  1.1.1             r41hc72bb7e_0    conda-forge
 r-sparklyr                1.7.5             r41hc72bb7e_0    conda-forge
@@ -1115,14 +1115,14 @@ purrr        "purrr"        "0.3.4"
 r2d3         "r2d3"         "0.2.6"   
 R6           "R6"           "2.5.1"   
 rappdirs     "rappdirs"     "0.3.3"   
-RColorBrewer "RColorBrewer" "1.1-2"   
+RColorBrewer "RColorBrewer" "1.1-3"   
 Rcpp         "Rcpp"         "1.0.8.3" 
 RCurl        "RCurl"        "1.98-1.6"
 rematch2     "rematch2"     "2.1.2"   
 repr         "repr"         "1.1.4"   
 rjson        "rjson"        "0.2.21"  
 rlang        "rlang"        "1.0.2"   
-rprojroot    "rprojroot"    "2.0.2"   
+rprojroot    "rprojroot"    "2.0.3"   
 rstudioapi   "rstudioapi"   "0.13"    
 scales       "scales"       "1.1.1"   
 sparklyr     "sparklyr"     "1.7.5"   

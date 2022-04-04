@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2022-04-02T17:03:17Z
+* Build datetime: 2022-04-04T05:08:49Z
 * Docker image: jupyter/base-notebook:7caf2dc251e3
 * Docker image size: 807MB
 * Git commit SHA: [7caf2dc251e33087b84f8ad1381b05e3073196fc](https://github.com/jupyter/docker-stacks/commit/7caf2dc251e33087b84f8ad1381b05e3073196fc)
@@ -167,7 +167,7 @@ nbconvert-core            6.4.5              pyhd8ed1ab_2    conda-forge
 nbconvert-pandoc          6.4.5              pyhd8ed1ab_2    conda-forge
 nbformat                  5.2.0              pyhd8ed1ab_0    conda-forge
 ncurses                   6.3                  h9c3ff4c_0    conda-forge
-nest-asyncio              1.5.4              pyhd8ed1ab_0    conda-forge
+nest-asyncio              1.5.5              pyhd8ed1ab_0    conda-forge
 nodejs                    17.8.0               h96d913c_1    conda-forge
 notebook                  6.4.10             pyha770c72_0    conda-forge
 notebook-shim             0.1.0              pyhd8ed1ab_0    conda-forge
@@ -194,7 +194,7 @@ pygments                  2.11.2             pyhd8ed1ab_0    conda-forge
 pyjwt                     2.3.0              pyhd8ed1ab_1    conda-forge
 pyopenssl                 22.0.0             pyhd8ed1ab_0    conda-forge
 pyparsing                 3.0.7              pyhd8ed1ab_0    conda-forge
-pyrsistent                0.18.1           py39h3811e60_0    conda-forge
+pyrsistent                0.18.1           py39hb9d737c_1    conda-forge
 pysocks                   1.7.1            py39hf3d152e_5    conda-forge
 python                    3.9.10          h85951f9_2_cpython    conda-forge
 python-dateutil           2.8.2              pyhd8ed1ab_0    conda-forge
@@ -206,11 +206,11 @@ readline                  8.1                  h46c0cb4_0    conda-forge
 reproc                    14.2.3               h7f98852_0    conda-forge
 reproc-cpp                14.2.3               h9c3ff4c_0    conda-forge
 requests                  2.27.1             pyhd8ed1ab_0    conda-forge
-ruamel.yaml               0.17.21          py39h3811e60_0    conda-forge
-ruamel.yaml.clib          0.2.6            py39h3811e60_0    conda-forge
+ruamel.yaml               0.17.21          py39hb9d737c_1    conda-forge
+ruamel.yaml.clib          0.2.6            py39hb9d737c_1    conda-forge
 ruamel_yaml               0.15.80         py39h3811e60_1006    conda-forge
 send2trash                1.8.0              pyhd8ed1ab_0    conda-forge
-setuptools                61.3.0           py39hf3d152e_0    conda-forge
+setuptools                61.3.1           py39hf3d152e_0    conda-forge
 six                       1.16.0             pyh6c4a22f_0    conda-forge
 sniffio                   1.2.0            py39hf3d152e_3    conda-forge
 soupsieve                 2.3.1              pyhd8ed1ab_0    conda-forge
@@ -233,7 +233,7 @@ xz                        5.2.5                h516909a_1    conda-forge
 yaml                      0.2.5                h7f98852_2    conda-forge
 yaml-cpp                  0.6.3                he1b5a44_4    conda-forge
 zeromq                    4.3.4                h9c3ff4c_1    conda-forge
-zipp                      3.7.0              pyhd8ed1ab_1    conda-forge
+zipp                      3.8.0              pyhd8ed1ab_0    conda-forge
 zlib                      1.2.11            h166bdaf_1014    conda-forge
 zstd                      1.5.2                ha95c52a_0    conda-forge
 ```

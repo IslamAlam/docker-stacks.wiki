@@ -2,9 +2,9 @@
 
 ## Build Info
 
-* Build datetime: 2022-04-02T17:03:52Z
+* Build datetime: 2022-04-04T05:09:15Z
 * Docker image: jupyter/scipy-notebook:7caf2dc251e3
-* Docker image size: 3.05GB
+* Docker image size: 3.04GB
 * Git commit SHA: [7caf2dc251e33087b84f8ad1381b05e3073196fc](https://github.com/jupyter/docker-stacks/commit/7caf2dc251e33087b84f8ad1381b05e3073196fc)
 * Git commit message:
 ```
@@ -149,7 +149,7 @@ imagecodecs               2022.2.22        py39hd807fc7_1    conda-forge
 imageio                   2.16.1             pyhcf75d05_0    conda-forge
 importlib-metadata        4.11.3           py39hf3d152e_1    conda-forge
 importlib_resources       5.6.0              pyhd8ed1ab_0    conda-forge
-ipykernel                 6.11.0           py39hef51801_1    conda-forge
+ipykernel                 6.11.0           py39hef51801_2    conda-forge
 ipympl                    0.8.8              pyhd8ed1ab_0    conda-forge
 ipython                   8.2.0            py39hf3d152e_0    conda-forge
 ipython_genutils          0.2.0                      py_1    conda-forge
@@ -220,7 +220,7 @@ libxml2                   2.9.12               h22db469_2    conda-forge
 libzlib                   1.2.11            h166bdaf_1014    conda-forge
 libzopfli                 1.0.3                h9c3ff4c_0    conda-forge
 llvm-openmp               13.0.1               he0ac6c6_1    conda-forge
-llvmlite                  0.38.0           py39h1bbdace_0    conda-forge
+llvmlite                  0.38.0           py39h7d9a04d_1    conda-forge
 locket                    0.2.0                      py_2    conda-forge
 lz4                       4.0.0            py39h029007f_0    conda-forge
 lz4-c                     1.9.3                h9c3ff4c_1    conda-forge

@@ -2,9 +2,9 @@
 
 ## Build Info
 
-* Build datetime: 2022-04-02T17:04:39Z
+* Build datetime: 2022-04-04T05:09:51Z
 * Docker image: jupyter/pyspark-notebook:7caf2dc251e3
-* Docker image size: 3.84GB
+* Docker image size: 3.83GB
 * Git commit SHA: [7caf2dc251e33087b84f8ad1381b05e3073196fc](https://github.com/jupyter/docker-stacks/commit/7caf2dc251e33087b84f8ad1381b05e3073196fc)
 * Git commit message:
 ```
@@ -160,7 +160,7 @@ imagecodecs               2022.2.22        py39hd807fc7_1    conda-forge
 imageio                   2.16.1             pyhcf75d05_0    conda-forge
 importlib-metadata        4.11.3           py39hf3d152e_1    conda-forge
 importlib_resources       5.6.0              pyhd8ed1ab_0    conda-forge
-ipykernel                 6.11.0           py39hef51801_1    conda-forge
+ipykernel                 6.11.0           py39hef51801_2    conda-forge
 ipympl                    0.8.8              pyhd8ed1ab_0    conda-forge
 ipython                   8.2.0            py39hf3d152e_0    conda-forge
 ipython_genutils          0.2.0                      py_1    conda-forge
@@ -275,7 +275,7 @@ openssl                   1.1.1n               h166bdaf_0    conda-forge
 orc                       1.7.3                h1be678f_0    conda-forge
 packaging                 21.3               pyhd8ed1ab_0    conda-forge
 pamela                    1.0.0                      py_0    conda-forge
-pandas                    1.4.1            py39hde0f152_0    conda-forge
+pandas                    1.4.2            py39h1832856_0    conda-forge
 pandoc                    2.17.1.1             ha770c72_0    conda-forge
 pandocfilters             1.5.0              pyhd8ed1ab_0    conda-forge
 parquet-cpp               1.5.1                         2    conda-forge

@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2022-04-02T17:04:05Z
+* Build datetime: 2022-04-04T05:09:25Z
 * Docker image: jupyter/tensorflow-notebook:7caf2dc251e3
 * Docker image size: 7.68GB
 * Git commit SHA: [7caf2dc251e33087b84f8ad1381b05e3073196fc](https://github.com/jupyter/docker-stacks/commit/7caf2dc251e33087b84f8ad1381b05e3073196fc)
@@ -78,7 +78,7 @@ _libgcc_mutex             0.1                 conda_forge    conda-forge
 _openmp_mutex             4.5                      1_llvm    conda-forge
 abseil-cpp                20210324.2           h9c3ff4c_0    conda-forge
 absl-py                   0.15.0             pyhd8ed1ab_0    conda-forge
-aiohttp                   3.8.1            py39h3811e60_0    conda-forge
+aiohttp                   3.8.1            py39hb9d737c_1    conda-forge
 aiosignal                 1.2.0              pyhd8ed1ab_0    conda-forge
 alembic                   1.7.7              pyhd8ed1ab_0    conda-forge
 altair                    4.2.0              pyhd8ed1ab_1    conda-forge
@@ -238,7 +238,7 @@ libxml2                   2.9.12               h885dcf4_1    conda-forge
 libzlib                   1.2.11            h166bdaf_1014    conda-forge
 libzopfli                 1.0.3                h9c3ff4c_0    conda-forge
 llvm-openmp               13.0.1               he0ac6c6_1    conda-forge
-llvmlite                  0.38.0           py39h1bbdace_0    conda-forge
+llvmlite                  0.38.0           py39h7d9a04d_1    conda-forge
 locket                    0.2.0                      py_2    conda-forge
 lz4                       4.0.0            py39h029007f_0    conda-forge
 lz4-c                     1.9.3                h9c3ff4c_1    conda-forge
@@ -250,7 +250,7 @@ markupsafe                2.1.1            py39hb9d737c_1    conda-forge
 matplotlib-base           3.5.1            py39h2fa2bec_0    conda-forge
 matplotlib-inline         0.1.3              pyhd8ed1ab_0    conda-forge
 mistune                   0.8.4           py39h3811e60_1005    conda-forge
-mock                      4.0.3            py39hf3d152e_2    conda-forge
+mock                      4.0.3            py39hf3d152e_3    conda-forge
 mpc                       1.2.1                h9f54685_0    conda-forge
 mpfr                      4.1.0                h9202a9a_1    conda-forge
 mpmath                    1.2.1              pyhd8ed1ab_0    conda-forge
@@ -383,7 +383,7 @@ xorg-libxdmcp             1.1.3                h7f98852_0    conda-forge
 xz                        5.2.5                h516909a_1    conda-forge
 yaml                      0.2.5                h7f98852_2    conda-forge
 yaml-cpp                  0.6.3                he1b5a44_4    conda-forge
-yarl                      1.7.2            py39h3811e60_1    conda-forge
+yarl                      1.7.2            py39hb9d737c_2    conda-forge
 zeromq                    4.3.4                h9c3ff4c_1    conda-forge
 zfp                       0.5.5                h9c3ff4c_8    conda-forge
 zict                      2.1.0              pyhd8ed1ab_0    conda-forge

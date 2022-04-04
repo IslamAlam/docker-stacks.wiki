@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2022-04-02T17:03:38Z
+* Build datetime: 2022-04-04T05:09:05Z
 * Docker image: jupyter/r-notebook:7caf2dc251e3
 * Docker image size: 2.64GB
 * Git commit SHA: [7caf2dc251e33087b84f8ad1381b05e3073196fc](https://github.com/jupyter/docker-stacks/commit/7caf2dc251e33087b84f8ad1381b05e3073196fc)
@@ -140,7 +140,7 @@ icu                       70.1                 h27087fc_0    conda-forge
 idna                      3.3                pyhd8ed1ab_0    conda-forge
 importlib-metadata        4.11.3           py39hf3d152e_1    conda-forge
 importlib_resources       5.6.0              pyhd8ed1ab_0    conda-forge
-ipykernel                 6.11.0           py39hef51801_1    conda-forge
+ipykernel                 6.11.0           py39hef51801_2    conda-forge
 ipython                   8.2.0            py39hf3d152e_0    conda-forge
 ipython_genutils          0.2.0                      py_1    conda-forge
 jbig                      2.1               h7f98852_2003    conda-forge
@@ -398,7 +398,7 @@ r-r6                      2.5.1             r41hc72bb7e_0    conda-forge
 r-randomforest            4.6_14          r41h859d828_1004    conda-forge
 r-rappdirs                0.3.3             r41hcfec24a_0    conda-forge
 r-rcmdcheck               1.4.0             r41h785f33e_0    conda-forge
-r-rcolorbrewer            1.1_2           r41h785f33e_1003    conda-forge
+r-rcolorbrewer            1.1_3             r41h785f33e_0    conda-forge
 r-rcpp                    1.0.8.3           r41h7525677_0    conda-forge
 r-rcpparmadillo           0.10.8.1.0        r41h306847c_0    conda-forge
 r-rcurl                   1.98_1.6          r41hcfec24a_0    conda-forge
@@ -417,7 +417,7 @@ r-rmarkdown               2.13              r41hc72bb7e_1    conda-forge
 r-rodbc                   1.3_19            r41hcfec24a_0    conda-forge
 r-roxygen2                7.1.2             r41h03ef668_0    conda-forge
 r-rpart                   4.1.16            r41hcfec24a_0    conda-forge
-r-rprojroot               2.0.2             r41hc72bb7e_0    conda-forge
+r-rprojroot               2.0.3             r41hc72bb7e_0    conda-forge
 r-rsample                 0.1.1             r41hc72bb7e_0    conda-forge
 r-rsqlite                 2.2.8             r41h03ef668_0    conda-forge
 r-rstudioapi              0.13              r41hc72bb7e_0    conda-forge
@@ -1061,7 +1061,7 @@ R6            "R6"            "2.5.1"
 randomForest  "randomForest"  "4.6-14"    
 rappdirs      "rappdirs"      "0.3.3"     
 rcmdcheck     "rcmdcheck"     "1.4.0"     
-RColorBrewer  "RColorBrewer"  "1.1-2"     
+RColorBrewer  "RColorBrewer"  "1.1-3"     
 Rcpp          "Rcpp"          "1.0.8.3"   
 RcppArmadillo "RcppArmadillo" "0.10.8.1.0"
 RCurl         "RCurl"         "1.98-1.6"  
@@ -1080,7 +1080,7 @@ rmarkdown     "rmarkdown"     "2.13"
 RODBC         "RODBC"         "1.3-19"    
 roxygen2      "roxygen2"      "7.1.2"     
 rpart         "rpart"         "4.1.16"    
-rprojroot     "rprojroot"     "2.0.2"     
+rprojroot     "rprojroot"     "2.0.3"     
 rsample       "rsample"       "0.1.1"     
 RSQLite       "RSQLite"       "2.2.8"     
 rstudioapi    "rstudioapi"    "0.13"      
