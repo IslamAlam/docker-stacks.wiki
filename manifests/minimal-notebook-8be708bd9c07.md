@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2022-04-07T15:51:12Z
+* Build datetime: 2022-04-11T05:02:58Z
 * Docker image: jupyter/minimal-notebook:8be708bd9c07
 * Docker image size: 1.46GB
 * Git commit SHA: [8be708bd9c072a67d3180a21235d4c44c8070e0b](https://github.com/jupyter/docker-stacks/commit/8be708bd9c072a67d3180a21235d4c44c8070e0b)
@@ -98,13 +98,13 @@ jedi                      0.18.1           py39hf3d152e_1    conda-forge
 jinja2                    3.1.1              pyhd8ed1ab_0    conda-forge
 json5                     0.9.5              pyh9f0ad1d_0    conda-forge
 jsonschema                4.4.0              pyhd8ed1ab_0    conda-forge
-jupyter_client            7.2.1              pyhd8ed1ab_0    conda-forge
+jupyter_client            7.2.2              pyhd8ed1ab_1    conda-forge
 jupyter_core              4.9.2            py39hf3d152e_0    conda-forge
 jupyter_server            1.16.0             pyhd8ed1ab_1    conda-forge
 jupyter_telemetry         0.1.0              pyhd8ed1ab_1    conda-forge
-jupyterhub                2.2.2                hd8ed1ab_0    conda-forge
-jupyterhub-base           2.2.2              pyhd8ed1ab_0    conda-forge
-jupyterlab                3.3.2              pyhd8ed1ab_0    conda-forge
+jupyterhub                2.2.2              pyhd8ed1ab_1    conda-forge
+jupyterhub-base           2.2.2              pyhd8ed1ab_1    conda-forge
+jupyterlab                3.3.3              pyhd8ed1ab_0    conda-forge
 jupyterlab_pygments       0.1.2              pyh9f0ad1d_0    conda-forge
 jupyterlab_server         2.12.0             pyhd8ed1ab_0    conda-forge
 keyutils                  1.6.1                h166bdaf_0    conda-forge
@@ -143,7 +143,7 @@ nbconvert                 6.4.5              pyhd8ed1ab_2    conda-forge
 nbconvert-core            6.4.5              pyhd8ed1ab_2    conda-forge
 nbconvert-pandoc          6.4.5              pyhd8ed1ab_2    conda-forge
 nbformat                  5.3.0              pyhd8ed1ab_0    conda-forge
-ncurses                   6.3                  h9c3ff4c_0    conda-forge
+ncurses                   6.3                  h27087fc_1    conda-forge
 nest-asyncio              1.5.5              pyhd8ed1ab_0    conda-forge
 nodejs                    17.8.0               h96d913c_1    conda-forge
 notebook                  6.4.10             pyha770c72_0    conda-forge
@@ -158,7 +158,7 @@ parso                     0.8.3              pyhd8ed1ab_0    conda-forge
 pexpect                   4.8.0              pyh9f0ad1d_2    conda-forge
 pickleshare               0.7.5                   py_1003    conda-forge
 pip                       22.0.4             pyhd8ed1ab_0    conda-forge
-prometheus_client         0.13.1             pyhd8ed1ab_0    conda-forge
+prometheus_client         0.14.0             pyhd8ed1ab_0    conda-forge
 prompt-toolkit            3.0.29             pyha770c72_0    conda-forge
 psutil                    5.9.0            py39hb9d737c_1    conda-forge
 ptyprocess                0.7.0              pyhd3deb0d_0    conda-forge
@@ -192,7 +192,7 @@ setuptools                62.0.0           py39hf3d152e_0    conda-forge
 six                       1.16.0             pyh6c4a22f_0    conda-forge
 sniffio                   1.2.0            py39hf3d152e_3    conda-forge
 soupsieve                 2.3.1              pyhd8ed1ab_0    conda-forge
-sqlalchemy                1.4.34           py39hb9d737c_1    conda-forge
+sqlalchemy                1.4.35           py39hb9d737c_0    conda-forge
 sqlite                    3.37.1               h4ff8645_0    conda-forge
 stack_data                0.2.0              pyhd8ed1ab_0    conda-forge
 terminado                 0.13.3           py39hf3d152e_1    conda-forge
