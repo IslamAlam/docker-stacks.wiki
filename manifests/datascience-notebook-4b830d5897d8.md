@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2022-04-24T14:44:47Z
+* Build datetime: 2022-04-25T05:16:33Z
 * Docker image: jupyter/datascience-notebook:4b830d5897d8
 * Docker image size: 4.42GB
 * Git commit SHA: [4b830d5897d8f114009dab2945e8b339dba3cd78](https://github.com/jupyter/docker-stacks/commit/4b830d5897d8f114009dab2945e8b339dba3cd78)
@@ -142,7 +142,7 @@ gsl                       2.7                  he838d99_0    conda-forge
 gxx_impl_linux-64         10.3.0              hf2f2afa_16    conda-forge
 gxx_linux-64              10.3.0               h2593f52_9    conda-forge
 h5py                      3.6.0           nompi_py39h7e08c79_100    conda-forge
-harfbuzz                  4.2.0                hf9f4e7c_1    conda-forge
+harfbuzz                  4.2.1                hf9f4e7c_0    conda-forge
 hdf5                      1.12.1          nompi_h2386368_104    conda-forge
 heapdict                  1.0.1                      py_0    conda-forge
 icu                       70.1                 h27087fc_0    conda-forge
@@ -150,6 +150,7 @@ idna                      3.3                pyhd8ed1ab_0    conda-forge
 imagecodecs               2022.2.22        py39h9c0c3a3_4    conda-forge
 imageio                   2.17.0             pyhcf75d05_0    conda-forge
 importlib-metadata        4.11.3           py39hf3d152e_1    conda-forge
+importlib_metadata        4.11.3               hd8ed1ab_1    conda-forge
 importlib_resources       5.7.1              pyhd8ed1ab_0    conda-forge
 ipykernel                 6.13.0           py39hef51801_0    conda-forge
 ipympl                    0.9.0              pyhd8ed1ab_0    conda-forge
@@ -171,7 +172,7 @@ jupyterhub                2.2.2              pyhd8ed1ab_1    conda-forge
 jupyterhub-base           2.2.2              pyhd8ed1ab_1    conda-forge
 jupyterlab                3.3.4              pyhd8ed1ab_0    conda-forge
 jupyterlab_pygments       0.2.2              pyhd8ed1ab_0    conda-forge
-jupyterlab_server         2.12.0             pyhd8ed1ab_0    conda-forge
+jupyterlab_server         2.13.0             pyhd8ed1ab_1    conda-forge
 jupyterlab_widgets        1.1.0              pyhd8ed1ab_0    conda-forge
 jxrlib                    1.1                  h7f98852_2    conda-forge
 kernel-headers_linux-64   2.6.32              he073ed8_15    conda-forge
@@ -195,12 +196,12 @@ libedit                   3.1.20191231         he28a2e2_2    conda-forge
 libev                     4.33                 h516909a_1    conda-forge
 libffi                    3.4.2                h7f98852_5    conda-forge
 libgcc-devel_linux-64     10.3.0              he6cfe16_16    conda-forge
-libgcc-ng                 11.2.0              h1d223b6_15    conda-forge
+libgcc-ng                 11.2.0              h1d223b6_16    conda-forge
 libgfortran-ng            11.2.0              h69a702a_16    conda-forge
 libgfortran5              11.2.0              h5c6108e_16    conda-forge
 libgit2                   1.4.3                h6529ace_0    conda-forge
 libglib                   2.70.2               h174f98d_4    conda-forge
-libgomp                   11.2.0              h1d223b6_15    conda-forge
+libgomp                   11.2.0              h1d223b6_16    conda-forge
 libiconv                  1.16                 h516909a_0    conda-forge
 liblapack                 3.9.0           14_linux64_openblas    conda-forge
 liblapacke                3.9.0           14_linux64_openblas    conda-forge
@@ -217,7 +218,7 @@ libsodium                 1.0.18               h36c2ea0_1    conda-forge
 libsolv                   0.7.22               h6239696_0    conda-forge
 libssh2                   1.10.0               ha56f1ee_2    conda-forge
 libstdcxx-devel_linux-64  10.3.0              he6cfe16_16    conda-forge
-libstdcxx-ng              11.2.0              he4da1e4_15    conda-forge
+libstdcxx-ng              11.2.0              he4da1e4_16    conda-forge
 libtiff                   4.3.0                h542a066_3    conda-forge
 libuuid                   2.32.1            h7f98852_1000    conda-forge
 libuv                     1.43.0               h7f98852_0    conda-forge
@@ -611,7 +612,7 @@ adwaita-icon-theme/now 3.36.1-2ubuntu0.20.04.2 all [installed,local]
 apt/now 2.0.6 amd64 [installed,local]
 base-files/now 11ubuntu5.5 amd64 [installed,local]
 base-passwd/now 3.5.47 amd64 [installed,local]
-bash/now 5.0-6ubuntu1.1 amd64 [installed,local]
+bash/now 5.0-6ubuntu1.2 amd64 [installed,local]
 binutils-common/now 2.34-6ubuntu1.3 amd64 [installed,local]
 binutils-x86-64-linux-gnu/now 2.34-6ubuntu1.3 amd64 [installed,local]
 binutils/now 2.34-6ubuntu1.3 amd64 [installed,local]

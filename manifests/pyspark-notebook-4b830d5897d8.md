@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2022-04-24T14:45:02Z
+* Build datetime: 2022-04-25T05:16:48Z
 * Docker image: jupyter/pyspark-notebook:4b830d5897d8
 * Docker image size: 3.79GB
 * Git commit SHA: [4b830d5897d8f114009dab2945e8b339dba3cd78](https://github.com/jupyter/docker-stacks/commit/4b830d5897d8f114009dab2945e8b339dba3cd78)
@@ -52,7 +52,7 @@ Python 3.9.10
 #
 # Name                    Version                   Build  Channel
 _libgcc_mutex             0.1                 conda_forge    conda-forge
-_openmp_mutex             4.5                      1_llvm    conda-forge
+_openmp_mutex             4.5                  2_kmp_llvm    conda-forge
 abseil-cpp                20210324.2           h9c3ff4c_0    conda-forge
 alembic                   1.7.7              pyhd8ed1ab_0    conda-forge
 altair                    4.2.0              pyhd8ed1ab_1    conda-forge
@@ -118,7 +118,7 @@ distributed               2022.4.1           pyhd8ed1ab_0    conda-forge
 entrypoints               0.4                pyhd8ed1ab_0    conda-forge
 executing                 0.8.3              pyhd8ed1ab_0    conda-forge
 flit-core                 3.7.1              pyhd8ed1ab_0    conda-forge
-fonttools                 4.32.0           py39hb9d737c_0    conda-forge
+fonttools                 4.33.2           py39hb9d737c_0    conda-forge
 freetype                  2.10.4               h0708190_1    conda-forge
 fsspec                    2022.3.0           pyhd8ed1ab_0    conda-forge
 gflags                    2.2.2             he1b5a44_1004    conda-forge
@@ -136,6 +136,7 @@ idna                      3.3                pyhd8ed1ab_0    conda-forge
 imagecodecs               2022.2.22        py39h9c0c3a3_4    conda-forge
 imageio                   2.17.0             pyhcf75d05_0    conda-forge
 importlib-metadata        4.11.3           py39hf3d152e_1    conda-forge
+importlib_metadata        4.11.3               hd8ed1ab_1    conda-forge
 importlib_resources       5.7.1              pyhd8ed1ab_0    conda-forge
 ipykernel                 6.13.0           py39hef51801_0    conda-forge
 ipympl                    0.9.0              pyhd8ed1ab_0    conda-forge
@@ -157,7 +158,7 @@ jupyterhub                2.2.2              pyhd8ed1ab_1    conda-forge
 jupyterhub-base           2.2.2              pyhd8ed1ab_1    conda-forge
 jupyterlab                3.3.4              pyhd8ed1ab_0    conda-forge
 jupyterlab_pygments       0.2.2              pyhd8ed1ab_0    conda-forge
-jupyterlab_server         2.12.0             pyhd8ed1ab_0    conda-forge
+jupyterlab_server         2.13.0             pyhd8ed1ab_1    conda-forge
 jupyterlab_widgets        1.1.0              pyhd8ed1ab_0    conda-forge
 jxrlib                    1.1                  h7f98852_2    conda-forge
 keyutils                  1.6.1                h166bdaf_0    conda-forge
@@ -181,10 +182,10 @@ libedit                   3.1.20191231         he28a2e2_2    conda-forge
 libev                     4.33                 h516909a_1    conda-forge
 libevent                  2.1.10               h9b69904_4    conda-forge
 libffi                    3.4.2                h7f98852_5    conda-forge
-libgcc-ng                 11.2.0              h1d223b6_15    conda-forge
-libgfortran-ng            11.2.0              h69a702a_15    conda-forge
-libgfortran5              11.2.0              h5c6108e_15    conda-forge
-libgomp                   11.2.0              h1d223b6_15    conda-forge
+libgcc-ng                 11.2.0              h1d223b6_16    conda-forge
+libgfortran-ng            11.2.0              h69a702a_16    conda-forge
+libgfortran5              11.2.0              h5c6108e_16    conda-forge
+libgomp                   11.2.0              h1d223b6_16    conda-forge
 libgoogle-cloud           1.35.0               h6945097_2    conda-forge
 libiconv                  1.16                 h516909a_0    conda-forge
 liblapack                 3.9.0           14_linux64_openblas    conda-forge
@@ -200,7 +201,7 @@ libprotobuf               3.19.4               h780b84a_0    conda-forge
 libsodium                 1.0.18               h36c2ea0_1    conda-forge
 libsolv                   0.7.22               h6239696_0    conda-forge
 libssh2                   1.10.0               ha56f1ee_2    conda-forge
-libstdcxx-ng              11.2.0              he4da1e4_15    conda-forge
+libstdcxx-ng              11.2.0              he4da1e4_16    conda-forge
 libthrift                 0.16.0               h519c5ea_1    conda-forge
 libtiff                   4.3.0                h542a066_3    conda-forge
 libutf8proc               2.7.0                h7f98852_0    conda-forge
@@ -214,7 +215,7 @@ libzlib                   1.2.11            h166bdaf_1014    conda-forge
 libzopfli                 1.0.3                h9c3ff4c_0    conda-forge
 llvm-openmp               13.0.1               he0ac6c6_1    conda-forge
 llvmlite                  0.38.0           py39h7d9a04d_1    conda-forge
-locket                    0.2.0                      py_2    conda-forge
+locket                    1.0.0              pyhd8ed1ab_0    conda-forge
 lz4                       4.0.0            py39h029007f_1    conda-forge
 lz4-c                     1.9.3                h9c3ff4c_1    conda-forge
 lzo                       2.10              h516909a_1000    conda-forge
@@ -320,7 +321,7 @@ sympy                     1.10.1           py39hf3d152e_0    conda-forge
 tblib                     1.7.0              pyhd8ed1ab_0    conda-forge
 terminado                 0.13.3           py39hf3d152e_1    conda-forge
 threadpoolctl             3.1.0              pyh8a188c0_0    conda-forge
-tifffile                  2022.4.8           pyhd8ed1ab_0    conda-forge
+tifffile                  2022.4.22          pyhd8ed1ab_0    conda-forge
 tinycss2                  1.1.1              pyhd8ed1ab_0    conda-forge
 tk                        8.6.12               h27826a3_0    conda-forge
 toolz                     0.11.2             pyhd8ed1ab_0    conda-forge
@@ -362,7 +363,7 @@ adwaita-icon-theme/now 3.36.1-2ubuntu0.20.04.2 all [installed,local]
 apt/now 2.0.6 amd64 [installed,local]
 base-files/now 11ubuntu5.5 amd64 [installed,local]
 base-passwd/now 3.5.47 amd64 [installed,local]
-bash/now 5.0-6ubuntu1.1 amd64 [installed,local]
+bash/now 5.0-6ubuntu1.2 amd64 [installed,local]
 binutils-common/now 2.34-6ubuntu1.3 amd64 [installed,local]
 binutils-x86-64-linux-gnu/now 2.34-6ubuntu1.3 amd64 [installed,local]
 binutils/now 2.34-6ubuntu1.3 amd64 [installed,local]
