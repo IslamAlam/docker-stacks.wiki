@@ -16,7 +16,7 @@ and use a text editor to change the content.
 # Jupyter Docker Stacks build manifests
 
 Welcome!
-Please see <https://jupyter-docker-stacks.readthedocs.io/en/latest/> for help with
+Please see [the documentation](https://jupyter-docker-stacks.readthedocs.io/en/latest/) for help with
 using, contributing to, and maintaining the Jupyter Docker stacks images.
 
 ## Build History
