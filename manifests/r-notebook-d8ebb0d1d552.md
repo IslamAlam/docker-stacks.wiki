@@ -2,9 +2,9 @@
 
 ## Build Info
 
-* Build datetime: 2022-05-03T16:15:40Z
+* Build datetime: 2022-05-05T13:40:46Z
 * Docker image: jupyter/r-notebook:d8ebb0d1d552
-* Docker image size: 2.64GB
+* Docker image size: 2.65GB
 * Git commit SHA: [d8ebb0d1d55253ed87af6e59ec5546299ad76469](https://github.com/jupyter/docker-stacks/commit/d8ebb0d1d55253ed87af6e59ec5546299ad76469)
 * Git commit message:
 ```
@@ -175,7 +175,7 @@ libuuid                   2.32.1            h7f98852_1000    conda-forge
 libuv                     1.43.0               h7f98852_0    conda-forge
 libwebp-base              1.2.2                h7f98852_1    conda-forge
 libxcb                    1.13              h7f98852_1004    conda-forge
-libxml2                   2.9.13               h22db469_0    conda-forge
+libxml2                   2.9.14               h22db469_0    conda-forge
 libzlib                   1.2.11            h166bdaf_1014    conda-forge
 lz4-c                     1.9.3                h9c3ff4c_1    conda-forge
 lzo                       2.10              h516909a_1000    conda-forge
@@ -197,7 +197,7 @@ nodejs                    17.9.0               h96d913c_0    conda-forge
 notebook                  6.4.11             pyha770c72_0    conda-forge
 notebook-shim             0.1.0              pyhd8ed1ab_0    conda-forge
 oauthlib                  3.2.0              pyhd8ed1ab_0    conda-forge
-openssl                   1.1.1n               h166bdaf_0    conda-forge
+openssl                   1.1.1o               h166bdaf_0    conda-forge
 packaging                 21.3               pyhd8ed1ab_0    conda-forge
 pamela                    1.0.0                      py_0    conda-forge
 pandoc                    2.18                 ha770c72_0    conda-forge
@@ -287,7 +287,7 @@ r-foreach                 1.5.2             r41hc72bb7e_0    conda-forge
 r-forecast                8.16              r41hcec875b_0    conda-forge
 r-fracdiff                1.5_1             r41hb699f27_1    conda-forge
 r-fs                      1.5.2             r41h7525677_1    conda-forge
-r-furrr                   0.2.3             r41hc72bb7e_0    conda-forge
+r-furrr                   0.3.0             r41hc72bb7e_0    conda-forge
 r-future                  1.25.0            r41hc72bb7e_0    conda-forge
 r-future.apply            1.9.0             r41hc72bb7e_0    conda-forge
 r-gargle                  1.2.0             r41hc72bb7e_0    conda-forge
@@ -312,7 +312,7 @@ r-hms                     1.1.1             r41hc72bb7e_0    conda-forge
 r-htmltools               0.5.2             r41h03ef668_0    conda-forge
 r-htmlwidgets             1.5.4             r41hc72bb7e_0    conda-forge
 r-httpuv                  1.6.5             r41h03ef668_0    conda-forge
-r-httr                    1.4.2             r41hc72bb7e_0    conda-forge
+r-httr                    1.4.3             r41hc72bb7e_0    conda-forge
 r-ids                     1.0.1             r41hc72bb7e_1    conda-forge
 r-infer                   1.0.0             r41hc72bb7e_0    conda-forge
 r-ini                     0.3.1           r41hc72bb7e_1003    conda-forge
@@ -945,7 +945,7 @@ foreach       "foreach"       "1.5.2"
 forecast      "forecast"      "8.16"      
 fracdiff      "fracdiff"      "1.5-1"     
 fs            "fs"            "1.5.2"     
-furrr         "furrr"         "0.2.3"     
+furrr         "furrr"         "0.3.0"     
 future        "future"        "1.25.0"    
 future.apply  "future.apply"  "1.9.0"     
 gargle        "gargle"        "1.2.0"     
@@ -973,7 +973,7 @@ hms           "hms"           "1.1.1"
 htmltools     "htmltools"     "0.5.2"     
 htmlwidgets   "htmlwidgets"   "1.5.4"     
 httpuv        "httpuv"        "1.6.5"     
-httr          "httr"          "1.4.2"     
+httr          "httr"          "1.4.3"     
 ids           "ids"           "1.0.1"     
 infer         "infer"         "1.0.0"     
 ini           "ini"           "0.3.1"     

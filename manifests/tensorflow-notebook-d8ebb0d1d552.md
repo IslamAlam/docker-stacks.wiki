@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2022-05-03T16:16:04Z
+* Build datetime: 2022-05-05T13:41:05Z
 * Docker image: jupyter/tensorflow-notebook:d8ebb0d1d552
 * Docker image size: 7.65GB
 * Git commit SHA: [d8ebb0d1d55253ed87af6e59ec5546299ad76469](https://github.com/jupyter/docker-stacks/commit/d8ebb0d1d55253ed87af6e59ec5546299ad76469)
@@ -139,7 +139,7 @@ heapdict                  1.0.1                      py_0    conda-forge
 icu                       69.1                 h9c3ff4c_0    conda-forge
 idna                      3.3                pyhd8ed1ab_0    conda-forge
 imagecodecs               2022.2.22        py39h9c0c3a3_4    conda-forge
-imageio                   2.15.0             pyhcf75d05_0    conda-forge
+imageio                   2.19.0             pyhcf75d05_1    conda-forge
 importlib-metadata        4.11.3           py39hf3d152e_1    conda-forge
 importlib_metadata        4.11.3               hd8ed1ab_1    conda-forge
 importlib_resources       5.7.1              pyhd8ed1ab_0    conda-forge
@@ -225,7 +225,7 @@ mako                      1.2.0              pyhd8ed1ab_1    conda-forge
 mamba                     0.23.0           py39hfa8f2c8_1    conda-forge
 markdown                  3.3.6              pyhd8ed1ab_0    conda-forge
 markupsafe                2.1.1            py39hb9d737c_1    conda-forge
-matplotlib-base           3.5.1            py39h2fa2bec_0    conda-forge
+matplotlib-base           3.5.2            py39h700656a_0    conda-forge
 matplotlib-inline         0.1.3              pyhd8ed1ab_0    conda-forge
 mistune                   0.8.4           py39h3811e60_1005    conda-forge
 mock                      4.0.3            py39hf3d152e_3    conda-forge
@@ -255,7 +255,7 @@ numpy                     1.19.5           py39hd249d9e_3    conda-forge
 oauthlib                  3.2.0              pyhd8ed1ab_0    conda-forge
 openblas                  0.3.20          pthreads_h320a7e8_0    conda-forge
 openjpeg                  2.4.0                hb52868f_1    conda-forge
-openssl                   1.1.1n               h166bdaf_0    conda-forge
+openssl                   1.1.1o               h166bdaf_0    conda-forge
 opt_einsum                3.3.0              pyhd8ed1ab_1    conda-forge
 packaging                 21.3               pyhd8ed1ab_0    conda-forge
 pamela                    1.0.0                      py_0    conda-forge
@@ -337,7 +337,7 @@ tensorflow-estimator      2.6.2           cuda112py39h9333c2f_1    conda-forge
 termcolor                 1.1.0                      py_2    conda-forge
 terminado                 0.13.3           py39hf3d152e_1    conda-forge
 threadpoolctl             3.1.0              pyh8a188c0_0    conda-forge
-tifffile                  2022.4.28          pyhd8ed1ab_0    conda-forge
+tifffile                  2022.5.4           pyhd8ed1ab_0    conda-forge
 tinycss2                  1.1.1              pyhd8ed1ab_0    conda-forge
 tk                        8.6.12               h27826a3_0    conda-forge
 toolz                     0.11.2             pyhd8ed1ab_0    conda-forge
@@ -352,7 +352,7 @@ urllib3                   1.26.9             pyhd8ed1ab_0    conda-forge
 wcwidth                   0.2.5              pyh9f0ad1d_2    conda-forge
 webencodings              0.5.1                      py_1    conda-forge
 websocket-client          1.3.2              pyhd8ed1ab_0    conda-forge
-werkzeug                  2.1.2              pyhd8ed1ab_0    conda-forge
+werkzeug                  2.1.2              pyhd8ed1ab_1    conda-forge
 wheel                     0.37.1             pyhd8ed1ab_0    conda-forge
 widgetsnbextension        3.6.0            py39hf3d152e_0    conda-forge
 wrapt                     1.12.1           py39h3811e60_3    conda-forge
@@ -672,8 +672,8 @@ libseccomp2/now 2.5.1-1ubuntu1~20.04.2 amd64 [installed,local]
 libselinux1/now 3.0-1build2 amd64 [installed,local]
 libsemanage-common/now 3.0-1build2 all [installed,local]
 libsemanage1/now 3.0-1build2 amd64 [installed,local]
-libsensors-config/now 1:3.6.0-2ubuntu1 all [installed,local]
-libsensors5/now 1:3.6.0-2ubuntu1 amd64 [installed,local]
+libsensors-config/now 1:3.6.0-2ubuntu1.1 all [installed,local]
+libsensors5/now 1:3.6.0-2ubuntu1.1 amd64 [installed,local]
 libsepol1/now 3.0-1ubuntu0.1 amd64 [installed,local]
 libserd-0-0/now 0.30.2-1 amd64 [installed,local]
 libshine3/now 3.1.1-2 amd64 [installed,local]

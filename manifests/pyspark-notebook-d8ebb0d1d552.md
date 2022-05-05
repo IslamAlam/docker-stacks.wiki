@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2022-05-03T16:16:34Z
+* Build datetime: 2022-05-05T13:41:30Z
 * Docker image: jupyter/pyspark-notebook:d8ebb0d1d552
 * Docker image size: 3.8GB
 * Git commit SHA: [d8ebb0d1d55253ed87af6e59ec5546299ad76469](https://github.com/jupyter/docker-stacks/commit/d8ebb0d1d55253ed87af6e59ec5546299ad76469)
@@ -108,13 +108,13 @@ cryptography              36.0.2           py39hd97740a_1    conda-forge
 cycler                    0.11.0             pyhd8ed1ab_0    conda-forge
 cython                    0.29.28          py39h5a03fae_2    conda-forge
 cytoolz                   0.11.2           py39hb9d737c_2    conda-forge
-dask                      2022.4.2           pyhd8ed1ab_0    conda-forge
-dask-core                 2022.4.2           pyhd8ed1ab_0    conda-forge
+dask                      2022.5.0           pyhd8ed1ab_0    conda-forge
+dask-core                 2022.5.0           pyhd8ed1ab_0    conda-forge
 debugpy                   1.6.0            py39h5a03fae_0    conda-forge
 decorator                 5.1.1              pyhd8ed1ab_0    conda-forge
 defusedxml                0.7.1              pyhd8ed1ab_0    conda-forge
 dill                      0.3.4              pyhd8ed1ab_0    conda-forge
-distributed               2022.4.2           pyhd8ed1ab_0    conda-forge
+distributed               2022.5.0           pyhd8ed1ab_0    conda-forge
 entrypoints               0.4                pyhd8ed1ab_0    conda-forge
 executing                 0.8.3              pyhd8ed1ab_0    conda-forge
 flit-core                 3.7.1              pyhd8ed1ab_0    conda-forge
@@ -134,7 +134,7 @@ heapdict                  1.0.1                      py_0    conda-forge
 icu                       70.1                 h27087fc_0    conda-forge
 idna                      3.3                pyhd8ed1ab_0    conda-forge
 imagecodecs               2022.2.22        py39h9c0c3a3_4    conda-forge
-imageio                   2.18.0             pyhcf75d05_0    conda-forge
+imageio                   2.19.0             pyhcf75d05_0    conda-forge
 importlib-metadata        4.11.3           py39hf3d152e_1    conda-forge
 importlib_metadata        4.11.3               hd8ed1ab_1    conda-forge
 importlib_resources       5.7.1              pyhd8ed1ab_0    conda-forge
@@ -210,7 +210,7 @@ libuv                     1.43.0               h7f98852_0    conda-forge
 libwebp                   1.2.2                h3452ae3_0    conda-forge
 libwebp-base              1.2.2                h7f98852_1    conda-forge
 libxcb                    1.13              h7f98852_1004    conda-forge
-libxml2                   2.9.13               h22db469_0    conda-forge
+libxml2                   2.9.14               h22db469_0    conda-forge
 libzlib                   1.2.11            h166bdaf_1014    conda-forge
 libzopfli                 1.0.3                h9c3ff4c_0    conda-forge
 llvm-openmp               14.0.3               he0ac6c6_0    conda-forge
@@ -249,7 +249,7 @@ numpy                     1.21.6           py39h18676bf_0    conda-forge
 oauthlib                  3.2.0              pyhd8ed1ab_0    conda-forge
 openblas                  0.3.20          pthreads_h320a7e8_0    conda-forge
 openjpeg                  2.4.0                hb52868f_1    conda-forge
-openssl                   1.1.1n               h166bdaf_0    conda-forge
+openssl                   1.1.1o               h166bdaf_0    conda-forge
 orc                       1.7.3                h1be678f_0    conda-forge
 packaging                 21.3               pyhd8ed1ab_0    conda-forge
 pamela                    1.0.0                      py_0    conda-forge

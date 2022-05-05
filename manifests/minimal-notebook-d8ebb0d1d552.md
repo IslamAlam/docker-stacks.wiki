@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2022-05-03T16:15:31Z
+* Build datetime: 2022-05-05T13:40:38Z
 * Docker image: jupyter/minimal-notebook:d8ebb0d1d552
 * Docker image size: 1.47GB
 * Git commit SHA: [d8ebb0d1d55253ed87af6e59ec5546299ad76469](https://github.com/jupyter/docker-stacks/commit/d8ebb0d1d55253ed87af6e59ec5546299ad76469)
@@ -129,7 +129,7 @@ libssh2                   1.10.0               ha56f1ee_2    conda-forge
 libstdcxx-ng              11.2.0              he4da1e4_16    conda-forge
 libuuid                   2.32.1            h7f98852_1000    conda-forge
 libuv                     1.43.0               h7f98852_0    conda-forge
-libxml2                   2.9.13               h22db469_0    conda-forge
+libxml2                   2.9.14               h22db469_0    conda-forge
 libzlib                   1.2.11            h166bdaf_1014    conda-forge
 lz4-c                     1.9.3                h9c3ff4c_1    conda-forge
 lzo                       2.10              h516909a_1000    conda-forge
@@ -422,7 +422,7 @@ libsepol1/now 3.0-1ubuntu0.1 amd64 [installed,local]
 libsigc++-2.0-0v5/now 2.10.2-1build1 amd64 [installed,local]
 libsm6/now 2:1.2.3-1 amd64 [installed,local]
 libsmartcols1/now 2.34-0.1ubuntu9.3 amd64 [installed,local]
-libsqlite3-0/now 3.31.1-4ubuntu0.2 amd64 [installed,local]
+libsqlite3-0/now 3.31.1-4ubuntu0.3 amd64 [installed,local]
 libss2/now 1.45.5-2ubuntu1 amd64 [installed,local]
 libssh-4/now 0.9.3-2ubuntu2.2 amd64 [installed,local]
 libssl1.1/now 1.1.1f-1ubuntu2.12 amd64 [installed,local]
