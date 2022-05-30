@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2022-05-29T17:22:57Z
+* Build datetime: 2022-05-30T05:41:44Z
 * Docker image: jupyter/scipy-notebook:872b0256f345
 * Docker image size: 3GB
 * Git commit SHA: [872b0256f345fa8abb623488ab632af2ed59b0a8](https://github.com/jupyter/docker-stacks/commit/872b0256f345fa8abb623488ab632af2ed59b0a8)
@@ -129,7 +129,7 @@ importlib_metadata        4.11.4               hd8ed1ab_0    conda-forge
 importlib_resources       5.7.1              pyhd8ed1ab_1    conda-forge
 ipykernel                 6.13.0          py310hfdc917e_0    conda-forge
 ipympl                    0.9.1              pyhd8ed1ab_0    conda-forge
-ipython                   8.3.0           py310hff52083_0    conda-forge
+ipython                   8.4.0           py310hff52083_0    conda-forge
 ipython_genutils          0.2.0                      py_1    conda-forge
 ipywidgets                7.7.0              pyhd8ed1ab_0    conda-forge
 jedi                      0.18.1          py310hff52083_1    conda-forge

@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2022-05-29T17:22:25Z
+* Build datetime: 2022-05-30T05:41:12Z
 * Docker image: jupyter/base-notebook:872b0256f345
 * Docker image size: 846MB
 * Git commit SHA: [872b0256f345fa8abb623488ab632af2ed59b0a8](https://github.com/jupyter/docker-stacks/commit/872b0256f345fa8abb623488ab632af2ed59b0a8)
