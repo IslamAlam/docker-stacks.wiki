@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2022-05-31T10:29:10Z
+* Build datetime: 2022-05-31T18:12:31Z
 * Docker image: jupyter/minimal-notebook:5e1a27a81278
 * Docker image size: 1.5GB
 * Git commit SHA: [5e1a27a812789731155b618d3a39147ce3c5a403](https://github.com/jupyter/docker-stacks/commit/5e1a27a812789731155b618d3a39147ce3c5a403)
@@ -294,7 +294,7 @@ libcom-err2/now 1.45.5-2ubuntu1 amd64 [installed,local]
 libcommons-logging-java/now 1.2-2 all [installed,local]
 libcommons-parent-java/now 43-1 all [installed,local]
 libcrypt1/now 1:4.4.10-10ubuntu4 amd64 [installed,local]
-libcups2/now 2.3.1-9ubuntu1.1 amd64 [installed,local]
+libcups2/now 2.3.1-9ubuntu1.2 amd64 [installed,local]
 libcurl3-gnutls/now 7.68.0-1ubuntu2.11 amd64 [installed,local]
 libdatrie1/now 0.2.12-3 amd64 [installed,local]
 libdb5.3/now 5.3.28+dfsg1-0.6ubuntu2 amd64 [installed,local]

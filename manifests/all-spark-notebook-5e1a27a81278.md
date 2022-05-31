@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2022-05-31T10:30:14Z
+* Build datetime: 2022-05-31T18:13:48Z
 * Docker image: jupyter/all-spark-notebook:5e1a27a81278
 * Docker image size: 4.55GB
 * Git commit SHA: [5e1a27a812789731155b618d3a39147ce3c5a403](https://github.com/jupyter/docker-stacks/commit/5e1a27a812789731155b618d3a39147ce3c5a403)
@@ -234,7 +234,7 @@ libssh2                   1.10.0               ha56f1ee_2    conda-forge
 libstdcxx-devel_linux-64  10.3.0              he6cfe16_16    conda-forge
 libstdcxx-ng              12.1.0              ha89aaad_16    conda-forge
 libthrift                 0.16.0               h519c5ea_1    conda-forge
-libtiff                   4.3.0                h0fcbabc_4    conda-forge
+libtiff                   4.4.0                h0fcbabc_0    conda-forge
 libutf8proc               2.7.0                h7f98852_0    conda-forge
 libuuid                   2.32.1            h7f98852_1000    conda-forge
 libuv                     1.43.0               h7f98852_0    conda-forge
@@ -298,7 +298,7 @@ pcre                      8.45                 h9c3ff4c_0    conda-forge
 pcre2                     10.37                h032f7d1_0    conda-forge
 pexpect                   4.8.0              pyh9f0ad1d_2    conda-forge
 pickleshare               0.7.5                   py_1003    conda-forge
-pillow                    9.1.1           py310he619898_0    conda-forge
+pillow                    9.1.1           py310he619898_1    conda-forge
 pip                       22.1.1             pyhd8ed1ab_0    conda-forge
 pixman                    0.40.0               h36c2ea0_0    conda-forge
 portalocker               2.4.0           py310hff52083_0    conda-forge
