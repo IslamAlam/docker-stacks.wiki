@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2022-06-02T14:11:39Z
+* Build datetime: 2022-06-06T05:39:41Z
 * Docker image: jupyter/r-notebook:5cd0b55db86f
 * Docker image size: 2.68GB
 * Git commit SHA: [5cd0b55db86ff0ce3918a4b2addde5d9434cf62e](https://github.com/jupyter/docker-stacks/commit/5cd0b55db86ff0ce3918a4b2addde5d9434cf62e)
@@ -54,7 +54,7 @@ Python 3.10.4
 _libgcc_mutex             0.1                 conda_forge    conda-forge
 _openmp_mutex             4.5                       2_gnu    conda-forge
 _r-mutex                  1.0.1               anacondar_1    conda-forge
-alembic                   1.7.7              pyhd8ed1ab_0    conda-forge
+alembic                   1.8.0              pyhd8ed1ab_0    conda-forge
 anyio                     3.6.1           py310hff52083_0    conda-forge
 argon2-cffi               21.3.0             pyhd8ed1ab_0    conda-forge
 argon2-cffi-bindings      21.2.0          py310h5764c6d_2    conda-forge
@@ -125,7 +125,7 @@ jedi                      0.18.1          py310hff52083_1    conda-forge
 jinja2                    3.1.2              pyhd8ed1ab_0    conda-forge
 jpeg                      9e                   h166bdaf_1    conda-forge
 json5                     0.9.5              pyh9f0ad1d_0    conda-forge
-jsonschema                4.5.1              pyhd8ed1ab_0    conda-forge
+jsonschema                4.6.0              pyhd8ed1ab_0    conda-forge
 jupyter_client            7.3.1              pyhd8ed1ab_0    conda-forge
 jupyter_core              4.10.0          py310hff52083_0    conda-forge
 jupyter_server            1.17.0             pyhd8ed1ab_0    conda-forge
@@ -157,8 +157,8 @@ libglib                   2.70.2               h174f98d_4    conda-forge
 libgomp                   12.1.0              h8d9b700_16    conda-forge
 libiconv                  1.16                 h516909a_0    conda-forge
 liblapack                 3.9.0           14_linux64_openblas    conda-forge
-libmamba                  0.23.3               hd8a31e3_1    conda-forge
-libmambapy                0.23.3          py310hab0e683_1    conda-forge
+libmamba                  0.24.0               hd8a31e3_1    conda-forge
+libmambapy                0.24.0          py310hab0e683_1    conda-forge
 libnghttp2                1.47.0               h727a467_0    conda-forge
 libnsl                    2.0.0                h7f98852_0    conda-forge
 libopenblas               0.3.20          pthreads_h78a6416_0    conda-forge
@@ -180,12 +180,12 @@ lz4-c                     1.9.3                h9c3ff4c_1    conda-forge
 lzo                       2.10              h516909a_1000    conda-forge
 make                      4.3                  hd18ef5c_1    conda-forge
 mako                      1.2.0              pyhd8ed1ab_1    conda-forge
-mamba                     0.23.3          py310hf87f941_1    conda-forge
+mamba                     0.24.0          py310hf87f941_1    conda-forge
 markupsafe                2.1.1           py310h5764c6d_1    conda-forge
 matplotlib-inline         0.1.3              pyhd8ed1ab_0    conda-forge
 mistune                   0.8.4           py310h6acc77f_1005    conda-forge
 nbclassic                 0.3.7              pyhd8ed1ab_0    conda-forge
-nbclient                  0.6.3              pyhd8ed1ab_0    conda-forge
+nbclient                  0.6.4              pyhd8ed1ab_1    conda-forge
 nbconvert                 6.5.0              pyhd8ed1ab_0    conda-forge
 nbconvert-core            6.5.0              pyhd8ed1ab_0    conda-forge
 nbconvert-pandoc          6.5.0              pyhd8ed1ab_0    conda-forge
@@ -264,7 +264,7 @@ r-crosstalk               1.2.0             r41hc72bb7e_0    conda-forge
 r-curl                    4.3.2             r41hcfec24a_0    conda-forge
 r-data.table              1.14.2            r41hcfec24a_0    conda-forge
 r-dbi                     1.1.2             r41hc72bb7e_0    conda-forge
-r-dbplyr                  2.1.1             r41hc72bb7e_0    conda-forge
+r-dbplyr                  2.2.0             r41hc72bb7e_0    conda-forge
 r-desc                    1.4.1             r41hc72bb7e_0    conda-forge
 r-devtools                2.4.3             r41hc72bb7e_0    conda-forge
 r-dials                   0.1.1             r41hc72bb7e_0    conda-forge
@@ -315,7 +315,7 @@ r-httr                    1.4.3             r41hc72bb7e_0    conda-forge
 r-ids                     1.0.1             r41hc72bb7e_1    conda-forge
 r-infer                   1.0.0             r41hc72bb7e_0    conda-forge
 r-ini                     0.3.1           r41hc72bb7e_1003    conda-forge
-r-ipred                   0.9_12            r41hcfec24a_0    conda-forge
+r-ipred                   0.9_13            r41h06615bd_0    conda-forge
 r-irdisplay               1.1               r41hd8ed1ab_0    conda-forge
 r-irkernel                1.3               r41hc72bb7e_0    conda-forge
 r-isoband                 0.2.5             r41h03ef668_0    conda-forge
@@ -365,7 +365,7 @@ r-proc                    1.18.0            r41h03ef668_0    conda-forge
 r-processx                3.5.3             r41h06615bd_0    conda-forge
 r-prodlim                 2019.11.13        r41h03ef668_1    conda-forge
 r-progress                1.2.2             r41hc72bb7e_2    conda-forge
-r-progressr               0.10.0            r41hc72bb7e_0    conda-forge
+r-progressr               0.10.1            r41hc72bb7e_0    conda-forge
 r-promises                1.2.0.1           r41h03ef668_0    conda-forge
 r-proxy                   0.4_26            r41hcfec24a_0    conda-forge
 r-ps                      1.7.0             r41h06615bd_0    conda-forge
@@ -460,7 +460,7 @@ setuptools                62.3.2          py310hff52083_0    conda-forge
 six                       1.16.0             pyh6c4a22f_0    conda-forge
 sniffio                   1.2.0           py310hff52083_3    conda-forge
 soupsieve                 2.3.1              pyhd8ed1ab_0    conda-forge
-sqlalchemy                1.4.36          py310h5764c6d_0    conda-forge
+sqlalchemy                1.4.37          py310h5764c6d_0    conda-forge
 sqlite                    3.38.5               h4ff8645_0    conda-forge
 stack_data                0.2.0              pyhd8ed1ab_0    conda-forge
 sysroot_linux-64          2.12                he073ed8_15    conda-forge
@@ -470,7 +470,7 @@ tk                        8.6.12               h27826a3_0    conda-forge
 tktable                   2.10                 hb7b940f_3    conda-forge
 tornado                   6.1             py310h5764c6d_3    conda-forge
 tqdm                      4.64.0             pyhd8ed1ab_0    conda-forge
-traitlets                 5.2.1.post0        pyhd8ed1ab_0    conda-forge
+traitlets                 5.2.2.post1        pyhd8ed1ab_0    conda-forge
 tzdata                    2022a                h191b570_0    conda-forge
 unixodbc                  2.3.10               h583eb01_0    conda-forge
 urllib3                   1.26.9             pyhd8ed1ab_0    conda-forge
@@ -922,7 +922,7 @@ curl          "curl"          "4.3.2"
 data.table    "data.table"    "1.14.2"    
 datasets      "datasets"      "4.1.3"     
 DBI           "DBI"           "1.1.2"     
-dbplyr        "dbplyr"        "2.1.1"     
+dbplyr        "dbplyr"        "2.2.0"     
 desc          "desc"          "1.4.1"     
 devtools      "devtools"      "2.4.3"     
 dials         "dials"         "0.1.1"     
@@ -976,7 +976,7 @@ httr          "httr"          "1.4.3"
 ids           "ids"           "1.0.1"     
 infer         "infer"         "1.0.0"     
 ini           "ini"           "0.3.1"     
-ipred         "ipred"         "0.9-12"    
+ipred         "ipred"         "0.9-13"    
 IRdisplay     "IRdisplay"     "1.1"       
 IRkernel      "IRkernel"      "1.3"       
 isoband       "isoband"       "0.2.5"     
@@ -1028,7 +1028,7 @@ pROC          "pROC"          "1.18.0"
 processx      "processx"      "3.5.3"     
 prodlim       "prodlim"       "2019.11.13"
 progress      "progress"      "1.2.2"     
-progressr     "progressr"     "0.10.0"    
+progressr     "progressr"     "0.10.1"    
 promises      "promises"      "1.2.0.1"   
 proxy         "proxy"         "0.4-26"    
 ps            "ps"            "1.7.0"     
