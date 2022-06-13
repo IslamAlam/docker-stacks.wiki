@@ -2,9 +2,9 @@
 
 ## Build Info
 
-* Build datetime: 2022-06-06T05:39:21Z
+* Build datetime: 2022-06-13T05:29:33Z
 * Docker image: jupyter/base-notebook:5cd0b55db86f
-* Docker image size: 847MB
+* Docker image size: 822MB
 * Git commit SHA: [5cd0b55db86ff0ce3918a4b2addde5d9434cf62e](https://github.com/jupyter/docker-stacks/commit/5cd0b55db86ff0ce3918a4b2addde5d9434cf62e)
 * Git commit message:
 ```
@@ -24,7 +24,7 @@ Python 3.10.4
      active environment : None
        user config file : /home/jovyan/.condarc
  populated config files : /opt/conda/.condarc
-          conda version : 4.12.0
+          conda version : 4.13.0
     conda-build version : not installed
          python version : 3.10.4.final.0
        virtual packages : __linux=5.13.0=0
@@ -41,7 +41,7 @@ Python 3.10.4
        envs directories : /opt/conda/envs
                           /home/jovyan/.conda/envs
                platform : linux-64
-             user-agent : conda/4.12.0 requests/2.27.1 CPython/3.10.4 Linux/5.13.0-1025-azure ubuntu/20.04.4 glibc/2.31
+             user-agent : conda/4.13.0 requests/2.28.0 CPython/3.10.4 Linux/5.13.0-1025-azure ubuntu/20.04.4 glibc/2.31
                 UID:GID : 1000:100
              netrc file : None
            offline mode : False
@@ -76,7 +76,7 @@ certipy                   0.1.3                      py_0    conda-forge
 cffi                      1.15.0          py310h0fdd8cc_0    conda-forge
 charset-normalizer        2.0.12             pyhd8ed1ab_0    conda-forge
 colorama                  0.4.4              pyh9f0ad1d_0    conda-forge
-conda                     4.12.0          py310hff52083_0    conda-forge
+conda                     4.13.0          py310hff52083_1    conda-forge
 conda-package-handling    1.8.1           py310h5764c6d_1    conda-forge
 configurable-http-proxy   4.5.1           node17_h7e777a6_1    conda-forge
 cryptography              37.0.2          py310h597c629_0    conda-forge
@@ -92,20 +92,20 @@ idna                      3.3                pyhd8ed1ab_0    conda-forge
 importlib-metadata        4.11.4          py310hff52083_0    conda-forge
 importlib_metadata        4.11.4               hd8ed1ab_0    conda-forge
 importlib_resources       5.7.1              pyhd8ed1ab_1    conda-forge
-ipykernel                 6.13.0          py310hfdc917e_0    conda-forge
+ipykernel                 6.13.1          py310hfdc917e_0    conda-forge
 ipython                   8.4.0           py310hff52083_0    conda-forge
 ipython_genutils          0.2.0                      py_1    conda-forge
 jedi                      0.18.1          py310hff52083_1    conda-forge
 jinja2                    3.1.2              pyhd8ed1ab_1    conda-forge
 json5                     0.9.5              pyh9f0ad1d_0    conda-forge
 jsonschema                4.6.0              pyhd8ed1ab_0    conda-forge
-jupyter_client            7.3.1              pyhd8ed1ab_0    conda-forge
+jupyter_client            7.3.4              pyhd8ed1ab_0    conda-forge
 jupyter_core              4.10.0          py310hff52083_0    conda-forge
-jupyter_server            1.17.0             pyhd8ed1ab_0    conda-forge
+jupyter_server            1.17.1             pyhd8ed1ab_0    conda-forge
 jupyter_telemetry         0.1.0              pyhd8ed1ab_1    conda-forge
-jupyterhub                2.3.0              pyhd8ed1ab_0    conda-forge
-jupyterhub-base           2.3.0              pyhd8ed1ab_0    conda-forge
-jupyterlab                3.4.2              pyhd8ed1ab_0    conda-forge
+jupyterhub                2.3.1              pyhd8ed1ab_0    conda-forge
+jupyterhub-base           2.3.1              pyhd8ed1ab_0    conda-forge
+jupyterlab                3.4.3              pyhd8ed1ab_0    conda-forge
 jupyterlab_pygments       0.2.2              pyhd8ed1ab_0    conda-forge
 jupyterlab_server         2.14.0             pyhd8ed1ab_0    conda-forge
 keyutils                  1.6.1                h166bdaf_0    conda-forge
@@ -147,7 +147,7 @@ nbformat                  5.4.0              pyhd8ed1ab_0    conda-forge
 ncurses                   6.3                  h27087fc_1    conda-forge
 nest-asyncio              1.5.5              pyhd8ed1ab_0    conda-forge
 nodejs                    17.9.0               h96d913c_0    conda-forge
-notebook                  6.4.11             pyha770c72_0    conda-forge
+notebook                  6.4.12             pyha770c72_0    conda-forge
 notebook-shim             0.1.0              pyhd8ed1ab_0    conda-forge
 oauthlib                  3.2.0              pyhd8ed1ab_0    conda-forge
 openssl                   1.1.1o               h166bdaf_0    conda-forge
@@ -181,15 +181,15 @@ python-json-logger        2.0.1              pyh9f0ad1d_0    conda-forge
 python_abi                3.10                    2_cp310    conda-forge
 pytz                      2022.1             pyhd8ed1ab_0    conda-forge
 pyzmq                     23.1.0          py310h330234f_0    conda-forge
-readline                  8.1                  h46c0cb4_0    conda-forge
+readline                  8.1.2                h0f457ee_0    conda-forge
 reproc                    14.2.3               h7f98852_0    conda-forge
 reproc-cpp                14.2.3               h9c3ff4c_0    conda-forge
-requests                  2.27.1             pyhd8ed1ab_0    conda-forge
+requests                  2.28.0             pyhd8ed1ab_0    conda-forge
 ruamel.yaml               0.17.21         py310h5764c6d_1    conda-forge
 ruamel.yaml.clib          0.2.6           py310h5764c6d_1    conda-forge
 ruamel_yaml               0.15.80         py310h5764c6d_1007    conda-forge
 send2trash                1.8.0              pyhd8ed1ab_0    conda-forge
-setuptools                62.3.2          py310hff52083_0    conda-forge
+setuptools                62.3.4          py310hff52083_0    conda-forge
 six                       1.16.0             pyh6c4a22f_0    conda-forge
 sniffio                   1.2.0           py310hff52083_3    conda-forge
 soupsieve                 2.3.1              pyhd8ed1ab_0    conda-forge
@@ -231,14 +231,14 @@ base-passwd/now 3.5.47 amd64 [installed,local]
 bash/now 5.0-6ubuntu1.2 amd64 [installed,local]
 bsdutils/now 1:2.34-0.1ubuntu9.3 amd64 [installed,local]
 bzip2/now 1.0.8-2 amd64 [installed,local]
-ca-certificates/now 20210119~20.04.2 all [installed,local]
+ca-certificates/now 20211016~20.04.1 all [installed,local]
 coreutils/now 8.30-3ubuntu2 amd64 [installed,local]
 dash/now 0.5.10.2-6 amd64 [installed,local]
 debconf/now 1.5.73 all [installed,local]
 debianutils/now 4.9.1 amd64 [installed,local]
 diffutils/now 1:3.7-3 amd64 [installed,local]
 dpkg/now 1.19.7ubuntu3.2 amd64 [installed,local]
-e2fsprogs/now 1.45.5-2ubuntu1 amd64 [installed,local]
+e2fsprogs/now 1.45.5-2ubuntu1.1 amd64 [installed,local]
 fdisk/now 2.34-0.1ubuntu9.3 amd64 [installed,local]
 findutils/now 4.7.0-1ubuntu1 amd64 [installed,local]
 fonts-liberation/now 1:1.07.4-11 all [installed,local]
@@ -259,11 +259,11 @@ libbz2-1.0/now 1.0.8-2 amd64 [installed,local]
 libc-bin/now 2.31-0ubuntu9.9 amd64 [installed,local]
 libc6/now 2.31-0ubuntu9.9 amd64 [installed,local]
 libcap-ng0/now 0.7.9-2.1build1 amd64 [installed,local]
-libcom-err2/now 1.45.5-2ubuntu1 amd64 [installed,local]
+libcom-err2/now 1.45.5-2ubuntu1.1 amd64 [installed,local]
 libcrypt1/now 1:4.4.10-10ubuntu4 amd64 [installed,local]
 libdb5.3/now 5.3.28+dfsg1-0.6ubuntu2 amd64 [installed,local]
 libdebconfclient0/now 0.251ubuntu1 amd64 [installed,local]
-libext2fs2/now 1.45.5-2ubuntu1 amd64 [installed,local]
+libext2fs2/now 1.45.5-2ubuntu1.1 amd64 [installed,local]
 libfdisk1/now 2.34-0.1ubuntu9.3 amd64 [installed,local]
 libffi7/now 3.3-4 amd64 [installed,local]
 libgcc-s1/now 10.3.0-1ubuntu1~20.04 amd64 [installed,local]
@@ -294,7 +294,7 @@ libsemanage-common/now 3.0-1build2 all [installed,local]
 libsemanage1/now 3.0-1build2 amd64 [installed,local]
 libsepol1/now 3.0-1ubuntu0.1 amd64 [installed,local]
 libsmartcols1/now 2.34-0.1ubuntu9.3 amd64 [installed,local]
-libss2/now 1.45.5-2ubuntu1 amd64 [installed,local]
+libss2/now 1.45.5-2ubuntu1.1 amd64 [installed,local]
 libssl1.1/now 1.1.1f-1ubuntu2.13 amd64 [installed,local]
 libstdc++6/now 10.3.0-1ubuntu1~20.04 amd64 [installed,local]
 libsystemd0/now 245.4-4ubuntu3.17 amd64 [installed,local]
@@ -306,7 +306,7 @@ libuuid1/now 2.34-0.1ubuntu9.3 amd64 [installed,local]
 libzstd1/now 1.4.4+dfsg-3ubuntu0.1 amd64 [installed,local]
 locales/now 2.31-0ubuntu9.9 all [installed,local]
 login/now 1:4.8.1-1ubuntu5.20.04.2 amd64 [installed,local]
-logsave/now 1.45.5-2ubuntu1 amd64 [installed,local]
+logsave/now 1.45.5-2ubuntu1.1 amd64 [installed,local]
 lsb-base/now 11.1.0ubuntu2 all [installed,local]
 mawk/now 1.3.4.20200120-2 amd64 [installed,local]
 mount/now 2.34-0.1ubuntu9.3 amd64 [installed,local]

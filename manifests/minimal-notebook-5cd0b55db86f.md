@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2022-06-06T05:39:32Z
+* Build datetime: 2022-06-13T05:29:42Z
 * Docker image: jupyter/minimal-notebook:5cd0b55db86f
 * Docker image size: 1.5GB
 * Git commit SHA: [5cd0b55db86ff0ce3918a4b2addde5d9434cf62e](https://github.com/jupyter/docker-stacks/commit/5cd0b55db86ff0ce3918a4b2addde5d9434cf62e)
@@ -96,7 +96,7 @@ ipykernel                 6.13.0          py310hfdc917e_0    conda-forge
 ipython                   8.4.0           py310hff52083_0    conda-forge
 ipython_genutils          0.2.0                      py_1    conda-forge
 jedi                      0.18.1          py310hff52083_1    conda-forge
-jinja2                    3.1.2              pyhd8ed1ab_0    conda-forge
+jinja2                    3.1.2              pyhd8ed1ab_1    conda-forge
 json5                     0.9.5              pyh9f0ad1d_0    conda-forge
 jsonschema                4.6.0              pyhd8ed1ab_0    conda-forge
 jupyter_client            7.3.1              pyhd8ed1ab_0    conda-forge
@@ -180,7 +180,7 @@ python-fastjsonschema     2.15.3             pyhd8ed1ab_0    conda-forge
 python-json-logger        2.0.1              pyh9f0ad1d_0    conda-forge
 python_abi                3.10                    2_cp310    conda-forge
 pytz                      2022.1             pyhd8ed1ab_0    conda-forge
-pyzmq                     23.0.0          py310h330234f_0    conda-forge
+pyzmq                     23.1.0          py310h330234f_0    conda-forge
 readline                  8.1                  h46c0cb4_0    conda-forge
 reproc                    14.2.3               h7f98852_0    conda-forge
 reproc-cpp                14.2.3               h9c3ff4c_0    conda-forge
@@ -351,7 +351,7 @@ libjbig0/now 2.1-3.1build1 amd64 [installed,local]
 libjpeg-turbo8/now 2.0.3-0ubuntu1.20.04.1 amd64 [installed,local]
 libjpeg8/now 8c-2ubuntu8 amd64 [installed,local]
 libk5crypto3/now 1.17-6ubuntu4.1 amd64 [installed,local]
-libkeyutils1/now 1.6-6ubuntu1 amd64 [installed,local]
+libkeyutils1/now 1.6-6ubuntu1.1 amd64 [installed,local]
 libkpathsea6/now 2019.20190605.51237-3build2 amd64 [installed,local]
 libkrb5-26-heimdal/now 7.7.0+dfsg-1ubuntu1 amd64 [installed,local]
 libkrb5-3/now 1.17-6ubuntu4.1 amd64 [installed,local]
